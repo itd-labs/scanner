@@ -1,35 +1,35 @@
-const local_942b406f = (
+const local_342c144d = (
   arg,
-  arg_2 = local_942b406f,
+  arg_2 = local_342c144d,
   arg_3 = arg_2.f ||
     (arg_2.f = [
-      "./shared/index-10bf453242fe.js",
-      "./shared/search-api-987a1e6021eb.js",
-      "./shared/index-46813a09523b.js",
-      "./shared/use-purchase-dialog-ab7fa67f9129.js",
-      "./shared/use-purchase-dialog-ab7fa67f9129.css",
+      "./shared/index-49078aed8c23.js",
+      "./shared/search-api-c306d2e923be.js",
+      "./shared/index-bc9c7ed51408.js",
+      "./shared/use-purchase-dialog-984ef65b615d.js",
+      "./shared/use-purchase-dialog-984ef65b615d.css",
       "./styles/index.css",
-      "./shared/index-10bf453242fe.css",
+      "./shared/index-49078aed8c23.css",
       "./routes/subscription-modal.js",
-      "./shared/mobile-subscription-warning-84f83504006c.js",
-      "./shared/index-625ab62b0a53.js",
-      "./shared/index-625ab62b0a53.css",
-      "./shared/index-32ead99ccbcc.js",
-      "./components/icon-info-5142c4c50cdb.js",
-      "./components/icon-chevron-down-71828b1019d8.js",
-      "./components/icon-chevron-right-62196eed1a92.js",
-      "./components/icon-chevron-left-1012aa4dcaa3.js",
+      "./shared/mobile-subscription-warning-713812dc3dca.js",
+      "./shared/index-4a0cdc3a1dbd.js",
+      "./shared/index-4a0cdc3a1dbd.css",
+      "./shared/index-15c597b836cb.js",
+      "./components/icon-info-97fe231b3d9d.js",
+      "./components/icon-chevron-down-f987fe0408d0.js",
+      "./components/icon-chevron-right-cdb5886e5305.js",
+      "./components/icon-chevron-left-af126faf900e.js",
       "./routes/subscription-modal.css",
       "./routes/changelog-modal.js",
       "./routes/changelog-modal.css",
       "./routes/voice-input.js",
-      "./components/icon-play-63cc71ccebde.js",
-      "./components/icon-stop-4ffd2275afc5.js",
+      "./components/icon-play-31aacda3c05d.js",
+      "./components/icon-stop-2c30ebd93fcb.js",
       "./routes/voice-input.css",
       "./routes/post-media-video.js",
       "./routes/post-media-video.css",
       "./routes/report-modal.js",
-      "./components/icon-check-circle-9399731a0f7e.js",
+      "./components/icon-check-circle-114d845c6270.js",
       "./routes/report-modal.css",
       "./routes/poll.js",
       "./routes/poll.css",
@@ -40,15 +40,15 @@ const local_942b406f = (
       "./routes/drawing-canvas.js",
       "./routes/drawing-canvas.css",
       "./routes/image-viewer.js",
-      "./components/icon-download-5ec0f4f2ae62.js",
+      "./components/icon-download-930b95a8a017.js",
       "./routes/image-viewer.css",
       "./routes/auth-layout.js",
       "./routes/auth-layout.css",
-      "./shared/route-ffcabb2cd5ed.js",
-      "./shared/format-last-seen-9d2fab7f1772.js",
-      "./components/icon-check-85324a3dbc9c.js",
-      "./shared/messenger-media-api-b2d31388ac52.js",
-      "./shared/route-ffcabb2cd5ed.css",
+      "./shared/route-035a2aded9dd.js",
+      "./shared/format-last-seen-cce99f00c355.js",
+      "./components/icon-check-63ac709dff82.js",
+      "./shared/messenger-media-api-34b3d0479ae3.js",
+      "./shared/route-035a2aded9dd.css",
       "./routes/global-video-player.js",
       "./routes/global-video-player.css",
       "./routes/hashtag.js",
@@ -78,12 +78,12 @@ const local_942b406f = (
       "./routes/events-page.js",
       "./routes/events-page.css",
       "./routes/login.js",
-      "./shared/index-1867392ca4a4.js",
-      "./shared/index-ade4da9b27ee.js",
+      "./shared/index-fb429c3bdcd8.js",
+      "./shared/index-a54aafb23f18.js",
       "./styles/index-3.css",
-      "./shared/index-79fd91455527.js",
-      "./shared/index-79fd91455527.css",
-      "./components/icon-eye-off-0f95a2f72b3a.js",
+      "./shared/index-182ded5988e1.js",
+      "./shared/index-182ded5988e1.css",
+      "./components/icon-eye-off-f3c1008530a5.js",
       "./routes/login.css",
       "./routes/register.js",
       "./routes/forgot-password.js",
@@ -14117,7 +14117,7 @@ function symbol_007(arg) {
     "Не удалось выполнить запрос. Проверьте соединение и попробуйте ещё раз."
   );
 }
-async function fn_753c3e20(arg, arg_2, arg_3 = "direct") {
+async function fn_97902b56(arg, arg_2, arg_3 = "direct") {
   const local = await symbol_143(`/api/v1/auth${arg}`, {
     method: arg_2 ? "POST" : "GET",
     headers: {
@@ -14129,7 +14129,11 @@ async function fn_753c3e20(arg, arg_2, arg_3 = "direct") {
         ? {
             "X-ITD-Phone-Method": "reverse",
           }
-        : {}),
+        : arg === "/phone/attach"
+          ? {
+              "X-ITD-Phone-Message": "1",
+            }
+          : {}),
     },
     ...(arg_2
       ? {
@@ -14156,7 +14160,7 @@ async function fn_753c3e20(arg, arg_2, arg_3 = "direct") {
 }
 const symbol_013 = {
   attach: async (arg, arg_2, arg_3 = "direct") => {
-    const local = await fn_753c3e20(
+    const local = await fn_97902b56(
       "/phone/attach",
       {
         phone: arg,
@@ -14174,22 +14178,22 @@ const symbol_013 = {
   },
   resend: async (arg, arg_2) =>
     symbol_206(
-      await fn_753c3e20("/resend-otp", {
+      await fn_97902b56("/resend-otp", {
         phone: arg,
         flowToken: arg_2,
       }),
     ),
   verify: (arg, arg_2, arg_3) =>
-    fn_753c3e20("/verify-otp", {
+    fn_97902b56("/verify-otp", {
       phone: arg,
       otp: arg_2,
       flowToken: arg_3,
     }),
-  methods: () => fn_753c3e20("/methods"),
-  sync: () => fn_753c3e20("/phone/sync", {}),
+  methods: () => fn_97902b56("/methods"),
+  sync: () => fn_97902b56("/phone/sync", {}),
   syncIfAttached: async () => {
-    if ((await fn_753c3e20("/methods")).phone) {
-      await fn_753c3e20("/phone/sync", {});
+    if ((await fn_97902b56("/methods")).phone) {
+      await fn_97902b56("/phone/sync", {});
     }
   },
 };
@@ -16926,6 +16930,27 @@ const local_338c8b70 = "c_privacy";
 const local_e3cffaad = {
   privacy: local_338c8b70,
 };
+function phoneSettingsTermsNotice() {
+  return symbol_295("p", {
+    className: symbol_293.terms,
+    children: [
+      "Нажимая кнопку вы соглашаетесь с ",
+      symbol_295("a", {
+        href: symbol_019.TERMS,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        children: "Пользовательским соглашением",
+      }),
+      " и ознакомлены с ",
+      symbol_295("a", {
+        href: symbol_019.PRIVACY,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        children: "Политикой конфиденциальности",
+      }),
+    ],
+  });
+}
 function symbol_281() {
   return symbol_295("p", {
     className: local_e3cffaad.privacy,
@@ -17088,11 +17113,12 @@ function symbol_286({
   directEntry: arg_7 = false,
   resumeOpen: arg_8 = false,
   fromMessenger: arg_9 = false,
-  onExit: arg_10,
-  onRestart: arg_11,
-  onUnavailable: arg_12,
-  onComplete: arg_13,
-  onModeChange: arg_14,
+  offerSelfCall: arg_10 = false,
+  onExit: arg_11,
+  onRestart: arg_12,
+  onUnavailable: arg_13,
+  onComplete: arg_14,
+  onModeChange: arg_15,
 }) {
   const [local, local_2] = symbol_222(arg_6 || arg_8);
   const [local_3, local_4] = symbol_222(arg_8 || (arg_6 && arg_7));
@@ -17129,11 +17155,11 @@ function symbol_286({
   const local_24 = symbol_002(false);
   const local_25 = symbol_002(undefined);
   const local_26 = symbol_002(null);
-  const local_27 = symbol_002(arg_13);
-  local_27.current = arg_13;
+  const local_27 = symbol_002(arg_14);
+  local_27.current = arg_14;
   const local_28 = (arg) => {
     local_4(arg);
-    arg_14?.(arg);
+    arg_15?.(arg);
   };
   symbol_282(() => {
     const local = Math.max(local_11 ?? 0, local_13);
@@ -17203,8 +17229,8 @@ function symbol_286({
           ["TOO_MANY_REQUESTS", "REVERSE_BUDGET_EXHAUSTED"].includes(
             error.code,
           ) &&
-          arg_12
-            ? arg_12()
+          arg_13
+            ? arg_13()
             : local_20(error));
       } finally {
         local_22.current = false;
@@ -17395,9 +17421,11 @@ function symbol_286({
                     local_28(true);
                     local_32();
                   },
-                  children: arg_9
-                    ? "Не пришёл код? Попробуй другой способ"
-                    : "Не позвонили? Попробуйте другой способ",
+                  children: arg_10
+                    ? "Позвонить самому"
+                    : arg_9
+                      ? "Не пришёл код? Попробуй другой способ"
+                      : "Не позвонили? Попробуйте другой способ",
                 }),
           }),
         }),
@@ -17535,13 +17563,13 @@ function symbol_286({
                         role: "alert",
                         children: symbol_008,
                       }),
-                      arg_11 &&
+                      arg_12 &&
                         symbol_295(symbol_003, {
                           type: "button",
                           fullWidth: true,
                           size: "lg",
                           disabled: arg_4 || local_7 || local_17 > 0,
-                          onClick: arg_11,
+                          onClick: arg_12,
                           children: local_17
                             ? `Новая проверка через ${local_17} с`
                             : "Начать новую проверку",
@@ -17566,8 +17594,8 @@ function symbol_286({
                     className: local_d334fb88.back,
                     disabled: local_7,
                     onClick: () => {
-                      if (arg_6 && arg_10) {
-                        arg_10(local_5?.state === "expired", local_25.current);
+                      if (arg_6 && arg_11) {
+                        arg_11(local_5?.state === "expired", local_25.current);
                       } else {
                         local_28(false);
                       }
@@ -21071,40 +21099,42 @@ function symbol_210({ onClose: arg }) {
   const [local_5, local_6] = symbol_222("");
   const local_7 = symbol_028();
   const local_8 = symbol_093(local_7, local);
-  const local_9 = symbol_157(local_7, local);
-  const [local_10, local_11] = symbol_222(null);
-  const [local_12, local_13] = symbol_222(0);
-  const [local_14, local_15] = symbol_222(null);
-  const [local_16, local_17] = symbol_222([]);
-  const [local_18, local_19] = symbol_222(false);
-  const [local_20, local_21] = symbol_222("");
-  const [local_22, local_23] = symbol_222(0);
+  const local_9 = local_7?.message?.[local] === true;
+  const local_10 = local_8 || local_9;
+  const local_11 = symbol_157(local_7, local);
+  const [local_12, local_13] = symbol_222(null);
+  const [local_14, local_15] = symbol_222(0);
+  const [local_16, local_17] = symbol_222(null);
+  const [local_18, local_19] = symbol_222([]);
+  const [local_20, local_21] = symbol_222(false);
+  const [local_22, local_23] = symbol_222("");
   const [local_24, local_25] = symbol_222(0);
   const [local_26, local_27] = symbol_222(0);
   const [local_28, local_29] = symbol_222(0);
-  const [local_30, local_31] = symbol_222(false);
+  const [local_30, local_31] = symbol_222(0);
   const [local_32, local_33] = symbol_222(false);
   const [local_34, local_35] = symbol_222(false);
   const [local_36, local_37] = symbol_222(false);
-  const [local_38, local_39] = symbol_222(true);
-  const [local_40, local_41] = symbol_222(false);
+  const [local_38, local_39] = symbol_222(false);
+  const [local_40, local_41] = symbol_222(true);
   const [local_42, local_43] = symbol_222(false);
-  const local_44 = symbol_002(true);
-  const local_45 = symbol_002(false);
-  const local_46 = symbol_291((arg) => local_11(arg), []);
-  const local_47 = symbol_291(() => local_11(null), []);
+  const [local_44, local_45] = symbol_222(false);
+  const local_46 = symbol_002(true);
+  const local_47 = symbol_002(false);
+  const local_48 = symbol_291((arg) => local_13(arg), []);
+  const local_49 = symbol_291(() => local_13(null), []);
   symbol_282(() => {
-    local_44.current = true;
+    local_46.current = true;
     symbol_013
       .methods()
       .then(async (arg) => {
-        if (!local_44.current || !arg.phone) {
+        if (!local_46.current || !arg.phone) {
           return;
         }
-        local_41(true);
+        local_43(true);
         const local = await symbol_013.sync();
-        if (local_44.current && local.success) {
-          local_37(true);
+        if (local_46.current && local.success) {
+          local_39(true);
           symbol_012
             .getState()
             .fetchProfile()
@@ -21112,149 +21142,149 @@ function symbol_210({ onClose: arg }) {
         }
       })
       .catch((arg) => {
-        if (local_44.current) {
-          local_21(symbol_007(arg));
+        if (local_46.current) {
+          local_23(symbol_007(arg));
         }
       })
       .finally(() => {
-        if (local_44.current) {
-          local_39(false);
+        if (local_46.current) {
+          local_41(false);
         }
       });
     return () => {
-      local_44.current = false;
+      local_46.current = false;
     };
   }, []);
   symbol_282(() => {
     const local = () => {
-      local_25(Math.max(0, Math.ceil((local_22 - Date.now()) / 1000)));
-      local_29(Math.max(0, Math.ceil((local_26 - Date.now()) / 1000)));
+      local_27(Math.max(0, Math.ceil((local_24 - Date.now()) / 1000)));
+      local_31(Math.max(0, Math.ceil((local_28 - Date.now()) / 1000)));
     };
     local();
     const local_2 = local_a3c1aa31.setInterval(local, 1000);
     return () => clearInterval(local_2);
-  }, [local_22, local_26]);
-  const local_48 = (arg = 0) => {
-    local_15(null);
-    local_17([]);
-    local_43(false);
-    local_33(false);
+  }, [local_24, local_28]);
+  const local_50 = (arg = 0) => {
+    local_17(null);
+    local_19([]);
+    local_45(false);
     local_35(false);
-    local_31(false);
-    local_11(null);
-    local_13((arg) => arg + 1);
-    local_27(Date.now() + arg * 1000);
-    local_21(symbol_008);
+    local_37(false);
+    local_33(false);
+    local_13(null);
+    local_15((arg) => arg + 1);
+    local_29(Date.now() + arg * 1000);
+    local_23(symbol_008);
   };
-  const local_49 = async (arg) => {
-    if (!local_45.current) {
-      local_45.current = true;
-      local_19(true);
-      local_21("");
+  const local_51 = async (arg) => {
+    if (!local_47.current) {
+      local_47.current = true;
+      local_21(true);
+      local_23("");
       try {
         await arg();
       } catch (error) {
-        if (!local_44.current) {
+        if (!local_46.current) {
           return;
         }
-        if (local_14 && symbol_299(error)) {
+        if (local_16 && symbol_299(error)) {
           if (error.flowExpiresIn > 0) {
-            local_31(true);
-            local_27(Date.now() + error.flowExpiresIn * 1000);
-            local_21(symbol_300);
+            local_33(true);
+            local_29(Date.now() + error.flowExpiresIn * 1000);
+            local_23(symbol_300);
           } else {
-            local_48();
+            local_50();
           }
           return;
         }
-        local_21(symbol_007(error));
+        local_23(symbol_007(error));
         error instanceof symbol_297 &&
-          (error.retryIn && local_23(Date.now() + error.retryIn * 1000),
+          (error.retryIn && local_25(Date.now() + error.retryIn * 1000),
           ["OTP_EXPIRED", "OTP_MAX_ATTEMPTS", "INVALID_FLOW_TOKEN"].includes(
             error.code,
-          ) && local_43(true));
+          ) && local_45(true));
       } finally {
-        local_45.current = false;
-        if (local_44.current) {
-          local_19(false);
+        local_47.current = false;
+        if (local_46.current) {
+          local_21(false);
         }
       }
     }
   };
-  const local_50 = (arg, arg_2 = "direct") => {
+  const local_52 = (arg, arg_2 = "direct") => {
     arg.preventDefault();
     const local = symbol_296(local, local_3);
     if (!local || local_5) {
-      local_21(local_5 || fn_82a705c0(local));
+      local_23(local_5 || fn_82a705c0(local));
       return;
     }
     if (
-      !local_10 ||
-      local_18 ||
-      local_28 > 0 ||
-      (arg_2 === "direct" && (!local_8 || local_24 > 0)) ||
-      (arg_2 === "reverse" && !local_9)
+      !local_12 ||
+      local_20 ||
+      local_30 > 0 ||
+      (arg_2 === "direct" && (!local_10 || local_26 > 0)) ||
+      (arg_2 === "reverse" && !local_11)
     ) {
       return;
     }
-    const local_2 = local_10;
-    local_11(null);
-    local_49(async () => {
+    const local_2 = local_12;
+    local_13(null);
+    local_51(async () => {
       try {
         const local = await symbol_013.attach(local, local_2, arg_2);
-        local_31(false);
-        local_27(0);
-        if (!local_44.current) {
+        local_33(false);
+        local_29(0);
+        if (!local_46.current) {
           return;
         }
-        local_35(arg_2 === "reverse");
-        local_33(false);
-        local_15({
+        local_37(arg_2 === "reverse");
+        local_35(false);
+        local_17({
           phone: local,
           token: local.flowToken,
           delivery: local,
         });
-        local_23(Date.now() + local.retryIn * 1000);
-        local_17(Array(local.codeLength).fill(""));
-        local_43(false);
+        local_25(Date.now() + local.retryIn * 1000);
+        local_19(Array(local.codeLength).fill(""));
+        local_45(false);
       } finally {
-        if (local_44.current) {
-          local_13((arg) => arg + 1);
+        if (local_46.current) {
+          local_15((arg) => arg + 1);
         }
       }
     });
   };
-  const local_51 = (arg) => {
+  const local_53 = (arg) => {
     arg.preventDefault();
     if (!(
-      !local_14 ||
-      local_14.delivery.reverseOnly ||
-      local_18 ||
-      local_42 ||
-      local_16.some((arg) => !arg)
+      !local_16 ||
+      local_16.delivery.reverseOnly ||
+      local_20 ||
+      local_44 ||
+      local_18.some((arg) => !arg)
     )) {
-      local_49(async () => {
+      local_51(async () => {
         if (
           !(
             await symbol_013.verify(
-              local_14.phone,
-              local_16.join(""),
-              local_14.token,
+              local_16.phone,
+              local_18.join(""),
+              local_16.token,
             )
           ).success
         ) {
           throw new Error("Attachment was not confirmed");
         }
-        if (!local_44.current) {
+        if (!local_46.current) {
           return;
         }
-        local_41(true);
+        local_43(true);
         if (!(await symbol_013.sync()).success) {
           throw new Error("Profile was not confirmed");
         }
-        if (local_44.current) {
-          local_37(true);
-          local_17([]);
+        if (local_46.current) {
+          local_39(true);
+          local_19([]);
           symbol_012
             .getState()
             .fetchProfile()
@@ -21263,56 +21293,58 @@ function symbol_210({ onClose: arg }) {
       });
     }
   };
-  const local_52 = () => {
-    if (!(!local_14 || local_18 || local_24 > 0 || local_42)) {
-      local_49(async () => {
-        const local = await symbol_013.resend(local_14.phone, local_14.token);
-        if (local_44.current) {
-          local_15({
-            ...local_14,
+  const local_54 = () => {
+    if (!(!local_16 || local_20 || local_26 > 0 || local_44)) {
+      local_51(async () => {
+        const local = await symbol_013.resend(local_16.phone, local_16.token);
+        if (local_46.current) {
+          local_17({
+            ...local_16,
             delivery: local,
           });
-          local_23(Date.now() + local.retryIn * 1000);
-          local_17(Array(local.codeLength).fill(""));
+          local_25(Date.now() + local.retryIn * 1000);
+          local_19(Array(local.codeLength).fill(""));
         }
       });
     }
   };
-  const local_53 = async (arg) => {
+  const local_55 = async (arg) => {
     if (!arg.success) {
       throw new Error("Attachment was not confirmed");
     }
-    if (!local_44.current) {
+    if (!local_46.current) {
       return;
     }
-    local_41(true);
+    local_43(true);
     if (!(await symbol_013.sync()).success) {
       throw new Error("Profile was not confirmed");
     }
-    if (local_44.current) {
-      local_37(true);
-      local_17([]);
+    if (local_46.current) {
+      local_39(true);
+      local_19([]);
       symbol_012
         .getState()
         .fetchProfile()
         .catch(() => {});
     }
   };
-  const local_54 = () => {
-    if (!local_18) {
-      local_33(false);
-      local_15(null);
-      local_17([]);
-      local_21("");
-      local_43(false);
-      local_11(null);
-      local_13((arg) => arg + 1);
+  const local_56 = () => {
+    if (!local_20) {
+      local_35(false);
+      local_17(null);
+      local_19([]);
+      local_23("");
+      local_45(false);
+      local_13(null);
+      local_15((arg) => arg + 1);
     }
   };
-  const local_55 = local_14?.delivery.codeLength ?? 4;
-  const local_56 = local_14?.delivery.channel === "sms";
-  const local_57 = local_14?.delivery.channel === "voice_call";
-  const local_58 = local_14?.delivery.channel === "push";
+  const local_57 = local_16?.delivery.codeLength ?? 4;
+  const local_58 = local_16?.delivery.channel === "sms";
+  const local_59 = local_16?.delivery.channel === "voice_call";
+  const local_60 = local_16?.delivery.channel === "push";
+  const local_61 = local_16?.delivery.channel === "message";
+  const local_62 = local_61 && !local_16?.delivery.nextChannel;
   return symbol_295(symbol_083, {
     onClose: arg,
     title: "Подтверждение телефона",
@@ -21321,9 +21353,9 @@ function symbol_210({ onClose: arg }) {
       className: local_71ed121f.content,
       children: [
         symbol_295("div", {
-          className: `${local_71ed121f.symbol} ${local_14 && !local_36 && !local_40 && !local_32 ? local_71ed121f.ringing : ""}`,
+          className: `${local_71ed121f.symbol} ${local_16 && !local_38 && !local_42 && !local_34 ? local_71ed121f.ringing : ""}`,
           "aria-hidden": "true",
-          children: local_36
+          children: local_38
             ? symbol_295("svg", {
                 viewBox: "0 0 32 32",
                 children: symbol_295("path", {
@@ -21352,88 +21384,92 @@ function symbol_210({ onClose: arg }) {
             className: local_71ed121f.heading,
             children: [
               symbol_295("h2", {
-                children: local_36
+                children: local_38
                   ? "Номер подтверждён"
-                  : local_40
+                  : local_42
                     ? "Завершаем подтверждение"
-                    : local_14
-                      ? local_32
+                    : local_16
+                      ? local_34
                         ? "Позвоните сами"
-                        : local_14.delivery.reverseOnly
+                        : local_16.delivery.reverseOnly
                           ? "Не удалось позвонить"
-                          : local_56
-                            ? "Отправили SMS"
+                          : local_61
+                            ? "Подтвердите номер"
                             : local_58
-                              ? "Отправили уведомление"
-                              : "Сейчас позвоним"
+                              ? "Отправили SMS"
+                              : local_60
+                                ? "Отправили уведомление"
+                                : "Сейчас позвоним"
                       : "Ваш номер телефона",
               }),
               symbol_295("p", {
-                children: local_36
+                children: local_38
                   ? "Всё готово — теперь можно публиковать посты и общаться."
-                  : local_40
+                  : local_42
                     ? "Номер уже привязан к аккаунту. Осталось обновить профиль — новый звонок не нужен."
-                    : local_14
-                      ? local_32
+                    : local_16
+                      ? local_34
                         ? "Позвоните на выданный номер с этого телефона. Код вводить не нужно."
-                        : local_14.delivery.reverseOnly
+                        : local_16.delivery.reverseOnly
                           ? "Вы можете позвонить сами или повторить запрос позже."
-                          : local_56
-                            ? "Введите код из сообщения."
+                          : local_61
+                            ? "Введите код из мессенджера"
                             : local_58
-                              ? "Посмотрите код в уведомлении на устройстве, где вы уже вошли в ИТД."
-                              : `Введите последние ${local_55} цифры номера входящего звонка.`
-                      : local_8
+                              ? "Введите код из сообщения."
+                              : local_60
+                                ? "Посмотрите код в уведомлении на устройстве, где вы уже вошли в ИТД."
+                                : `Введите последние ${local_57} цифры номера входящего звонка.`
+                      : local_10
                         ? "Позвоним и сразу сбросим. Подтвердите номер, чтобы публиковать посты, оставлять комментарии и писать в чатах."
                         : "Подтвердите номер звонком, чтобы публиковать посты, оставлять комментарии и писать в чатах.",
               }),
             ],
           },
-          String(local_36) +
-            String(local_40) +
-            String(!!local_14) +
-            String(local_32),
+          String(local_38) +
+            String(local_42) +
+            String(!!local_16) +
+            String(local_34),
         ),
-        local_36
+        local_38
           ? symbol_295(symbol_003, {
               fullWidth: true,
               size: "lg",
               onClick: arg,
               children: "Готово",
             })
-          : local_38
+          : local_40
             ? symbol_295("p", {
                 className: local_71ed121f.hint,
                 role: "status",
                 children: "Проверяем номер…",
               })
-            : local_40
+            : local_42
               ? symbol_295("div", {
                   className: local_71ed121f.form,
                   children: [
-                    local_14 &&
-                      local_16.some(Boolean) &&
+                    local_16 &&
+                      local_18.some(Boolean) &&
                       symbol_295(symbol_285, {
-                        value: local_16,
-                        length: local_55,
-                        onChange: local_17,
+                        value: local_18,
+                        length: local_57,
+                        onChange: local_19,
                         disabled: true,
                         status: "success",
                       }),
                     symbol_295("p", {
                       className: local_71ed121f.error,
                       role: "alert",
-                      children: local_20,
+                      children: local_22,
                     }),
                     symbol_295(symbol_003, {
                       fullWidth: true,
                       size: "lg",
-                      loading: local_18,
+                      loading: local_20,
                       onClick: () => {
-                        local_49(async () => {
+                        local_51(async () => {
                           const local = await symbol_013.sync();
-                          if (local_44.current && local.success) {
-                            local_37(true);
+                          if (local_46.current && local.success) {
+                            local_39(true);
                             symbol_012
                               .getState()
                               .fetchProfile()
@@ -21445,21 +21481,21 @@ function symbol_210({ onClose: arg }) {
                     }),
                   ],
                 })
-              : local_14
+              : local_16
                 ? symbol_295(
                     "form",
                     {
                       className: local_71ed121f.form,
-                      onSubmit: local_51,
+                      onSubmit: local_53,
                       children: [
                         symbol_295("button", {
                           type: "button",
                           className: local_71ed121f.number,
-                          onClick: local_54,
-                          disabled: local_18,
+                          onClick: local_56,
+                          disabled: local_20,
                           "aria-label": "Изменить номер телефона",
                           children: [
-                            local_14.phone,
+                            local_16.phone,
                             "./entry-2.js",
                             symbol_295("span", {
                               children: "Изменить",
@@ -21467,33 +21503,33 @@ function symbol_210({ onClose: arg }) {
                           ],
                         }),
                         symbol_295(symbol_284, {
-                          visible: !local_32 && !local_14.delivery.reverseOnly,
+                          visible: !local_34 && !local_16.delivery.reverseOnly,
                           children: [
                             symbol_295(symbol_285, {
-                              value: local_16,
-                              length: local_55,
-                              disabled: local_18 || local_42,
-                              status: local_20 ? "error" : "idle",
+                              value: local_18,
+                              length: local_57,
+                              disabled: local_20 || local_44,
+                              status: local_22 ? "error" : "idle",
                               label:
-                                local_56 || local_57 || local_58
+                                local_58 || local_59 || local_60
                                   ? "Код подтверждения"
                                   : "Последние цифры номера звонящего",
                               onChange: (arg) => {
-                                local_17(arg);
-                                local_21("");
+                                local_19(arg);
+                                local_23("");
                               },
                             }),
                             symbol_295("p", {
                               className: local_71ed121f.error,
                               role: "alert",
-                              children: local_20,
+                              children: local_22,
                             }),
-                            local_42
+                            local_44
                               ? symbol_295(symbol_003, {
                                   fullWidth: true,
                                   size: "lg",
-                                  onClick: local_54,
-                                  disabled: local_18,
+                                  onClick: local_56,
+                                  disabled: local_20,
                                   children: "Начать заново",
                                 })
                               : symbol_295(symbol_020, {
@@ -21502,32 +21538,35 @@ function symbol_210({ onClose: arg }) {
                                       type: "submit",
                                       fullWidth: true,
                                       size: "lg",
-                                      loading: local_18,
-                                      disabled: local_16.some((arg) => !arg),
+                                      loading: local_20,
+                                      disabled: local_18.some((arg) => !arg),
                                       children: "Подтвердить номер",
                                     }),
-                                    symbol_295("button", {
-                                      type: "button",
-                                      className: local_71ed121f.resend,
-                                      onClick: local_52,
-                                      disabled:
-                                        local_18 || local_24 > 0 || local_30,
-                                      children:
-                                        local_24 > 0
-                                          ? `Повторный звонок через ${local_24} с`
-                                          : "Позвонить снова",
-                                    }),
+                                    !local_62 &&
+                                      symbol_295("button", {
+                                        type: "button",
+                                        className: local_71ed121f.resend,
+                                        onClick: local_54,
+                                        disabled:
+                                          local_20 || local_26 > 0 || local_32,
+                                        children:
+                                          local_26 > 0
+                                            ? `${local_61 ? "Запросить звонок" : "Повторный звонок"} через ${local_26} с`
+                                            : local_61
+                                              ? "Запросить звонок"
+                                              : "Позвонить снова",
+                                      }),
                                   ],
                                 }),
-                            local_30 &&
+                            local_32 &&
                               symbol_295(symbol_003, {
                                 type: "button",
                                 fullWidth: true,
                                 size: "lg",
-                                disabled: local_18 || local_28 > 0,
-                                onClick: () => local_48(),
-                                children: local_28
-                                  ? `Новая проверка через ${local_28} с`
+                                disabled: local_20 || local_30 > 0,
+                                onClick: () => local_50(),
+                                children: local_30
+                                  ? `Новая проверка через ${local_30} с`
                                   : "Начать новую проверку",
                               }),
                           ],
@@ -21536,47 +21575,50 @@ function symbol_210({ onClose: arg }) {
                           symbol_286,
                           {
                             embedded: true,
-                            directEntry: local_34,
-                            initialFailure: local_14.delivery.reverseOnly,
-                            phone: local_14.phone,
-                            flowToken: local_14.token,
+                            fromMessenger: local_61,
+                            offerSelfCall: local_62,
+                            directEntry: local_36,
+                            initialFailure: local_16.delivery.reverseOnly,
+                            phone: local_16.phone,
+                            flowToken: local_16.token,
                             authenticated: true,
-                            disabled: local_18,
-                            onRestart: () => local_48(),
+                            disabled: local_20,
+                            onRestart: () => local_50(),
                             onModeChange: (arg) => {
-                              local_33(arg);
-                              local_21("");
+                              local_35(arg);
+                              local_23("");
                             },
-                            onComplete: local_53,
+                            onComplete: local_55,
                           },
-                          local_14.phone + local_14.token,
+                          local_16.phone + local_16.token,
                         ),
-                        local_14.delivery.reverseOnly &&
-                          !local_32 &&
+                        local_16.delivery.reverseOnly &&
+                          !local_34 &&
                           symbol_295(symbol_020, {
                             children: [
-                              local_20 &&
+                              local_22 &&
                                 symbol_295("p", {
                                   className: local_71ed121f.error,
                                   role: "alert",
-                                  children: local_20,
+                                  children: local_22,
                                 }),
-                              local_42
+                              local_44
                                 ? symbol_295(symbol_003, {
                                     fullWidth: true,
                                     size: "lg",
-                                    onClick: local_54,
-                                    disabled: local_18,
+                                    onClick: local_56,
+                                    disabled: local_20,
                                     children: "Начать заново",
                                   })
-                                : symbol_295("button", {
+                                : local_8 &&
+                                  symbol_295("button", {
                                     type: "button",
                                     className: local_71ed121f.resend,
-                                    onClick: local_52,
-                                    disabled: local_18 || local_24 > 0,
+                                    onClick: local_54,
+                                    disabled: local_20 || local_26 > 0,
                                     children:
-                                      local_24 > 0
-                                        ? `Повторный звонок через ${local_24} с`
+                                      local_26 > 0
+                                        ? `Повторный звонок через ${local_26} с`
                                         : "Позвонить снова",
                                   }),
                             ],
@@ -21589,22 +21631,22 @@ function symbol_210({ onClose: arg }) {
                     "form",
                     {
                       className: local_71ed121f.form,
-                      onSubmit: local_50,
+                      onSubmit: local_52,
                       children: [
                         symbol_295(symbol_017, {
                           country: local,
                           digits: local_3,
-                          error: local_5 || local_20,
-                          disabled: local_18,
+                          error: local_5 || local_22,
+                          disabled: local_20,
                           onChange: (arg, arg_2, arg_3) => {
                             if (arg !== local) {
-                              local_11(null);
-                              local_13((arg) => arg + 1);
+                              local_13(null);
+                              local_15((arg) => arg + 1);
                             }
                             local_2(arg);
                             local_4(arg_2);
                             local_6(arg_3);
-                            local_21("");
+                            local_23("");
                           },
                         }),
                         symbol_295("div", {
@@ -21618,48 +21660,50 @@ function symbol_210({ onClose: arg }) {
                                 ) === "dark"
                                   ? "dark"
                                   : "light",
-                              onVerify: local_46,
-                              onExpire: local_47,
-                              onError: local_47,
+                              onVerify: local_48,
+                              onExpire: local_49,
+                              onError: local_49,
                             },
-                            local_12,
+                            local_14,
                           ),
                         }),
                         symbol_295("p", {
                           className: local_71ed121f.error,
                           id: "phone-error",
                           role: "alert",
-                          children: local_5 || local_20,
+                          children: local_5 || local_22,
                         }),
-                        local_8 &&
+                        local_10 &&
                           symbol_295(symbol_003, {
                             type: "submit",
                             fullWidth: true,
                             size: "lg",
-                            loading: local_18,
+                            loading: local_20,
                             disabled:
-                              !local_10 ||
-                              local_24 > 0 ||
-                              local_28 > 0 ||
+                              !local_12 ||
+                              local_26 > 0 ||
+                              local_30 > 0 ||
                               !!local_5 ||
                               !symbol_296(local, local_3),
                             children:
-                              local_24 > 0
-                                ? `Повторить через ${local_24} с`
-                                : local_28
-                                  ? `Новая проверка через ${local_28} с`
-                                  : "Получить звонок",
+                              local_26 > 0
+                                ? `Повторить через ${local_26} с`
+                                : local_30
+                                  ? `Новая проверка через ${local_30} с`
+                                  : local_9
+                                    ? "Получить код"
+                                    : "Получить звонок",
                           }),
                         symbol_295(symbol_209, {
-                          available: local_9 && !!symbol_296(local, local_3),
+                          available: local_11 && !!symbol_296(local, local_3),
                           disabled:
-                            !local_10 || local_18 || local_28 > 0 || !!local_5,
-                          onClick: (arg) => local_50(arg, "reverse"),
+                            !local_12 || local_20 || local_30 > 0 || !!local_5,
+                          onClick: (arg) => local_52(arg, "reverse"),
                         }),
                         symbol_295("p", {
                           className: local_71ed121f.hint,
                           children: [
-                            local_8 ? "Звонок бесплатный. " : "",
+                            local_10 && !local_9 ? "Звонок бесплатный. " : "",
                             "Номер не появится в профиле.",
                           ],
                         }),
@@ -21667,7 +21711,7 @@ function symbol_210({ onClose: arg }) {
                     },
                     "number",
                   ),
-        local_14 && !local_36 && symbol_295(symbol_281, {}),
+        !local_38 && symbol_295(phoneSettingsTermsNotice, {}),
       ],
     }),
   });
@@ -28892,7 +28936,7 @@ async function fn_747952d6(arg) {
     if (local) {
       return (
         local.cancelUpload(arg, true),
-        await fn_54bc3cb9(
+        await fn_58428214(
           local_4.target,
           local,
           local_4.attachmentIds,
@@ -28912,7 +28956,7 @@ async function fn_747952d6(arg) {
     local_a1e12a9e_39.delete(local_3);
   }
 }
-async function fn_54bc3cb9(
+async function fn_58428214(
   arg,
   arg_2,
   arg_3,
@@ -29156,7 +29200,7 @@ async function fn_54bc3cb9(
       try {
         const { uploadFile: local } = await symbol_138(async () => {
           const { uploadFile: local } =
-            await import("./shared/messenger-media-api-b2d31388ac52.js");
+            await import("./shared/messenger-media-api-34b3d0479ae3.js");
           return {
             uploadFile: local,
           };
@@ -29227,7 +29271,7 @@ async function fn_54bc3cb9(
       try {
         const { uploadFile: local } = await symbol_138(async () => {
           const { uploadFile: local } =
-            await import("./shared/messenger-media-api-b2d31388ac52.js");
+            await import("./shared/messenger-media-api-34b3d0479ae3.js");
           return {
             uploadFile: local,
           };
@@ -32208,7 +32252,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
   },
   async sendMessage(arg, arg_2, arg_3, arg_4, arg_5, arg_6) {
     return (
-      (await fn_54bc3cb9(
+      (await fn_58428214(
         {
           kind: "chat",
           chatId: arg,
@@ -32227,7 +32271,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     );
   },
   async sendVoiceMessage(arg, arg_2, arg_3, arg_4, arg_5) {
-    await fn_54bc3cb9(
+    await fn_58428214(
       {
         kind: "chat",
         chatId: arg,
@@ -32271,7 +32315,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     });
   },
   async sendFirstMessage(arg, arg_2, arg_3, arg_4) {
-    return fn_54bc3cb9(
+    return fn_58428214(
       {
         kind: "draft",
         userId: arg,
@@ -32285,7 +32329,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     );
   },
   async sendFirstVoice(arg, arg_2, arg_3, arg_4) {
-    return fn_54bc3cb9(
+    return fn_58428214(
       {
         kind: "draft",
         userId: arg,
@@ -32870,7 +32914,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     return true;
   },
 }));
-async function fn_1f278a52() {
+async function fn_ec7cdf25() {
   fn_53be1ce4();
   local_657db3b7_39 = undefined;
   local_572f2e39();
@@ -32931,12 +32975,12 @@ async function fn_1f278a52() {
   await Promise.all([
     symbol_215.clearAll(),
     symbol_138(
-      () => import("./shared/file-box-maintenance-ff278e22fdd0.js"),
+      () => import("./shared/file-box-maintenance-d16fbc1b1f04.js"),
       [],
     ).then((arg) => arg.purgeFileBox()),
   ]);
 }
-symbol_040(fn_1f278a52);
+symbol_040(fn_ec7cdf25);
 symbol_174(fn_248011d6);
 symbol_040(() => {
   local_0a9fda83_20?.();
@@ -33026,7 +33070,7 @@ const local_c5704e80 = Object.freeze(
       invalidateChatReads: fn_9614467d,
       setWillReplaceWindowHook: symbol_270,
       useMessagesStore: symbol_105,
-      wipeMessengerLocalState: fn_1f278a52,
+      wipeMessengerLocalState: fn_ec7cdf25,
     },
     Symbol.toStringTag,
     {
@@ -35382,10 +35426,10 @@ const local_339f5c81 = {
   pin: local_9073986e,
   hint: local_ca66b2a4_3,
 };
-const local_f4683850 = fn_52650602(() =>
+const local_972a4640 = fn_52650602(() =>
   symbol_138(
-    () => import("./shared/index-10bf453242fe.js"),
-    local_942b406f([0, 1, 2, 3, 4, 5, 6]),
+    () => import("./shared/index-49078aed8c23.js"),
+    local_342c144d([0, 1, 2, 3, 4, 5, 6]),
   ),
 );
 function fn_6977fc30({
@@ -35495,7 +35539,7 @@ function fn_6977fc30({
           document.body,
         ),
       local &&
-        symbol_295(local_f4683850, {
+        symbol_295(local_972a4640, {
           isOpen: true,
           userId: arg,
           name: arg_2,
@@ -35508,7 +35552,7 @@ function fn_6977fc30({
 const symbol_120 = fn_52650602(() =>
   symbol_138(
     () => import("./routes/subscription-modal.js"),
-    local_942b406f([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
+    local_342c144d([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
   ).then((arg) => ({
     default: arg.SubscriptionModal,
   })),
@@ -35516,7 +35560,7 @@ const symbol_120 = fn_52650602(() =>
 const symbol_118 = fn_52650602(() =>
   symbol_138(
     () => import("./routes/subscription-modal.js"),
-    local_942b406f([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
+    local_342c144d([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
   ).then((arg) => ({
     default: arg.GiftSubscriptionModal,
   })),
@@ -41366,7 +41410,7 @@ function fn_3215cb92() {
 const local_f88ff501 = symbol_136(() =>
   symbol_138(
     () => import("./routes/changelog-modal.js"),
-    local_942b406f([17, 18]),
+    local_342c144d([17, 18]),
   ).then((arg) => ({
     default: arg.ChangelogModal,
   })),
@@ -43424,7 +43468,7 @@ function fn_3d8dbb94({
 const local_f5011ed7 = symbol_136(() =>
   symbol_138(
     () => import("./routes/voice-input.js"),
-    local_942b406f([19, 20, 21, 22]),
+    local_342c144d([19, 20, 21, 22]),
   ).then((arg) => ({
     default: arg.VoiceInput,
   })),
@@ -44857,7 +44901,7 @@ const local_89a6df8b = {
 const local_8e69546a = symbol_136(() =>
   symbol_138(
     () => import("./routes/post-media-video.js"),
-    local_942b406f([23, 24]),
+    local_342c144d([23, 24]),
   ).then((arg) => ({
     default: arg.PostMediaVideo,
   })),
@@ -53231,7 +53275,7 @@ function symbol_057({
 const local_b84ad31b = symbol_136(() =>
   symbol_138(
     () => import("./routes/report-modal.js"),
-    local_942b406f([25, 26, 27]),
+    local_342c144d([25, 26, 27]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -53661,7 +53705,7 @@ function fn_88bd67ce({
   });
 }
 const local_0da67384 = symbol_136(() =>
-  symbol_138(() => import("./routes/poll.js"), local_942b406f([28, 29])).then(
+  symbol_138(() => import("./routes/poll.js"), local_342c144d([28, 29])).then(
     (arg) => ({
       default: arg.Poll,
     }),
@@ -54224,7 +54268,7 @@ const local_dd7b1146 = {
 const local_22c6c85e = symbol_136(() =>
   symbol_138(
     () => import("./routes/voice-message.js"),
-    local_942b406f([30, 20, 31]),
+    local_342c144d([30, 20, 31]),
   ).then((arg) => ({
     default: arg.VoiceMessage,
   })),
@@ -54926,7 +54970,7 @@ const local_116edfe5 = {
 const local_76950eb5 = symbol_136(() =>
   symbol_138(
     () => import("./routes/emoji-picker.js"),
-    local_942b406f([32, 33]),
+    local_342c144d([32, 33]),
   ).then((arg) => ({
     default: arg.EmojiPicker,
   })),
@@ -55409,7 +55453,7 @@ function fn_ffc48304({
 const local_b84ad31b_2 = symbol_136(() =>
   symbol_138(
     () => import("./routes/report-modal.js"),
-    local_942b406f([25, 26, 27]),
+    local_342c144d([25, 26, 27]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -56022,7 +56066,7 @@ function fn_9b2f4a75({ value: arg, onChange: arg_2 }) {
 const local_c65d5c43 = symbol_136(() =>
   symbol_138(
     () => import("./routes/drawing-canvas.js"),
-    local_942b406f([34, 35]),
+    local_342c144d([34, 35]),
   ).then((arg) => ({
     default: arg.DrawingCanvas,
   })),
@@ -58832,7 +58876,7 @@ function symbol_058() {
 const local_a20d6bae = symbol_136(() =>
   symbol_138(
     () => import("./routes/subscription-modal.js"),
-    local_942b406f([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
+    local_342c144d([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
   ).then((arg) => ({
     default: arg.SubscriptionModal,
   })),
@@ -59817,7 +59861,7 @@ function fn_5367fdbc(arg, arg_2) {
 const local_e5f18eb8 = symbol_136(() =>
   symbol_138(
     () => import("./routes/image-viewer.js"),
-    local_942b406f([36, 37, 15, 14, 38]),
+    local_342c144d([36, 37, 15, 14, 38]),
   ).then((arg) => ({
     default: arg.ImageViewer,
   })),
@@ -60799,7 +60843,7 @@ function fn_e3d8aefb({ ownerId: arg }) {
 const local_8e5652b5 = symbol_136(() =>
   symbol_138(
     () => import("./routes/auth-layout.js"),
-    local_942b406f([39, 40]),
+    local_342c144d([39, 40]),
   ).then((arg) => ({
     default: arg.AuthLayout,
   })),
@@ -62642,7 +62686,7 @@ function fn_2fc4e490({ route: arg }) {
 }
 let local_0a9fda83_33 = null;
 let local_0a9fda83_34 = null;
-function fn_7cd89e69() {
+function fn_8b77c2d8() {
   if (local_0a9fda83_33) {
     return Promise.resolve(local_0a9fda83_33);
   }
@@ -62650,8 +62694,8 @@ function fn_7cd89e69() {
     local_0a9fda83_34 ||
       (local_0a9fda83_34 = fn_55804296(() =>
         symbol_138(
-          () => import("./shared/route-ffcabb2cd5ed.js"),
-          local_942b406f([41, 42, 43, 1, 15, 14, 37, 26, 13, 21, 44, 45]),
+          () => import("./shared/route-035a2aded9dd.js"),
+          local_342c144d([41, 42, 43, 1, 15, 14, 37, 26, 13, 21, 44, 45]),
         ),
       )
         .then((arg) => {
@@ -62674,7 +62718,7 @@ function fn_8ac5b2f1(arg) {
     }
     let local = true;
     local_4(false);
-    fn_7cd89e69()
+    fn_8b77c2d8()
       .then((arg) => {
         if (local) {
           local_2(() => arg);
@@ -62711,7 +62755,7 @@ function fn_8ac5b2f1(arg) {
 const local_1757783e = symbol_136(() =>
   symbol_138(
     () => import("./routes/global-video-player.js"),
-    local_942b406f([46, 37, 47]),
+    local_342c144d([46, 37, 47]),
   ).then((arg) => ({
     default: arg.GlobalVideoPlayer,
   })),
@@ -62720,7 +62764,7 @@ fn_dda86da6();
 const local_3f597d55 = symbol_136(() =>
   symbol_138(
     () => import("./routes/hashtag.js"),
-    local_942b406f([48, 15, 49]),
+    local_342c144d([48, 15, 49]),
   ).then((arg) => ({
     default: arg.Hashtag,
   })),
@@ -62728,7 +62772,7 @@ const local_3f597d55 = symbol_136(() =>
 const local_b5dfba78 = symbol_136(() =>
   symbol_138(
     () => import("./routes/profile.js"),
-    local_942b406f([50, 42, 43, 15, 9, 10, 51]),
+    local_342c144d([50, 42, 43, 15, 9, 10, 51]),
   ).then((arg) => ({
     default: arg.Profile,
   })),
@@ -62736,7 +62780,7 @@ const local_b5dfba78 = symbol_136(() =>
 const local_dd51dc2e = symbol_136(() =>
   symbol_138(
     () => import("./routes/post-page.js"),
-    local_942b406f([52, 15, 53]),
+    local_342c144d([52, 15, 53]),
   ).then((arg) => ({
     default: arg.PostPage,
   })),
@@ -62744,7 +62788,7 @@ const local_dd51dc2e = symbol_136(() =>
 const local_f096a0cf = symbol_136(() =>
   symbol_138(
     () => import("./routes/notifications.js"),
-    local_942b406f([54, 11, 3, 4, 12, 43, 55]),
+    local_342c144d([54, 11, 3, 4, 12, 43, 55]),
   ).then((arg) => ({
     default: arg.Notifications,
   })),
@@ -62752,7 +62796,7 @@ const local_f096a0cf = symbol_136(() =>
 const local_ef7f526d = symbol_136(() =>
   symbol_138(
     () => import("./routes/search.js"),
-    local_942b406f([56, 1, 57]),
+    local_342c144d([56, 1, 57]),
   ).then((arg) => ({
     default: arg.Search,
   })),
@@ -62760,7 +62804,7 @@ const local_ef7f526d = symbol_136(() =>
 const local_e757f6d6 = symbol_136(() =>
   symbol_138(
     () => import("./routes/shop-frame.js"),
-    local_942b406f([58, 59]),
+    local_342c144d([58, 59]),
   ).then((arg) => ({
     default: arg.ShopFrame,
   })),
@@ -62768,7 +62812,7 @@ const local_e757f6d6 = symbol_136(() =>
 const local_2f6a7e7d = symbol_136(() =>
   symbol_138(
     () => import("./routes/event-frame.js"),
-    local_942b406f([60, 61]),
+    local_342c144d([60, 61]),
   ).then((arg) => ({
     default: arg.EventFrame,
   })),
@@ -62776,7 +62820,7 @@ const local_2f6a7e7d = symbol_136(() =>
 const local_bce15d50 = symbol_136(() =>
   symbol_138(
     () => import("./routes/event-frame-2.js"),
-    local_942b406f([62, 63]),
+    local_342c144d([62, 63]),
   ).then((arg) => ({
     default: arg.EventFrame,
   })),
@@ -62815,7 +62859,7 @@ function fn_0c76ecb8({ children: arg }) {
 const local_13153565 = symbol_136(() =>
   symbol_138(
     () => import("./routes/delete-account.js"),
-    local_942b406f([64, 8, 15, 65]),
+    local_342c144d([64, 8, 15, 65]),
   ).then((arg) => ({
     default: arg.DeleteAccount,
   })),
@@ -62823,7 +62867,7 @@ const local_13153565 = symbol_136(() =>
 const local_c4da111f = symbol_136(() =>
   symbol_138(
     () => import("./routes/legal-documents-page.js"),
-    local_942b406f([66, 15, 67]),
+    local_342c144d([66, 15, 67]),
   ).then((arg) => ({
     default: arg.LegalDocumentsPage,
   })),
@@ -62831,7 +62875,7 @@ const local_c4da111f = symbol_136(() =>
 const local_c4da111f_2 = symbol_136(() =>
   symbol_138(
     () => import("./routes/legal-documents-page.js"),
-    local_942b406f([66, 15, 67]),
+    local_342c144d([66, 15, 67]),
   ).then((arg) => ({
     default: arg.LegalDocumentPage,
   })),
@@ -62839,7 +62883,7 @@ const local_c4da111f_2 = symbol_136(() =>
 const local_c4da111f_3 = symbol_136(() =>
   symbol_138(
     () => import("./routes/legal-documents-page.js"),
-    local_942b406f([66, 15, 67]),
+    local_342c144d([66, 15, 67]),
   ).then((arg) => ({
     default: arg.LegalHistoryPage,
   })),
@@ -62847,7 +62891,7 @@ const local_c4da111f_3 = symbol_136(() =>
 const local_7e8db683 = symbol_136(() =>
   symbol_138(
     () => import("./routes/external-link.js"),
-    local_942b406f([68, 15, 12, 69]),
+    local_342c144d([68, 15, 12, 69]),
   ).then((arg) => ({
     default: arg.ExternalLink,
   })),
@@ -62855,7 +62899,7 @@ const local_7e8db683 = symbol_136(() =>
 const local_abff2b23 = symbol_136(() =>
   symbol_138(
     () => import("./routes/support.js"),
-    local_942b406f([70, 15, 71]),
+    local_342c144d([70, 15, 71]),
   ).then((arg) => ({
     default: arg.Support,
   })),
@@ -62863,7 +62907,7 @@ const local_abff2b23 = symbol_136(() =>
 const local_98c5ab21 = symbol_136(() =>
   symbol_138(
     () => import("./routes/events-page.js"),
-    local_942b406f([72, 73]),
+    local_342c144d([72, 73]),
   ).then((arg) => ({
     default: arg.EventsPage,
   })),
@@ -62871,7 +62915,7 @@ const local_98c5ab21 = symbol_136(() =>
 const local_3640f490 = symbol_136(() =>
   symbol_138(
     () => import("./routes/login.js"),
-    local_942b406f([74, 75, 76, 77, 78, 79, 80, 81]),
+    local_342c144d([74, 75, 76, 77, 78, 79, 80, 81]),
   ).then((arg) => ({
     default: arg.Login,
   })),
@@ -62879,7 +62923,7 @@ const local_3640f490 = symbol_136(() =>
 const local_8fdc18ed = symbol_136(() =>
   symbol_138(
     () => import("./routes/register.js"),
-    local_942b406f([82, 75, 76, 77]),
+    local_342c144d([82, 75, 76, 77]),
   ).then((arg) => ({
     default: arg.Register,
   })),
@@ -62887,7 +62931,7 @@ const local_8fdc18ed = symbol_136(() =>
 const local_326ccdf5 = symbol_136(() =>
   symbol_138(
     () => import("./routes/forgot-password.js"),
-    local_942b406f([83, 76, 77, 78, 79, 80, 84]),
+    local_342c144d([83, 76, 77, 78, 79, 80, 84]),
   ).then((arg) => ({
     default: arg.ForgotPassword,
   })),
@@ -62895,7 +62939,7 @@ const local_326ccdf5 = symbol_136(() =>
 const local_ed3a5f6b = symbol_136(() =>
   symbol_138(
     () => import("./routes/reset-password.js"),
-    local_942b406f([85, 80, 86]),
+    local_342c144d([85, 80, 86]),
   ).then((arg) => ({
     default: arg.ResetPassword,
   })),
@@ -62908,7 +62952,7 @@ const local_5926c003 = symbol_136(() =>
 const local_df5e24cd = symbol_136(() =>
   symbol_138(
     () => import("./routes/onboarding.js"),
-    local_942b406f([87, 88]),
+    local_342c144d([87, 88]),
   ).then((arg) => ({
     default: arg.Onboarding,
   })),
@@ -63428,6 +63472,7 @@ export {
   symbol_278,
   symbol_279,
   symbol_280,
+  phoneSettingsTermsNotice,
   symbol_281,
   symbol_282,
   symbol_283,

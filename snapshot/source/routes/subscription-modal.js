@@ -9,79 +9,80 @@ import {
   symbol_222 as imported_8,
   symbol_003 as imported_9,
   symbol_281 as imported_10,
-  symbol_083 as imported_11,
-  symbol_079 as imported_12,
-  symbol_012 as imported_13,
-  symbol_080 as imported_14,
-  symbol_081 as imported_15,
-  symbol_201 as imported_16,
-  symbol_137 as imported_17,
-  symbol_202 as imported_18,
-  symbol_052 as imported_19,
-  symbol_147 as imported_20,
-  symbol_203 as imported_21,
-  symbol_002 as imported_22,
-  symbol_282 as imported_23,
-  symbol_090 as imported_24,
-  symbol_291 as imported_25,
-  symbol_204 as imported_26,
-  symbol_074 as imported_27,
-  symbol_020 as imported_28,
-  symbol_205 as imported_29,
-  symbol_001 as imported_30,
+  phoneSettingsTermsNotice as imported_11,
+  symbol_083 as imported_12,
+  symbol_079 as imported_13,
+  symbol_012 as imported_14,
+  symbol_080 as imported_15,
+  symbol_081 as imported_16,
+  symbol_201 as imported_17,
+  symbol_137 as imported_18,
+  symbol_202 as imported_19,
+  symbol_052 as imported_20,
+  symbol_147 as imported_21,
+  symbol_203 as imported_22,
+  symbol_002 as imported_23,
+  symbol_282 as imported_24,
+  symbol_090 as imported_25,
+  symbol_291 as imported_26,
+  symbol_204 as imported_27,
+  symbol_074 as imported_28,
+  symbol_020 as imported_29,
+  symbol_205 as imported_30,
+  symbol_001 as imported_31,
   symbol_139 as subscriptionApi,
-  symbol_060 as imported_31,
-  symbol_045 as imported_32,
-  symbol_206 as imported_33,
-  symbol_207 as imported_34,
-  symbol_097 as imported_35,
-  symbol_297 as imported_36,
-  symbol_208 as imported_37,
-  symbol_006 as imported_38,
-  symbol_007 as imported_39,
-  symbol_293 as imported_40,
-  symbol_285 as imported_41,
-  symbol_028 as imported_42,
-  symbol_093 as imported_43,
-  symbol_157 as imported_44,
-  symbol_296 as imported_45,
-  symbol_017 as imported_46,
-  symbol_082 as imported_47,
-  symbol_209 as imported_48,
-  symbol_284 as imported_49,
-  symbol_286 as imported_50,
-  symbol_299 as imported_51,
-  symbol_300 as imported_52,
-  symbol_008 as imported_53,
-  symbol_210 as imported_54,
-  symbol_160 as imported_55,
-  symbol_048 as imported_56,
-  symbol_103 as imported_57,
-  symbol_065 as imported_58,
-  symbol_211 as imported_59,
-  symbol_095 as imported_60,
-  symbol_072 as imported_61,
-  symbol_084 as imported_62,
-  symbol_124 as imported_63,
-  symbol_098 as imported_64,
-  symbol_031 as imported_65,
-  symbol_161 as imported_66,
-  symbol_212 as imported_67,
-  symbol_162 as imported_68,
+  symbol_060 as imported_32,
+  symbol_045 as imported_33,
+  symbol_206 as imported_34,
+  symbol_207 as imported_35,
+  symbol_097 as imported_36,
+  symbol_297 as imported_37,
+  symbol_208 as imported_38,
+  symbol_006 as imported_39,
+  symbol_007 as imported_40,
+  symbol_293 as imported_41,
+  symbol_285 as imported_42,
+  symbol_028 as imported_43,
+  symbol_093 as imported_44,
+  symbol_157 as imported_45,
+  symbol_296 as imported_46,
+  symbol_017 as imported_47,
+  symbol_082 as imported_48,
+  symbol_209 as imported_49,
+  symbol_284 as imported_50,
+  symbol_286 as imported_51,
+  symbol_299 as imported_52,
+  symbol_300 as imported_53,
+  symbol_008 as imported_54,
+  symbol_210 as imported_55,
+  symbol_160 as imported_56,
+  symbol_048 as imported_57,
+  symbol_103 as imported_58,
+  symbol_065 as imported_59,
+  symbol_211 as imported_60,
+  symbol_095 as imported_61,
+  symbol_072 as imported_62,
+  symbol_084 as imported_63,
+  symbol_124 as imported_64,
+  symbol_098 as imported_65,
+  symbol_031 as imported_66,
+  symbol_161 as imported_67,
+  symbol_212 as imported_68,
+  symbol_162 as imported_69,
   symbol_067 as useSettingsStore,
 } from "../entry-2.js";
-import { G as GiftSubscriptionModal } from "../shared/index-46813a09523b.js";
-import { M as imported_69 } from "../shared/mobile-subscription-warning-84f83504006c.js";
-import { ConfirmModal as imported_70 } from "../shared/index-625ab62b0a53.js";
+import { G as GiftSubscriptionModal } from "../shared/index-bc9c7ed51408.js";
+import { M as imported_70 } from "../shared/mobile-subscription-warning-713812dc3dca.js";
+import { ConfirmModal as imported_71 } from "../shared/index-4a0cdc3a1dbd.js";
 import {
   symbol_002 as SubscriptionModal,
-  symbol_001 as imported_71,
-} from "../shared/index-32ead99ccbcc.js";
-import { I as imported_72 } from "../components/icon-chevron-down-71828b1019d8.js";
-import { I as imported_73 } from "../components/icon-chevron-right-62196eed1a92.js";
-import { I as imported_74 } from "../components/icon-chevron-left-1012aa4dcaa3.js";
-import "../shared/use-purchase-dialog-ab7fa67f9129.js";
-import "../components/icon-info-5142c4c50cdb.js";
+  symbol_001 as imported_72,
+} from "../shared/index-15c597b836cb.js";
+import { I as imported_73 } from "../components/icon-chevron-down-f987fe0408d0.js";
+import { I as imported_74 } from "../components/icon-chevron-right-cdb5886e5305.js";
+import { I as imported_75 } from "../components/icon-chevron-left-af126faf900e.js";
+import "../shared/use-purchase-dialog-984ef65b615d.js";
+import "../components/icon-info-97fe231b3d9d.js";
 const local_a008ba72 = ({ size: arg = 18 }) =>
   imported("svg", {
     xmlns: "http://www.w3.org/2000/svg",
@@ -487,15 +488,15 @@ export function fn_2572ab35({ onClose: arg, onBack: arg_2 }) {
     }
     local_8(true);
     try {
-      await imported_12.changePassword({
+      await imported_13.changePassword({
         oldPassword: local,
         newPassword: local_3,
       });
-      await imported_13.getState().logout();
+      await imported_14.getState().logout();
       arg();
     } catch (error) {
-      if (imported_14(error)) {
-        if (error.code === imported_15.ACCOUNT_CURRENT_PASSWORD_INCORRECT) {
+      if (imported_15(error)) {
+        if (error.code === imported_16.ACCOUNT_CURRENT_PASSWORD_INCORRECT) {
           local_12({
             currentPassword: "Неверный текущий пароль",
           });
@@ -504,7 +505,7 @@ export function fn_2572ab35({ onClose: arg, onBack: arg_2 }) {
             newPassword: "Новый пароль должен отличаться от текущего",
           });
         } else if (
-          error.code === imported_15.VALIDATION_ERROR &&
+          error.code === imported_16.VALIDATION_ERROR &&
           !error.errors
         ) {
           local_12({
@@ -517,12 +518,12 @@ export function fn_2572ab35({ onClose: arg, onBack: arg_2 }) {
         } else if (error.errors) {
           const local = {};
           for (const [local, local_2] of Object.entries(error.errors)) {
-            local[local] = imported_16(local_2[0] || "Ошибка валидации");
+            local[local] = imported_17(local_2[0] || "Ошибка валидации");
           }
           local_12(local);
         } else {
           local_10(
-            imported_17(
+            imported_18(
               error.code,
               error.message || "Не удалось сменить пароль",
             ),
@@ -536,7 +537,7 @@ export function fn_2572ab35({ onClose: arg, onBack: arg_2 }) {
     }
   };
   const local_14 = local.length > 0 && local_3.length > 0 && local_5.length > 0;
-  return imported(imported_11, {
+  return imported(imported_12, {
     onClose: arg_2,
     title: "Смена пароля",
     children: imported("form", {
@@ -649,10 +650,10 @@ const local_e5cc91d8 = {
 };
 export function fn_081d8787({ onClose: arg }) {
   const local = async () => {
-    await imported_13.getState().deleteAccount();
+    await imported_14.getState().deleteAccount();
     arg();
   };
-  return imported(imported_11, {
+  return imported(imported_12, {
     onClose: arg,
     showHeader: false,
     children: imported("div", {
@@ -669,7 +670,7 @@ export function fn_081d8787({ onClose: arg }) {
         }),
         imported("p", {
           className: local_e5cc91d8.subtitle,
-          children: imported(imported_69, {}),
+          children: imported(imported_70, {}),
         }),
         imported("div", {
           className: local_e5cc91d8.actions,
@@ -846,16 +847,16 @@ const local_98798dac = {
   mobileBack: local_33f43040,
   mobileHeaderTitle: local_57bda57c,
 };
-const local_0a5f369b = imported_18(function (
+const local_0a5f369b = imported_19(function (
   { onDirtyChange: arg, onSavingChange: arg_2, onClose: arg_3 },
   arg_4,
 ) {
-  const local = imported_13((arg) => arg.profile);
-  const local_2 = imported_13((arg) => arg.logout);
-  const local_3 = imported_13((arg) => arg.isLoggingOut);
-  const { openModal: local_4, closeModal: local_5 } = imported_19();
-  const local_6 = imported_20();
-  const [local_7] = imported_21();
+  const local = imported_14((arg) => arg.profile);
+  const local_2 = imported_14((arg) => arg.logout);
+  const local_3 = imported_14((arg) => arg.isLoggingOut);
+  const { openModal: local_4, closeModal: local_5 } = imported_20();
+  const local_6 = imported_21();
+  const [local_7] = imported_22();
   const local_8 = local_7?.url || window.location.pathname;
   const [local_9, local_10] = imported_8(true);
   const [local_11, local_12] = imported_8(false);
@@ -871,9 +872,9 @@ const local_0a5f369b = imported_18(function (
   });
   const [local_23, local_24] = imported_8([]);
   const [local_25, local_26] = imported_8(null);
-  const local_27 = imported_22(null);
+  const local_27 = imported_23(null);
   const [local_28, local_29] = imported_8(true);
-  imported_23(() => {
+  imported_24(() => {
     if (local) {
       const local = {
         name: local.displayName,
@@ -889,8 +890,8 @@ const local_0a5f369b = imported_18(function (
       local_27.current = local_2;
     }
   }, [local]);
-  imported_23(() => {
-    imported_24
+  imported_24(() => {
+    imported_25
       .getMyPins()
       .then((arg) => {
         local_24(arg.pins);
@@ -905,13 +906,13 @@ const local_0a5f369b = imported_18(function (
       .catch(() => local_24([]))
       .finally(() => local_29(false));
   }, []);
-  imported_23(() => {
+  imported_24(() => {
     arg(local_13);
   }, [local_13]);
-  imported_23(() => {
+  imported_24(() => {
     arg_2(local_11);
   }, [local_11]);
-  const local_30 = imported_25(
+  const local_30 = imported_26(
     (arg, arg_2) => {
       if (!local_19) {
         return false;
@@ -943,7 +944,7 @@ const local_0a5f369b = imported_18(function (
       return local;
     });
   };
-  const local_32 = imported_25(
+  const local_32 = imported_26(
     (arg) => {
       const local = local_25?.slug === arg.slug ? null : arg;
       local_26(local);
@@ -965,7 +966,7 @@ const local_0a5f369b = imported_18(function (
         local_19 &&
         Object.keys(local_21).some((arg) => local_21[arg] !== local_19[arg])
       ) {
-        await imported_24.updateProfile({
+        await imported_25.updateProfile({
           displayName: local_21.name,
           username: local_21.username || undefined,
           bio: local_21.bio || null,
@@ -973,16 +974,16 @@ const local_0a5f369b = imported_18(function (
       }
       (local_25?.slug ?? null) !== (local_27.current?.slug ?? null) &&
         (local_25
-          ? await imported_24.setActivePin(local_25.slug)
-          : await imported_24.removeActivePin());
+          ? await imported_25.setActivePin(local_25.slug)
+          : await imported_25.removeActivePin());
       local_20({
         ...local_21,
       });
       local_27.current = local_25;
       local_14(false);
-      const local = imported_13.getState().profile;
+      const local = imported_14.getState().profile;
       if (local) {
-        imported_13.getState().setProfile({
+        imported_14.getState().setProfile({
           ...local,
           displayName: local_21.name,
           username: local_21.username,
@@ -995,20 +996,20 @@ const local_0a5f369b = imported_18(function (
         local_2 !== local &&
         (local_8 === `/@${local}` || local_8 === `/@${local?.id}`)
       ) {
-        imported_30(`/@${local_2}`);
+        imported_31(`/@${local_2}`);
       }
     } catch (error) {
       console.error("Failed to save profile:", error);
-      if (imported_14(error)) {
+      if (imported_15(error)) {
         if (error.errors) {
           const local = {};
           for (const [local, local_2] of Object.entries(error.errors)) {
-            local[local] = imported_16(local_2[0] || "Ошибка валидации");
+            local[local] = imported_17(local_2[0] || "Ошибка валидации");
           }
           local_16(local);
         } else {
           local_18(
-            imported_17(
+            imported_18(
               error.code,
               error.message || "Не удалось сохранить изменения",
             ),
@@ -1030,22 +1031,22 @@ const local_0a5f369b = imported_18(function (
       local_14(false);
     }
   };
-  imported_26(arg_4, () => ({
+  imported_27(arg_4, () => ({
     save: local_33,
     discard: local_34,
   }));
   if (local_9) {
-    return imported(imported_28, {
+    return imported(imported_29, {
       children: [
         imported("h2", {
           className: local_98798dac.contentTitle,
           children: "Аккаунт",
         }),
-        imported(imported_27, {}),
+        imported(imported_28, {}),
       ],
     });
   }
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -1254,7 +1255,7 @@ const local_0a5f369b = imported_18(function (
               }
             },
             children: [
-              imported(imported_29, {
+              imported(imported_30, {
                 size: 20,
               }),
               imported("span", {
@@ -1324,7 +1325,7 @@ export function fn_bc6396a2({
       }
     }
   };
-  return imported(imported_11, {
+  return imported(imported_12, {
     onClose: arg_3,
     showHeader: false,
     children: imported("div", {
@@ -1393,7 +1394,7 @@ export function fn_abc06512({ onConfirm: arg, onClose: arg_2 }) {
       }
     }
   };
-  return imported(imported_11, {
+  return imported(imported_12, {
     onClose: arg_2,
     showHeader: false,
     children: imported("div", {
@@ -1496,7 +1497,7 @@ function fn_486ae540(arg) {
 }
 const local_f06debfc = 5;
 function fn_6dcb824e() {
-  const local = imported_13((arg) => arg.profile);
+  const local = imported_14((arg) => arg.profile);
   const [local_2, local_3] = imported_8(false);
   const [local_4, local_5] = imported_8(false);
   const [local_6, local_7] = imported_8(false);
@@ -1506,13 +1507,13 @@ function fn_6dcb824e() {
   const [local_14, local_15] = imported_8(false);
   const [local_16, local_17] = imported_8(null);
   const [local_18, local_19] = imported_8(false);
-  imported_23(() => {
+  imported_24(() => {
     subscriptionApi
       .getStatus()
       .then((arg) => local_19(!!arg.recurringEnabled))
       .catch(() => local_19(false));
   }, []);
-  imported_23(() => {
+  imported_24(() => {
     let local = false;
     const local_2 = local?.id;
     const local_3 = () => {
@@ -1520,7 +1521,7 @@ function fn_6dcb824e() {
       subscriptionApi
         .getMethods()
         .then((arg) => {
-          if (!local && imported_13.getState().profile?.id === local_2) {
+          if (!local && imported_14.getState().profile?.id === local_2) {
             local_9(arg);
           }
         })
@@ -1560,7 +1561,7 @@ function fn_6dcb824e() {
         })),
       );
     } catch {
-      imported_32.error("Не удалось изменить основной способ оплаты");
+      imported_33.error("Не удалось изменить основной способ оплаты");
     }
   };
   const local_22 = async (arg) => {
@@ -1568,7 +1569,7 @@ function fn_6dcb824e() {
       const local = await subscriptionApi.deleteMethod(arg.id);
       local_9((arg) => arg.filter((arg) => arg.id !== arg.id));
       if (local.autoRenewalDisabled && local?.subscription) {
-        imported_13.getState().setProfile({
+        imported_14.getState().setProfile({
           ...local,
           subscription: {
             ...local.subscription,
@@ -1578,7 +1579,7 @@ function fn_6dcb824e() {
       }
       local_20();
     } catch {
-      imported_32.error("Не удалось отвязать карту");
+      imported_33.error("Не удалось отвязать карту");
     }
   };
   const local_23 = async (arg) => {
@@ -1593,7 +1594,7 @@ function fn_6dcb824e() {
       const local_2 = local.error;
       if (local_2 || !local.confirmationUrl) {
         local?.close();
-        imported_32.error(local_2 || "Привязка карт временно недоступна");
+        imported_33.error(local_2 || "Привязка карт временно недоступна");
         return;
       }
       if (local) {
@@ -1603,7 +1604,7 @@ function fn_6dcb824e() {
       }
     } catch (error) {
       local?.close();
-      imported_32.error(
+      imported_33.error(
         error instanceof Error && error.message
           ? error.message
           : "Привязка карт временно недоступна",
@@ -1623,7 +1624,7 @@ function fn_6dcb824e() {
   });
   const local_25 =
     local_18 && !local_10 && local_8.some((arg) => arg.canAutoRenew === true);
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -1753,8 +1754,8 @@ function fn_6dcb824e() {
                 imported("div", {
                   className: local_98798dac.paymentMethodsList,
                   children: local_10
-                    ? imported(imported_27, {})
-                    : imported(imported_28, {
+                    ? imported(imported_28, {})
+                    : imported(imported_29, {
                         children: [
                           local_24.map((arg) => {
                             const local =
@@ -1836,7 +1837,7 @@ function fn_6dcb824e() {
                             }),
                           local_8.length < local_f06debfc
                             ? local_14
-                              ? imported(imported_28, {
+                              ? imported(imported_29, {
                                   children: [
                                     imported("button", {
                                       type: "button",
@@ -1883,7 +1884,7 @@ function fn_6dcb824e() {
                                     imported("span", {
                                       className:
                                         local_98798dac.paymentMethodIcon,
-                                      children: imported(imported_31, {
+                                      children: imported(imported_32, {
                                         size: 16,
                                       }),
                                     }),
@@ -1913,7 +1914,7 @@ function fn_6dcb824e() {
           expiresAt: local.subscription.expiresAt,
           onConfirm: async () => {
             const local = await subscriptionApi.setAutoRenewal(false);
-            imported_13.getState().setProfile({
+            imported_14.getState().setProfile({
               ...local,
               subscription: {
                 ...local.subscription,
@@ -1930,11 +1931,11 @@ function fn_6dcb824e() {
             local_9(local);
             if (!local.some((arg) => arg.canAutoRenew === true)) {
               local_5(false);
-              imported_32.error("Сначала добавьте и подтвердите способ оплаты");
+              imported_33.error("Сначала добавьте и подтвердите способ оплаты");
               return;
             }
             const local_2 = await subscriptionApi.setAutoRenewal(true);
-            imported_13.getState().setProfile({
+            imported_14.getState().setProfile({
               ...local,
               subscription: {
                 ...local.subscription,
@@ -1950,7 +1951,7 @@ function fn_6dcb824e() {
           onClose: () => local_5(false),
         }),
       local_16 &&
-        imported(imported_70, {
+        imported(imported_71, {
           title: "Отвязать способ оплаты?",
           message: `${fn_102c5470(local_16)} будет отвязан. Это действие нельзя отменить.`,
           confirmText: "Отвязать",
@@ -1994,9 +1995,9 @@ function fn_1845876d({
   disabled: arg_4,
 }) {
   const [local, local_2] = imported_8(false);
-  const local_3 = imported_22(null);
+  const local_3 = imported_23(null);
   const local_4 = arg_2.find((arg) => arg.value === arg);
-  imported_23(() => {
+  imported_24(() => {
     const local = (arg) => {
       if (local_3.current && !local_3.current.contains(arg.target)) {
         local_2(false);
@@ -2032,7 +2033,7 @@ function fn_1845876d({
             className: local_28704e24.selectedValue,
             children: local_4?.label,
           }),
-          imported(imported_72, {
+          imported(imported_73, {
             size: 16,
           }),
         ],
@@ -2098,7 +2099,7 @@ const local_bfddd7ce = [
 ];
 function fn_92ca2ba3() {
   const { theme: local, setTheme: local_2 } = local_703810da();
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -2136,7 +2137,7 @@ function fn_92ca2ba3() {
     ],
   });
 }
-async function fn_007c8a7a(arg, arg_2, arg_3, arg_4 = false, arg_5 = "direct") {
+async function fn_e0805987(arg, arg_2, arg_3, arg_4 = false, arg_5 = "direct") {
   const local = await fetch(`/api/v1/auth${arg_2}`, {
     method: arg,
     credentials: "include",
@@ -2149,8 +2150,12 @@ async function fn_007c8a7a(arg, arg_2, arg_3, arg_4 = false, arg_5 = "direct") {
         ? {
             "X-ITD-Phone-Method": "reverse",
           }
-        : {}),
-      ...imported_34(),
+        : arg_2 === "/phone/change"
+          ? {
+              "X-ITD-Phone-Message": "1",
+            }
+          : {}),
+      ...imported_35(),
     },
     ...(arg_3
       ? {
@@ -2168,19 +2173,19 @@ async function fn_007c8a7a(arg, arg_2, arg_3, arg_4 = false, arg_5 = "direct") {
     local.status === 401 &&
     !arg_4 &&
     (!local_3?.code || local_3.code === "UNAUTHORIZED") &&
-    (await imported_35())
+    (await imported_36())
   ) {
-    return fn_007c8a7a(arg, arg_2, arg_3, true, arg_5);
+    return fn_e0805987(arg, arg_2, arg_3, true, arg_5);
   }
   const local_4 = Math.max(
     Number(local_3?.retryIn) || 0,
     Number(local_3?.retryAfter) || 0,
     Number(local.headers.get("Retry-After")) || 0,
   );
-  throw new imported_36(
+  throw new imported_37(
     local_3?.code || (local.status === 401 ? "UNAUTHORIZED" : "REQUEST_FAILED"),
     local.status === 429 ? Math.max(local_4, 30) : local_4,
-    imported_37(local),
+    imported_38(local),
   );
 }
 function fn_d032fbfc(arg) {
@@ -2190,30 +2195,30 @@ function fn_d032fbfc(arg) {
   return arg.flowToken;
 }
 const local_04cca31f = {
-  methods: () => fn_007c8a7a("GET", "/methods"),
+  methods: () => fn_e0805987("GET", "/methods"),
   setPassword: (arg) =>
-    fn_007c8a7a("POST", "/set-password", {
+    fn_e0805987("POST", "/set-password", {
       password: arg,
     }),
   attachEmail: async (arg) =>
     fn_d032fbfc(
-      await fn_007c8a7a("POST", "/email/attach", {
+      await fn_e0805987("POST", "/email/attach", {
         email: arg,
       }),
     ),
   verifyEmail: (arg, arg_2, arg_3) =>
-    fn_007c8a7a("POST", "/verify-otp", {
+    fn_e0805987("POST", "/verify-otp", {
       email: arg,
       otp: arg_2,
       flowToken: arg_3,
     }),
   resendEmail: (arg, arg_2) =>
-    fn_007c8a7a("POST", "/email/resend-otp", {
+    fn_e0805987("POST", "/email/resend-otp", {
       email: arg,
       flowToken: arg_2,
     }),
   changePhone: async (arg, arg_2, arg_3 = "direct") => {
-    const local = await fn_007c8a7a(
+    const local = await fn_e0805987(
       "POST",
       "/phone/change",
       {
@@ -2224,25 +2229,25 @@ const local_04cca31f = {
       arg_3,
     );
     return {
-      ...imported_33(local),
+      ...imported_34(local),
       flowToken: fn_d032fbfc(local),
     };
   },
   resendPhone: async (arg, arg_2) =>
-    imported_33(
-      await fn_007c8a7a("POST", "/resend-otp", {
+    imported_34(
+      await fn_e0805987("POST", "/resend-otp", {
         phone: arg,
         flowToken: arg_2,
       }),
     ),
   changeEmail: async (arg) =>
     fn_d032fbfc(
-      await fn_007c8a7a("POST", "/email/change", {
+      await fn_e0805987("POST", "/email/change", {
         email: arg,
       }),
     ),
   verifyChange: async (arg, arg_2, arg_3) => {
-    const local = await fn_007c8a7a("POST", "/verify-otp", {
+    const local = await fn_e0805987("POST", "/verify-otp", {
       ...arg,
       otp: arg_2,
       flowToken: arg_3,
@@ -2261,14 +2266,14 @@ const local_04cca31f = {
     };
   },
   requestProof: async (arg, arg_2) => {
-    const local = await fn_007c8a7a("POST", "/change/proof", {
+    const local = await fn_e0805987("POST", "/change/proof", {
       changeToken: arg,
       method: arg_2,
     });
     return {
       sentTo: local.sentTo,
       delivery: local.delivery
-        ? imported_33({
+        ? imported_34({
             delivery: local.delivery,
             retryIn: 0,
           })
@@ -2276,20 +2281,20 @@ const local_04cca31f = {
     };
   },
   confirm: (arg, arg_2) =>
-    fn_007c8a7a("POST", "/change/confirm", {
+    fn_e0805987("POST", "/change/confirm", {
       changeToken: arg,
       ...arg_2,
     }),
   wait: (arg) =>
-    fn_007c8a7a("POST", "/change/wait", {
+    fn_e0805987("POST", "/change/wait", {
       changeToken: arg,
     }),
-  pending: async () => (await fn_007c8a7a("GET", "/change/pending")).requests,
+  pending: async () => (await fn_e0805987("GET", "/change/pending")).requests,
   cancelPending: (arg) =>
-    fn_007c8a7a("DELETE", `/change/pending/${encodeURIComponent(arg)}`),
+    fn_e0805987("DELETE", `/change/pending/${encodeURIComponent(arg)}`),
 };
 const local_45600a9b = (arg) => {
-  if (arg instanceof imported_36) {
+  if (arg instanceof imported_37) {
     return arg.code;
   }
   return "";
@@ -2338,14 +2343,14 @@ function fn_f369556a(arg, arg_2, arg_3 = false) {
           }
         : {}),
     }[local_45600a9b(arg)] ||
-    imported_38(arg) ||
-    imported_39(arg)
+    imported_39(arg) ||
+    imported_40(arg)
   );
 }
 function fn_20f2ed02() {
   const [local, local_2] = imported_8(0);
   const [local_3, local_4] = imported_8(() => Date.now());
-  imported_23(() => {
+  imported_24(() => {
     if (local <= Date.now()) {
       return;
     }
@@ -2370,7 +2375,7 @@ function fn_20f2ed02() {
 function fn_47c8dfb0(arg, arg_2) {
   const [local, local_2] = imported_8(false);
   const [local_3, local_4] = imported_8("");
-  const local_5 = imported_22(false);
+  const local_5 = imported_23(false);
   return {
     busy: local,
     error: local_3,
@@ -2384,7 +2389,7 @@ function fn_47c8dfb0(arg, arg_2) {
           await arg();
         } catch (error) {
           local_4(arg(error));
-          error instanceof imported_36 &&
+          error instanceof imported_37 &&
             error.retryIn &&
             arg_2?.(error.retryIn);
           arg_2?.(error);
@@ -2397,7 +2402,10 @@ function fn_47c8dfb0(arg, arg_2) {
   };
 }
 const local_482c1796 = (arg) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(arg);
-const local_b6c83f75 = (arg) => {
+const local_eaf27045 = (arg) => {
+  if (arg.channel === "message") {
+    return "Подтвердите номер";
+  }
   if (arg.channel === "sms") {
     return "Отправили SMS";
   }
@@ -2406,7 +2414,10 @@ const local_b6c83f75 = (arg) => {
   }
   return "Сейчас позвоним";
 };
-const local_f62db418 = (arg) => {
+const local_23c42e7a = (arg) => {
+  if (arg.channel === "message") {
+    return "Введите код из мессенджера";
+  }
   if (arg.channel === "sms") {
     return "Введите код из сообщения.";
   }
@@ -2516,22 +2527,22 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
       local_10(0);
     }
   };
-  return imported(imported_11, {
+  return imported(imported_12, {
     title: "Почта",
     onClose: arg,
-    className: imported_40.dialog,
+    className: imported_41.dialog,
     onBeforeClose: () => !local_11,
     children: imported("div", {
-      className: imported_40.dialogContent,
+      className: imported_41.dialogContent,
       children: imported("div", {
-        className: imported_40.card,
+        className: imported_41.card,
         children: [
           imported("h1", {
             children:
               local === "email" ? "Привязать почту" : "Подтвердите почту",
           }),
           imported("p", {
-            className: imported_40.description,
+            className: imported_41.description,
             children:
               local === "email"
                 ? "Пришлём код подтверждения на эту почту."
@@ -2539,11 +2550,11 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
           }),
           local === "email" &&
             imported("form", {
-              className: imported_40.form,
+              className: imported_41.form,
               onSubmit: local_15,
               children: [
                 imported("label", {
-                  className: imported_40.field,
+                  className: imported_41.field,
                   children: [
                     "Почта",
                     imported("input", {
@@ -2563,7 +2574,7 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
                 }),
                 local_12 &&
                   imported("p", {
-                    className: imported_40.error,
+                    className: imported_41.error,
                     role: "alert",
                     children: local_12,
                   }),
@@ -2582,10 +2593,10 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
             }),
           local === "code" &&
             imported("form", {
-              className: imported_40.form,
+              className: imported_41.form,
               onSubmit: local_16,
               children: [
-                imported(imported_41, {
+                imported(imported_42, {
                   value: local_7,
                   length: 6,
                   onChange: (arg) => {
@@ -2597,7 +2608,7 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
                 }),
                 local_12 &&
                   imported("p", {
-                    className: imported_40.error,
+                    className: imported_41.error,
                     role: "alert",
                     children: local_12,
                   }),
@@ -2611,7 +2622,7 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
                 }),
                 imported("button", {
                   type: "button",
-                  className: imported_40.link,
+                  className: imported_41.link,
                   disabled: local_11 || !!local_9,
                   onClick: local_17,
                   children: local_9
@@ -2620,7 +2631,7 @@ function fn_b4e36455({ onClose: arg, onAttached: arg_2 }) {
                 }),
                 imported("button", {
                   type: "button",
-                  className: imported_40.back,
+                  className: imported_41.back,
                   disabled: local_11,
                   onClick: local_18,
                   children: "Ошиблись в адресе? Изменить",
@@ -2662,7 +2673,7 @@ function fn_93035bce(arg, arg_2, arg_3) {
   }
   return "Код на старую почту";
 }
-function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
+function fn_42d07328({ kind: arg, methods: arg_2, onClose: arg_3 }) {
   const local = arg === "phone";
   const [local_2, local_3] = imported_8("value");
   const [local_4, local_5] = imported_8("ru");
@@ -2674,105 +2685,108 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
   const [local_16, local_17] = imported_8("");
   const [local_18, local_19] = imported_8("");
   const [local_20, local_21] = imported_8(null);
-  const [local_22, local_23] = imported_8([]);
-  const [local_24, local_25] = imported_8(false);
+  const local_22 = local_2 === "code" && local_20?.channel === "message";
+  const local_23 = local_22 && !local_20?.nextChannel;
+  const [local_24, local_25] = imported_8([]);
   const [local_26, local_27] = imported_8(false);
-  const [local_28, local_29] = imported_8(null);
-  const [local_30, local_31] = imported_8("");
-  const [local_32, local_33] = imported_8(null);
+  const [local_28, local_29] = imported_8(false);
+  const [local_30, local_31] = imported_8(null);
+  const [local_32, local_33] = imported_8("");
   const [local_34, local_35] = imported_8(null);
   const [local_36, local_37] = imported_8(null);
   const [local_38, local_39] = imported_8(null);
-  const [local_40, local_41] = fn_20f2ed02();
+  const [local_40, local_41] = imported_8(null);
   const [local_42, local_43] = fn_20f2ed02();
-  const [local_44, local_45] = imported_8(false);
-  const local_46 =
+  const [local_44, local_45] = fn_20f2ed02();
+  const [local_46, local_47] = imported_8(false);
+  const local_48 =
     local_2 === "code"
       ? !local
-      : local_2 === "proofCode" && !local_34?.delivery;
+      : local_2 === "proofCode" && !local_36?.delivery;
   const {
-    busy: local_47,
-    error: local_48,
-    setError: local_49,
-    run: local_50,
-  } = fn_47c8dfb0((arg) => fn_f369556a(arg, arg, local_46), local_41);
-  const local_51 = imported_25((arg) => local_11(arg), []);
-  const local_52 = imported_25(() => local_11(null), []);
-  const local_53 = imported_42();
-  const local_54 = imported_43(local_53, local_4);
-  const local_55 = imported_44(local_53, local_4);
-  const local_56 = local && !local_8 ? imported_45(local_4, local_6) : null;
-  const local_57 =
+    busy: local_49,
+    error: local_50,
+    setError: local_51,
+    run: local_52,
+  } = fn_47c8dfb0((arg) => fn_f369556a(arg, arg, local_48), local_43);
+  const local_53 = imported_26((arg) => local_11(arg), []);
+  const local_54 = imported_26(() => local_11(null), []);
+  const local_55 = imported_43();
+  const local_56 = imported_44(local_55, local_4);
+  const local_57 = local_56 || local_55?.message?.[local_4] === true;
+  const local_58 = imported_45(local_55, local_4);
+  const local_59 = local && !local_8 ? imported_46(local_4, local_6) : null;
+  const local_60 =
     local_2 === "code"
       ? (local_20?.codeLength ?? 6)
-      : (local_34?.delivery?.codeLength ?? 6);
-  const local_58 = local_22.length === local_57 && local_22.every(Boolean);
-  const local_59 = (arg = 0) => {
+      : (local_36?.delivery?.codeLength ?? 6);
+  const local_61 = local_24.length === local_60 && local_24.every(Boolean);
+  const local_62 = (arg = 0) => {
     local_3("value");
     local_19("");
     local_21(null);
-    local_23([]);
-    local_25(false);
+    local_25([]);
     local_27(false);
-    local_45(false);
+    local_29(false);
+    local_47(false);
     local_11(null);
     local_13((arg) => arg + 1);
-    local_43(arg);
-    local_49(imported_53);
+    local_45(arg);
+    local_51(imported_54);
   };
-  const local_60 = !!local_28?.proofs.includes("password");
-  const local_61 = (arg, arg_2) => {
-    local_39({
+  const local_63 = !!local_30?.proofs.includes("password");
+  const local_64 = (arg, arg_2) => {
+    local_41({
       title: arg,
       lede: arg_2,
     });
-    local_49("");
+    local_51("");
     local_3("result");
   };
-  const local_62 = (arg) => {
+  const local_65 = (arg) => {
     if (local_367ab72d.includes(local_45600a9b(arg))) {
-      local_61("Не получилось", fn_f369556a(arg, arg));
+      local_64("Не получилось", fn_f369556a(arg, arg));
     }
   };
-  const local_63 = () =>
-    local_61(
+  const local_66 = () =>
+    local_64(
       local ? "Номер изменён" : "Почта изменена",
       local
         ? `Теперь входите по номеру ${local_16}`
         : `Теперь входите по почте ${local_16}`,
     );
-  const local_64 = (arg, arg_2 = "direct") => {
+  const local_67 = (arg, arg_2 = "direct") => {
     arg.preventDefault();
     if (
-      local_47 ||
-      local_42 ||
-      (arg_2 === "direct" && (local_40 || (local && !local_54))) ||
-      (arg_2 === "reverse" && (!local || !local_55))
+      local_49 ||
+      local_44 ||
+      (arg_2 === "direct" && (local_42 || (local && !local_57))) ||
+      (arg_2 === "reverse" && (!local || !local_58))
     ) {
       return;
     }
     if (local) {
-      if (!local_56 || !local_10) {
+      if (!local_59 || !local_10) {
         return;
       }
       const local = local_10;
       local_11(null);
-      local_50(async () => {
+      local_52(async () => {
         try {
           const local = await local_04cca31f.changePhone(
-            local_56,
+            local_59,
             local,
             arg_2,
           );
-          local_45(false);
-          local_43(0);
-          local_27(arg_2 === "reverse");
-          local_25(false);
-          local_17(local_56);
+          local_47(false);
+          local_45(0);
+          local_29(arg_2 === "reverse");
+          local_27(false);
+          local_17(local_59);
           local_19(local.flowToken);
           local_21(local);
-          local_23(Array(local.codeLength).fill(""));
-          local_41(local.retryIn);
+          local_25(Array(local.codeLength).fill(""));
+          local_43(local.retryIn);
           local_3("code");
         } finally {
           local_13((arg) => arg + 1);
@@ -2782,31 +2796,31 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
     }
     const local = local_14.trim().toLowerCase();
     if (!local_482c1796(local)) {
-      local_49("Проверьте адрес почты.");
+      local_51("Проверьте адрес почты.");
       return;
     }
-    local_50(async () => {
+    local_52(async () => {
       local_19(await local_04cca31f.changeEmail(local));
       local_15(local);
       local_17(local);
       local_21(null);
-      local_23(Array(6).fill(""));
-      local_41(local_f06debfc_3);
+      local_25(Array(6).fill(""));
+      local_43(local_f06debfc_3);
       local_3("code");
     });
   };
-  const local_65 = (arg) => {
+  const local_68 = (arg) => {
     arg.preventDefault();
     if (
-      !local_58 ||
-      local_47 ||
+      !local_61 ||
+      local_49 ||
       (local_2 === "code" && local_20?.reverseOnly)
     ) {
       return;
     }
-    const local = local_22.join("");
+    const local = local_24.join("");
     if (local_2 === "code") {
-      local_50(
+      local_52(
         async () => {
           const local = await local_04cca31f.verifyChange(
             local
@@ -2819,125 +2833,125 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
             local,
             local_18,
           );
-          local_29(local);
-          local_31("");
-          local_41(0);
+          local_31(local);
+          local_33("");
+          local_43(0);
           local_3("proof");
         },
         (arg) => {
-          if (local && imported_51(arg)) {
-            local_59(arg.flowExpiresIn ?? 0);
+          if (local && imported_52(arg)) {
+            local_62(arg.flowExpiresIn ?? 0);
           } else {
-            local_23(Array(local_57).fill(""));
+            local_25(Array(local_60).fill(""));
           }
         },
       );
       return;
     }
-    if (local_28) {
-      local_50(
+    if (local_30) {
+      local_52(
         async () => {
-          await local_04cca31f.confirm(local_28.changeToken, {
+          await local_04cca31f.confirm(local_30.changeToken, {
             code: local,
           });
-          local_63();
+          local_66();
         },
         (arg) => {
-          local_23(Array(local_57).fill(""));
-          local_62(arg);
+          local_25(Array(local_60).fill(""));
+          local_65(arg);
         },
       );
     }
   };
-  const local_66 = () => {
-    if (!(local_47 || local_40)) {
-      local_50(
+  const local_69 = () => {
+    if (!(local_49 || local_42)) {
+      local_52(
         async () => {
-          if (local_2 === "proofCode" && local_28 && local_36) {
+          if (local_2 === "proofCode" && local_30 && local_38) {
             const local = await local_04cca31f.requestProof(
-              local_28.changeToken,
-              local_36,
+              local_30.changeToken,
+              local_38,
             );
-            local_35(local);
-            local_23(Array(local.delivery?.codeLength ?? 6).fill(""));
-            local_41(local_f06debfc_3);
+            local_37(local);
+            local_25(Array(local.delivery?.codeLength ?? 6).fill(""));
+            local_43(local_f06debfc_3);
           } else if (local) {
             const local = await local_04cca31f.resendPhone(local_16, local_18);
             local_21(local);
-            local_23(Array(local.codeLength).fill(""));
-            local_41(local.retryIn);
+            local_25(Array(local.codeLength).fill(""));
+            local_43(local.retryIn);
           } else {
             await local_04cca31f.resendEmail(local_16, local_18);
-            local_23(Array(6).fill(""));
-            local_41(local_f06debfc_3);
+            local_25(Array(6).fill(""));
+            local_43(local_f06debfc_3);
           }
         },
         local_2 === "proofCode"
-          ? local_62
+          ? local_65
           : (arg) => {
               local &&
-                imported_51(arg) &&
+                imported_52(arg) &&
                 (arg.flowExpiresIn > 0
-                  ? (local_45(true),
-                    local_43(arg.flowExpiresIn),
-                    local_49(imported_52))
-                  : local_59());
+                  ? (local_47(true),
+                    local_45(arg.flowExpiresIn),
+                    local_51(imported_53))
+                  : local_62());
             },
       );
     }
   };
-  const local_67 = (arg) => {
+  const local_70 = (arg) => {
     arg.preventDefault();
-    if (!(!local_28 || !local_30 || local_47)) {
-      local_33("password");
-      local_50(async () => {
-        await local_04cca31f.confirm(local_28.changeToken, {
-          password: local_30,
+    if (!(!local_30 || !local_32 || local_49)) {
+      local_35("password");
+      local_52(async () => {
+        await local_04cca31f.confirm(local_30.changeToken, {
+          password: local_32,
         });
-        local_63();
-      }, local_62).finally(() => local_33(null));
+        local_66();
+      }, local_65).finally(() => local_35(null));
     }
   };
-  const local_68 = (arg) => {
-    if (!(!local_28 || local_47)) {
-      local_33(arg);
-      local_50(async () => {
+  const local_71 = (arg) => {
+    if (!(!local_30 || local_49)) {
+      local_35(arg);
+      local_52(async () => {
         if (arg === "wait") {
-          const local = await local_04cca31f.wait(local_28.changeToken);
-          local_61(
+          const local = await local_04cca31f.wait(local_30.changeToken);
+          local_64(
             "Заявка принята",
             `${local ? "Номер" : "Почта"} сменится ${fn_9e6a953e(local.appliesAt)}. До этого заявку можно отменить в разделе «Безопасность»; на всех ваших устройствах придёт уведомление.`,
           );
           return;
         }
         const local = await local_04cca31f.requestProof(
-          local_28.changeToken,
+          local_30.changeToken,
           arg,
         );
-        local_37(arg);
-        local_35(local);
-        local_23(Array(local.delivery?.codeLength ?? 6).fill(""));
-        local_41(local_f06debfc_3);
+        local_39(arg);
+        local_37(local);
+        local_25(Array(local.delivery?.codeLength ?? 6).fill(""));
+        local_43(local_f06debfc_3);
         local_3("proofCode");
-      }, local_62).finally(() => local_33(null));
+      }, local_65).finally(() => local_35(null));
     }
   };
-  const local_69 = () => {
-    if (!local_47) {
-      local_49("");
-      local_41(0);
+  const local_72 = () => {
+    if (!local_49) {
+      local_51("");
+      local_43(0);
       if (local_2 === "proofCode") {
         local_3("proof");
       } else {
         local_3("value");
-        local_23([]);
+        local_25([]);
         local_11(null);
         local_13((arg) => arg + 1);
       }
     }
   };
-  const local_70 = local_34?.delivery ?? null;
-  const local_71 =
+  const local_73 = local_36?.delivery ?? null;
+  const local_74 =
     local_2 === "value"
       ? local
         ? "Новый номер"
@@ -2946,90 +2960,90 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
         ? local_20?.reverseOnly
           ? "Не удалось позвонить"
           : local_20
-            ? local_b6c83f75(local_20)
+            ? local_eaf27045(local_20)
             : "Код из письма"
         : local_2 === "proof"
           ? "Подтвердите смену"
           : local_2 === "proofCode"
-            ? local_70
-              ? local_b6c83f75(local_70)
+            ? local_73
+              ? local_eaf27045(local_73)
               : "Код из письма"
-            : local_38?.title;
-  const local_72 =
+            : local_40?.title;
+  const local_75 =
     local_2 === "value"
       ? local
-        ? local_54
-          ? "Позвоним на него, чтобы убедиться, что номер ваш."
+        ? local_57
+          ? "Запросите код, чтобы подтвердить новый номер."
           : "Подтвердите новый номер звонком."
         : "Пришлём на неё код, чтобы убедиться, что почта ваша."
       : local_2 === "code"
         ? local_20?.reverseOnly
           ? "Вы можете позвонить сами или повторить запрос позже."
           : local_20
-            ? local_f62db418(local_20)
+            ? local_23c42e7a(local_20)
             : `Отправили на ${local_16}.`
         : local_2 === "proof"
-          ? local_60
+          ? local_63
             ? "Введите пароль от аккаунта или выберите другой способ."
             : "Выберите, как подтвердить, что смену запросили вы."
           : local_2 === "proofCode"
-            ? local_70
-              ? local_f62db418(local_70)
-              : `Отправили на ${local_34?.sentTo ?? ""}.`
-            : local_38?.lede;
-  const local_73 =
+            ? local_73
+              ? local_23c42e7a(local_73)
+              : `Отправили на ${local_36?.sentTo ?? ""}.`
+            : local_40?.lede;
+  const local_76 =
     (local_2 === "code" && local_20) || local_2 === "proof"
       ? local_16
-      : local_2 === "proofCode" && local_70 && local_70.channel !== "push"
-        ? local_34?.sentTo
+      : local_2 === "proofCode" && local_73 && local_73.channel !== "push"
+        ? local_36?.sentTo
         : null;
-  const local_74 = local_28
+  const local_77 = local_30
     ? [
-        ...local_28.proofs
+        ...local_30.proofs
           .filter((arg) => arg !== "password")
           .map((arg) => [arg, fn_93035bce(arg, arg, arg_2)]),
-        ["wait", `Подождать ${fn_ab408515(local_28.waitDays)}`],
+        ["wait", `Подождать ${fn_ab408515(local_30.waitDays)}`],
       ]
     : [];
-  return imported(imported_11, {
+  return imported(imported_12, {
     title: local ? "Смена номера" : "Смена почты",
     onClose: arg_3,
-    className: imported_40.dialog,
-    onBeforeClose: () => !local_47,
+    className: imported_41.dialog,
+    onBeforeClose: () => !local_49,
     children: imported("div", {
-      className: imported_40.dialogContent,
+      className: imported_41.dialogContent,
       children: imported("div", {
-        className: imported_40.card,
+        className: imported_41.card,
         children: [
           imported("h1", {
             children:
-              local_24 && local_2 === "code" ? "Позвоните сами" : local_71,
+              local_26 && local_2 === "code" ? "Позвоните сами" : local_74,
           }),
-          local_73 &&
+          local_76 &&
             imported("p", {
-              className: imported_40.number,
-              children: local_73,
+              className: imported_41.number,
+              children: local_76,
             }),
           imported("p", {
-            className: imported_40.description,
+            className: imported_41.description,
             children:
-              local_24 && local_2 === "code"
+              local_26 && local_2 === "code"
                 ? "Позвоните на выданный номер с этого телефона. Код вводить не нужно."
-                : local_72,
+                : local_75,
           }),
           local_2 === "value" &&
             imported("form", {
-              className: imported_40.form,
-              onSubmit: local_64,
+              className: imported_41.form,
+              onSubmit: local_67,
               children: [
                 local
-                  ? imported(imported_28, {
+                  ? imported(imported_29, {
                       children: [
-                        imported(imported_46, {
+                        imported(imported_47, {
                           country: local_4,
                           digits: local_6,
                           error: local_8,
-                          disabled: local_47,
+                          disabled: local_49,
                           onChange: (arg, arg_2, arg_3) => {
                             if (arg !== local_4) {
                               local_11(null);
@@ -3038,13 +3052,13 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                             local_5(arg);
                             local_7(arg_2);
                             local_9(arg_3);
-                            local_49("");
+                            local_51("");
                           },
                         }),
                         imported("div", {
-                          className: imported_40.captcha,
+                          className: imported_41.captcha,
                           children: imported(
-                            imported_47,
+                            imported_48,
                             {
                               theme:
                                 document.documentElement.getAttribute(
@@ -3052,9 +3066,9 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                                 ) === "dark"
                                   ? "dark"
                                   : "light",
-                              onVerify: local_51,
-                              onExpire: local_52,
-                              onError: local_52,
+                              onVerify: local_53,
+                              onExpire: local_54,
+                              onError: local_54,
                             },
                             local_12,
                           ),
@@ -3062,7 +3076,7 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                       ],
                     })
                   : imported("label", {
-                      className: imported_40.field,
+                      className: imported_41.field,
                       children: [
                         "Новая почта",
                         imported("input", {
@@ -3074,94 +3088,97 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                           value: local_14,
                           onInput: (arg) => {
                             local_15(arg.currentTarget.value);
-                            local_49("");
+                            local_51("");
                           },
-                          disabled: local_47,
+                          disabled: local_49,
                         }),
                       ],
                     }),
-                (local_48 || local_8) &&
+                (local_50 || local_8) &&
                   imported("p", {
-                    className: imported_40.error,
+                    className: imported_41.error,
                     role: "alert",
-                    children: local_48 || local_8,
+                    children: local_50 || local_8,
                   }),
-                (!local || local_54) &&
+                (!local || local_57) &&
                   imported(imported_9, {
                     type: "submit",
                     size: "lg",
                     fullWidth: true,
-                    loading: local_47,
+                    loading: local_49,
                     disabled:
-                      !!local_40 ||
                       !!local_42 ||
-                      (local ? !local_56 || !local_10 : !local_14),
-                    children: local_40
-                      ? `Подождите ${local_40} с`
-                      : local_42
-                        ? `Новая проверка через ${local_42} с`
+                      !!local_44 ||
+                      (local ? !local_59 || !local_10 : !local_14),
+                    children: local_42
+                      ? `Подождите ${local_42} с`
+                      : local_44
+                        ? `Новая проверка через ${local_44} с`
                         : "Получить код",
                   }),
-                imported(imported_48, {
-                  available: local && !!local_56 && local_55,
-                  disabled: local_47 || !!local_42 || !local_10,
-                  onClick: (arg) => local_64(arg, "reverse"),
+                imported(imported_49, {
+                  available: local && !!local_59 && local_58,
+                  disabled: local_49 || !!local_44 || !local_10,
+                  onClick: (arg) => local_67(arg, "reverse"),
                 }),
-                imported(imported_10, {}),
+                local ? imported(imported_11, {}) : imported(imported_10, {}),
               ],
             }),
           (local_2 === "code" || local_2 === "proofCode") &&
             imported("form", {
-              className: imported_40.form,
-              onSubmit: local_65,
+              className: imported_41.form,
+              onSubmit: local_68,
               children: [
-                imported(imported_49, {
+                imported(imported_50, {
                   visible:
-                    local_2 !== "code" || (!local_24 && !local_20?.reverseOnly),
+                    local_2 !== "code" || (!local_26 && !local_20?.reverseOnly),
                   children: [
-                    imported(imported_41, {
-                      value: local_22,
-                      length: local_57,
+                    imported(imported_42, {
+                      value: local_24,
+                      length: local_60,
                       onChange: (arg) => {
-                        local_23(arg);
-                        local_49("");
+                        local_25(arg);
+                        local_51("");
                       },
-                      disabled: local_47,
-                      status: local_48 ? "error" : "idle",
+                      disabled: local_49,
+                      status: local_50 ? "error" : "idle",
                     }),
-                    local_48 &&
+                    local_50 &&
                       imported("p", {
-                        className: imported_40.error,
+                        className: imported_41.error,
                         role: "alert",
-                        children: local_48,
+                        children: local_50,
                       }),
                     imported(imported_9, {
                       type: "submit",
                       size: "lg",
                       fullWidth: true,
-                      loading: local_47,
-                      disabled: !local_58,
+                      loading: local_49,
+                      disabled: !local_61,
                       children:
                         local_2 === "code" ? "Продолжить" : "Подтвердить",
                     }),
-                    imported("button", {
-                      type: "button",
-                      className: imported_40.link,
-                      disabled: local_47 || !!local_40 || local_44,
-                      onClick: local_66,
-                      children: local_40
-                        ? `Отправить код повторно через ${local_40} с`
-                        : "Отправить код повторно",
-                    }),
-                    local_44 &&
+                    !local_23 &&
+                      imported("button", {
+                        type: "button",
+                        className: imported_41.link,
+                        disabled: local_49 || !!local_42 || local_46,
+                        onClick: local_69,
+                        children: local_42
+                          ? `${local_22 ? "Запросить звонок" : "Отправить код повторно"} через ${local_42} с`
+                          : local_22
+                            ? "Запросить звонок"
+                            : "Отправить код повторно",
+                      }),
+                    local_46 &&
                       imported(imported_9, {
                         type: "button",
                         fullWidth: true,
                         size: "lg",
-                        disabled: local_47 || !!local_42,
-                        onClick: () => local_59(),
-                        children: local_42
-                          ? `Новая проверка через ${local_42} с`
+                        disabled: local_49 || !!local_44,
+                        onClick: () => local_62(),
+                        children: local_44
+                          ? `Новая проверка через ${local_44} с`
                           : "Начать новую проверку",
                       }),
                   ],
@@ -3169,19 +3186,21 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                 local_2 === "code" &&
                   local &&
                   imported(
-                    imported_50,
+                    imported_51,
                     {
                       embedded: true,
-                      directEntry: local_26,
+                      fromMessenger: local_22,
+                      offerSelfCall: local_23,
+                      directEntry: local_28,
                       initialFailure: local_20?.reverseOnly,
                       phone: local_16,
                       flowToken: local_18,
                       authenticated: true,
-                      disabled: local_47,
-                      onRestart: () => local_59(),
+                      disabled: local_49,
+                      onRestart: () => local_62(),
                       onModeChange: (arg) => {
-                        local_25(arg);
-                        local_49("");
+                        local_27(arg);
+                        local_51("");
                       },
                       onComplete: async (arg) => {
                         if (
@@ -3191,9 +3210,9 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                         ) {
                           throw new Error("Invalid change confirmation");
                         }
-                        local_29(arg);
-                        local_31("");
-                        local_41(0);
+                        local_31(arg);
+                        local_33("");
+                        local_43(0);
                         local_3("proof");
                       },
                     },
@@ -3201,31 +3220,33 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                   ),
                 local_2 === "code" &&
                   local_20?.reverseOnly &&
-                  !local_24 &&
-                  imported(imported_28, {
+                  !local_26 &&
+                  imported(imported_29, {
                     children: [
-                      local_48 &&
+                      local_50 &&
                         imported("p", {
-                          className: imported_40.error,
+                          className: imported_41.error,
                           role: "alert",
-                          children: local_48,
+                          children: local_50,
                         }),
-                      imported("button", {
-                        type: "button",
-                        className: imported_40.link,
-                        disabled: local_47 || !!local_40,
-                        onClick: local_66,
-                        children: local_40
-                          ? `Повторить через ${local_40} с`
-                          : "Позвонить ещё раз",
-                      }),
+                      local_56 &&
+                        imported("button", {
+                          type: "button",
+                          className: imported_41.link,
+                          disabled: local_49 || !!local_42,
+                          onClick: local_69,
+                          children: local_42
+                            ? `Повторить через ${local_42} с`
+                            : "Позвонить ещё раз",
+                        }),
                     ],
                   }),
+                local_2 === "code" && local && imported(imported_11, {}),
                 imported("button", {
                   type: "button",
-                  className: imported_40.back,
-                  disabled: local_47,
-                  onClick: local_69,
+                  className: imported_41.back,
+                  disabled: local_49,
+                  onClick: local_72,
                   children:
                     local_2 === "code"
                       ? local
@@ -3236,16 +3257,16 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
               ],
             }),
           local_2 === "proof" &&
-            local_28 &&
+            local_30 &&
             imported("form", {
-              className: imported_40.form,
-              onSubmit: local_67,
+              className: imported_41.form,
+              onSubmit: local_70,
               children: [
-                local_60 &&
-                  imported(imported_28, {
+                local_63 &&
+                  imported(imported_29, {
                     children: [
                       imported("label", {
-                        className: imported_40.field,
+                        className: imported_41.field,
                         children: [
                           "Пароль",
                           imported("input", {
@@ -3253,12 +3274,12 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                             autoComplete: "current-password",
                             placeholder: "Пароль от аккаунта",
                             maxLength: 100,
-                            value: local_30,
+                            value: local_32,
                             onInput: (arg) => {
-                              local_31(arg.currentTarget.value);
-                              local_49("");
+                              local_33(arg.currentTarget.value);
+                              local_51("");
                             },
-                            disabled: local_47,
+                            disabled: local_49,
                           }),
                         ],
                       }),
@@ -3266,20 +3287,20 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                         type: "submit",
                         size: "lg",
                         fullWidth: true,
-                        loading: local_47 && local_32 === "password",
+                        loading: local_49 && local_34 === "password",
                         disabled:
-                          !local_30 || (local_47 && local_32 !== "password"),
+                          !local_32 || (local_49 && local_34 !== "password"),
                         children: "Подтвердить",
                       }),
                     ],
                   }),
-                local_48 &&
+                local_50 &&
                   imported("p", {
-                    className: imported_40.error,
+                    className: imported_41.error,
                     role: "alert",
-                    children: local_48,
+                    children: local_50,
                   }),
-                local_74.map(([arg, arg_2]) =>
+                local_77.map(([arg, arg_2]) =>
                   imported(
                     imported_9,
                     {
@@ -3287,9 +3308,9 @@ function fn_5ecb8629({ kind: arg, methods: arg_2, onClose: arg_3 }) {
                       variant: "secondary",
                       size: "lg",
                       fullWidth: true,
-                      loading: local_47 && local_32 === arg,
-                      disabled: local_47 && local_32 !== arg,
-                      onClick: () => local_68(arg),
+                      loading: local_49 && local_34 === arg,
+                      disabled: local_49 && local_34 !== arg,
+                      onClick: () => local_71(arg),
                       children: arg_2,
                     },
                     arg,
@@ -3339,21 +3360,21 @@ function fn_2a06d949({ onClose: arg, onSaved: arg_2 }) {
       });
     }
   };
-  return imported(imported_11, {
+  return imported(imported_12, {
     title: "Пароль",
     onClose: arg,
-    className: imported_40.dialog,
+    className: imported_41.dialog,
     onBeforeClose: () => !local_7,
     children: imported("div", {
-      className: imported_40.dialogContent,
+      className: imported_41.dialogContent,
       children: imported("div", {
-        className: imported_40.card,
+        className: imported_41.card,
         children: [
           imported("h1", {
             children: local_5 ? "Пароль создан" : "Создать пароль",
           }),
           imported("p", {
-            className: imported_40.description,
+            className: imported_41.description,
             children: local_5
               ? "Теперь можно входить с паролем по почте и по номеру."
               : "С паролем можно входить по почте и по номеру без кода.",
@@ -3366,11 +3387,11 @@ function fn_2a06d949({ onClose: arg, onSaved: arg_2 }) {
                 children: "Готово",
               })
             : imported("form", {
-                className: imported_40.form,
+                className: imported_41.form,
                 onSubmit: local_11,
                 children: [
                   imported("label", {
-                    className: imported_40.field,
+                    className: imported_41.field,
                     children: [
                       "Новый пароль",
                       imported("input", {
@@ -3388,7 +3409,7 @@ function fn_2a06d949({ onClose: arg, onSaved: arg_2 }) {
                     ],
                   }),
                   imported("label", {
-                    className: imported_40.field,
+                    className: imported_41.field,
                     children: [
                       "Повторите пароль",
                       imported("input", {
@@ -3406,12 +3427,12 @@ function fn_2a06d949({ onClose: arg, onSaved: arg_2 }) {
                     ],
                   }),
                   imported("p", {
-                    className: imported_40.terms,
+                    className: imported_41.terms,
                     children: local_12bca483,
                   }),
                   local_8 &&
                     imported("p", {
-                      className: imported_40.error,
+                      className: imported_41.error,
                       role: "alert",
                       children: local_8,
                     }),
@@ -3452,7 +3473,7 @@ function fn_5be740c2({ onChangePassword: arg }) {
       local_6("Не удалось загрузить способы входа. Попробуйте ещё раз.");
     }
   };
-  imported_23(() => {
+  imported_24(() => {
     local_15();
   }, []);
   const local_16 = () => {
@@ -3478,19 +3499,19 @@ function fn_5be740c2({ onChangePassword: arg }) {
         : "Привяжите почту, чтобы входить по ней и восстанавливать пароль."
       : "Создайте пароль, чтобы входить по почте и по номеру без кода."
     : null;
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("div", {
-        className: imported_40.rows,
+        className: imported_41.rows,
         children: [
           local_5 &&
             imported("div", {
-              className: imported_40.error,
+              className: imported_41.error,
               role: "alert",
               children: [
                 local_5,
                 imported("button", {
-                  className: imported_40.link,
+                  className: imported_41.link,
                   onClick: () => {
                     local_15();
                   },
@@ -3499,7 +3520,7 @@ function fn_5be740c2({ onChangePassword: arg }) {
               ],
             }),
           imported("div", {
-            className: imported_40.row,
+            className: imported_41.row,
             children: [
               imported("div", {
                 children: [
@@ -3529,7 +3550,7 @@ function fn_5be740c2({ onChangePassword: arg }) {
             ],
           }),
           imported("div", {
-            className: imported_40.row,
+            className: imported_41.row,
             children: [
               imported("div", {
                 children: [
@@ -3559,7 +3580,7 @@ function fn_5be740c2({ onChangePassword: arg }) {
             ],
           }),
           imported("div", {
-            className: imported_40.row,
+            className: imported_41.row,
             children: [
               imported("div", {
                 children: [
@@ -3590,20 +3611,20 @@ function fn_5be740c2({ onChangePassword: arg }) {
           }),
           local_18 &&
             imported("p", {
-              className: imported_40.hint,
+              className: imported_41.hint,
               children: local_18,
             }),
         ],
       }),
       local_3.length > 0 &&
         imported("div", {
-          className: imported_40.rows,
+          className: imported_41.rows,
           children: [
             local_3.map((arg) =>
               imported(
                 "div",
                 {
-                  className: imported_40.row,
+                  className: imported_41.row,
                   children: [
                     imported("div", {
                       children: [
@@ -3633,14 +3654,14 @@ function fn_5be740c2({ onChangePassword: arg }) {
               ),
             ),
             imported("p", {
-              className: imported_40.hint,
+              className: imported_41.hint,
               children:
                 "Смена применится сама в указанный срок. Если её запросили не вы — отмените заявку и смените пароль.",
             }),
           ],
         }),
       local_7 === "attachPhone" &&
-        imported(imported_54, {
+        imported(imported_55, {
           onClose: local_16,
         }),
       local_7 === "attachEmail" &&
@@ -3661,13 +3682,13 @@ function fn_5be740c2({ onChangePassword: arg }) {
       typeof local_7 === "object" &&
         local_7 &&
         local &&
-        imported(fn_5ecb8629, {
+        imported(fn_42d07328, {
           kind: local_7.change,
           methods: local,
           onClose: local_16,
         }),
       local_9 &&
-        imported(imported_55, {
+        imported(imported_56, {
           title: "Отменить смену?",
           message: `${local_9.kind === "phone" ? "Номер останется прежним" : "Почта останется прежней"}. Новую смену можно будет начать через сутки.`,
           onDismiss: () => {
@@ -3692,7 +3713,7 @@ function fn_5be740c2({ onChangePassword: arg }) {
           ],
         }),
       local_13 &&
-        imported(imported_55, {
+        imported(imported_56, {
           title: "Не удалось отменить",
           message: local_13,
           onDismiss: () => local_14(""),
@@ -3847,7 +3868,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
   const [local_5, local_6] = imported_8(null);
   const [local_7, local_8] = imported_8(null);
   const [local_9, local_10] = imported_8(false);
-  const local_11 = imported_25(async () => {
+  const local_11 = imported_26(async () => {
     local_4(true);
     local_6(null);
     try {
@@ -3858,11 +3879,11 @@ function fn_131f0f80({ onChangePassword: arg }) {
       local_4(false);
     }
   }, []);
-  imported_23(() => {
+  imported_24(() => {
     local_11();
   }, [local_11]);
   const [local_12, local_13] = imported_8(null);
-  const local_14 = imported_25(
+  const local_14 = imported_26(
     async (arg) => {
       local_8(arg.id);
       try {
@@ -3871,13 +3892,13 @@ function fn_131f0f80({ onChangePassword: arg }) {
           arg.isCurrent,
         );
         if (local) {
-          await imported_13.getState().logout({
+          await imported_14.getState().logout({
             sessionAlreadyRevoked: true,
           });
           return;
         }
         local_2((arg) => arg.filter((arg) => arg.id !== arg.id));
-        imported_32.success("Сессия завершена");
+        imported_33.success("Сессия завершена");
       } catch {
         local_11();
       } finally {
@@ -3886,11 +3907,11 @@ function fn_131f0f80({ onChangePassword: arg }) {
     },
     [local_11],
   );
-  const local_15 = imported_25(async () => {
+  const local_15 = imported_26(async () => {
     try {
       const local = await local_96437191.revokeOthers();
       local_10(false);
-      imported_32.success(
+      imported_33.success(
         local > 0 ? `Завершено сессий: ${local}` : "Других активных сессий нет",
       );
       await local_11();
@@ -3902,7 +3923,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
     }
     return arg + 1;
   }, 0);
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -3932,7 +3953,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
             ],
           }),
           local_3
-            ? imported(imported_27, {})
+            ? imported(imported_28, {})
             : local_5
               ? imported("div", {
                   className: local_98798dac.saveError,
@@ -3943,7 +3964,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
                     className: local_98798dac.emptyBlocklist,
                     children: "Активных сессий не найдено",
                   })
-                : imported(imported_28, {
+                : imported(imported_29, {
                     children: [
                       imported("div", {
                         className: local_98798dac.sessionsList,
@@ -3991,10 +4012,10 @@ function fn_131f0f80({ onChangePassword: arg }) {
                                       onClick: () => local_13(arg),
                                       children:
                                         local_7 === arg.id
-                                          ? imported(imported_56, {
+                                          ? imported(imported_57, {
                                               size: 16,
                                             })
-                                          : imported(imported_57, {
+                                          : imported(imported_58, {
                                               size: 16,
                                             }),
                                     }),
@@ -4016,7 +4037,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
         ],
       }),
       local_12 &&
-        imported(imported_70, {
+        imported(imported_71, {
           title: "Завершить сессию?",
           message: `Вы действительно хотите завершить сессию «${fn_43c5b541(local_12)}»? Устройство будет разлогинено.`,
           confirmText: "Завершить",
@@ -4025,7 +4046,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
           onClose: () => local_13(null),
         }),
       local_9 &&
-        imported(imported_70, {
+        imported(imported_71, {
           title: "Завершить все другие сессии?",
           message: `Вы действительно хотите завершить ${local_16} ${fn_db72d620(local_16, "другую сессию", "другие сессии", "других сессий")}? Устройства будут разлогинены.`,
           confirmText: `Завершить все (${local_16})`,
@@ -4036,7 +4057,7 @@ function fn_131f0f80({ onChangePassword: arg }) {
     ],
   });
 }
-const local_5f5441cd = imported_18(function (
+const local_5f5441cd = imported_19(function (
   { onDirtyChange: arg, onSavingChange: arg_2 },
   arg_3,
 ) {
@@ -4044,7 +4065,7 @@ const local_5f5441cd = imported_18(function (
     settings: local,
     fetchSettings: local_2,
     updateSettings: local_3,
-  } = imported_58();
+  } = imported_59();
   const [local_4, local_5] = imported_8({
     webEnabled: true,
     soundEnabled: true,
@@ -4059,12 +4080,12 @@ const local_5f5441cd = imported_18(function (
   const [local_8, local_9] = imported_8(false);
   const [local_10, local_11] = imported_8(false);
   const [local_12, local_13] = imported_8(false);
-  imported_23(() => {
+  imported_24(() => {
     if (!local_12 && !local) {
       local_2();
     }
   }, [local_12]);
-  imported_23(() => {
+  imported_24(() => {
     if (local && !local_12) {
       const local = {
         webEnabled: local.webEnabled,
@@ -4082,10 +4103,10 @@ const local_5f5441cd = imported_18(function (
       local_13(true);
     }
   }, [local, local_12]);
-  imported_23(() => {
+  imported_24(() => {
     arg(local_8);
   }, [local_8]);
-  imported_23(() => {
+  imported_24(() => {
     arg_2(local_10);
   }, [local_10]);
   const local_14 = (arg, arg_2) => {
@@ -4121,10 +4142,10 @@ const local_5f5441cd = imported_18(function (
           ...local_4,
         });
         local_9(false);
-        imported_32.success("Настройки уведомлений сохранены");
+        imported_33.success("Настройки уведомлений сохранены");
       } catch (error) {
         console.error("Failed to save notification settings:", error);
-        imported_32.error("Не удалось сохранить настройки");
+        imported_33.error("Не удалось сохранить настройки");
       } finally {
         local_11(false);
       }
@@ -4138,11 +4159,11 @@ const local_5f5441cd = imported_18(function (
       local_9(false);
     }
   };
-  imported_26(arg_3, () => ({
+  imported_27(arg_3, () => ({
     save: local_15,
     discard: local_16,
   }));
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -4164,7 +4185,7 @@ const local_5f5441cd = imported_18(function (
                 children: [
                   imported("div", {
                     className: `${local_98798dac.settingIcon} ${local_98798dac.blue}`,
-                    children: imported(imported_59, {
+                    children: imported(imported_60, {
                       size: 20,
                     }),
                   }),
@@ -4431,7 +4452,7 @@ const local_5f5441cd = imported_18(function (
                 children: [
                   imported("div", {
                     className: `${local_98798dac.settingIcon} ${local_98798dac.purple}`,
-                    children: imported(imported_71, {
+                    children: imported(imported_72, {
                       size: 20,
                     }),
                   }),
@@ -4461,7 +4482,7 @@ const local_5f5441cd = imported_18(function (
     ],
   });
 });
-const local_cf76073a = imported_18(function (
+const local_cf76073a = imported_19(function (
   { onDirtyChange: arg, onSavingChange: arg_2 },
   arg_3,
 ) {
@@ -4482,16 +4503,16 @@ const local_cf76073a = imported_18(function (
   const [local_17, local_18] = imported_8(true);
   const [local_19, local_20] = imported_8(false);
   const [local_21, local_22] = imported_8(false);
-  imported_23(() => {
+  imported_24(() => {
     local_23();
     if (!local_21) {
       local_24();
     }
   }, []);
-  imported_23(() => {
+  imported_24(() => {
     arg(local_5);
   }, [local_5]);
-  imported_23(() => {
+  imported_24(() => {
     arg_2(local_7);
   }, [local_7]);
   const local_23 = async () => {
@@ -4499,7 +4520,7 @@ const local_cf76073a = imported_18(function (
       local_10(true);
     }
     try {
-      const local = await imported_24.getPrivacySettings();
+      const local = await imported_25.getPrivacySettings();
       const local_2 = {
         isPrivate: local.isPrivate ?? false,
         whoCanPostOnWall: local.whoCanPostOnWall ?? "everyone",
@@ -4521,7 +4542,7 @@ const local_cf76073a = imported_18(function (
     if (!local_19) {
       local_20(true);
       try {
-        const local = await imported_60.getBlockedUsers({
+        const local = await imported_61.getBlockedUsers({
           cursor: arg,
           limit: 20,
         });
@@ -4538,12 +4559,12 @@ const local_cf76073a = imported_18(function (
   };
   const local_25 = async (arg) => {
     try {
-      await imported_60.unblockUser(arg);
+      await imported_61.unblockUser(arg);
       local_14((arg) => arg.filter((arg) => arg.id !== arg));
-      imported_32.success("Пользователь разблокирован");
+      imported_33.success("Пользователь разблокирован");
     } catch (error) {
       console.error("Failed to unblock user:", error);
-      imported_32.error("Не удалось разблокировать пользователя");
+      imported_33.error("Не удалось разблокировать пользователя");
     }
   };
   const local_26 = () => {
@@ -4568,7 +4589,7 @@ const local_cf76073a = imported_18(function (
     if (!(!local_5 || local_7)) {
       local_8(true);
       try {
-        await imported_24.updatePrivacySettings({
+        await imported_25.updatePrivacySettings({
           whoCanPostOnWall: local.whoCanPostOnWall,
           whoCanSeeMyPostReactions: local.whoCanSeeMyPostReactions,
           whoCanMessageMe: local.whoCanMessageMe,
@@ -4578,10 +4599,10 @@ const local_cf76073a = imported_18(function (
           ...local,
         });
         local_6(false);
-        imported_32.success("Настройки приватности сохранены");
+        imported_33.success("Настройки приватности сохранены");
       } catch (error) {
         console.error("Failed to save privacy settings:", error);
-        imported_32.error("Не удалось сохранить настройки");
+        imported_33.error("Не удалось сохранить настройки");
       } finally {
         local_8(false);
       }
@@ -4595,11 +4616,11 @@ const local_cf76073a = imported_18(function (
       local_6(false);
     }
   };
-  imported_26(arg_3, () => ({
+  imported_27(arg_3, () => ({
     save: local_28,
     discard: local_29,
   }));
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -4724,9 +4745,9 @@ const local_cf76073a = imported_18(function (
             children: "Чёрный список",
           }),
           local_19 && !local_21
-            ? imported(imported_27, {})
+            ? imported(imported_28, {})
             : local_21
-              ? imported(imported_28, {
+              ? imported(imported_29, {
                   children:
                     local_13.length === 0
                       ? imported("div", {
@@ -4742,7 +4763,7 @@ const local_cf76073a = imported_18(function (
                                 {
                                   className: local_98798dac.blockedUserItem,
                                   children: [
-                                    imported(imported_61, {
+                                    imported(imported_62, {
                                       src: arg.avatar,
                                       alt: arg.displayName,
                                       size: "sm",
@@ -4820,7 +4841,7 @@ async function fn_a0727a08(arg) {
   };
 }
 function fn_fd72cadd() {
-  const local = imported_62()?.id;
+  const local = imported_63()?.id;
   const [local_2, local_3] = imported_8(null);
   const [local_4, local_5] = imported_8(null);
   const [local_6, local_7] = imported_8(null);
@@ -4828,15 +4849,15 @@ function fn_fd72cadd() {
   const [local_10, local_11] = imported_8(true);
   const [local_12, local_13] = imported_8(false);
   const [local_14, local_15] = imported_8("");
-  const local_16 = imported_25(async () => {
+  const local_16 = imported_26(async () => {
     if (local) {
       local_11(true);
       local_15("");
       try {
         const local = await fn_a0727a08([
-          imported_63.profile(local),
-          imported_63.nicknames(),
-          imported_63.profileAvatar(),
+          imported_64.profile(local),
+          imported_64.nicknames(),
+          imported_64.profileAvatar(),
         ]);
         local_3(local.profile);
         local_5(local.nicknames);
@@ -4851,14 +4872,14 @@ function fn_fd72cadd() {
       }
     }
   }, [local]);
-  imported_23(() => {
+  imported_24(() => {
     local_16();
   }, [local_16]);
   const local_17 = async (arg) => {
     if (!(!local || !local_2?.curtains.hasCurtains || local_12)) {
       local_13(true);
       try {
-        await imported_63.setCurtains(local, arg);
+        await imported_64.setCurtains(local, arg);
         local_3(
           (arg) =>
             arg && {
@@ -4869,10 +4890,10 @@ function fn_fd72cadd() {
               },
             },
         );
-        imported_64(local);
-        imported_32.success(arg ? "Шторы задёрнуты" : "Шторы открыты");
+        imported_65(local);
+        imported_33.success(arg ? "Шторы задёрнуты" : "Шторы открыты");
       } catch {
-        imported_32.error("Не удалось изменить положение штор");
+        imported_33.error("Не удалось изменить положение штор");
       } finally {
         local_13(false);
       }
@@ -4886,7 +4907,7 @@ function fn_fd72cadd() {
     if (local !== local_4.active) {
       local_13(true);
       try {
-        const local = await imported_63.setActiveNickname(local);
+        const local = await imported_64.setActiveNickname(local);
         local_5(
           (arg) =>
             arg && {
@@ -4902,12 +4923,12 @@ function fn_fd72cadd() {
             },
           }),
         );
-        imported_64(local);
-        imported_32.success(
+        imported_65(local);
+        imported_33.success(
           local.nickname ? "Кликуха выбрана" : "Кликуха снята",
         );
       } catch {
-        imported_32.error("Не удалось сменить кликуху");
+        imported_33.error("Не удалось сменить кликуху");
       } finally {
         local_13(false);
       }
@@ -4917,7 +4938,7 @@ function fn_fd72cadd() {
     if (!(!local_6?.active || local_12)) {
       local_13(true);
       try {
-        await imported_63.removeProfileAvatar();
+        await imported_64.removeProfileAvatar();
         local_7(
           (arg) =>
             arg && {
@@ -4925,19 +4946,19 @@ function fn_fd72cadd() {
               active: null,
             },
         );
-        await imported_13.getState().fetchProfile();
+        await imported_14.getState().fetchProfile();
         if (local) {
-          const local = imported_13.getState().profile;
+          const local = imported_14.getState().profile;
           if (local?.id === local) {
-            imported_65
+            imported_66
               .getState()
               .replaceAuthorAvatar(local, local.avatar ?? null);
           }
-          imported_64(local);
+          imported_65(local);
         }
-        imported_32.success("Аватарка удалена");
+        imported_33.success("Аватарка удалена");
       } catch (error) {
-        imported_32.error("Не удалось удалить аватарку");
+        imported_33.error("Не удалось удалить аватарку");
         throw error;
       } finally {
         local_13(false);
@@ -4955,7 +4976,7 @@ function fn_fd72cadd() {
       label: arg.toLocaleLowerCase("ru-RU"),
     })),
   ];
-  return imported(imported_28, {
+  return imported(imported_29, {
     children: [
       imported("h2", {
         className: local_98798dac.contentTitle,
@@ -4989,7 +5010,7 @@ function fn_fd72cadd() {
           className: local_98798dac.section,
           children: [
             local_2 &&
-              imported(imported_28, {
+              imported(imported_29, {
                 children: [
                   imported("div", {
                     className: local_98798dac.settingItem,
@@ -5100,7 +5121,7 @@ function fn_fd72cadd() {
           ],
         }),
       local_8 &&
-        imported(imported_70, {
+        imported(imported_71, {
           title: "Удалить аватарку?",
           message:
             "В профиле снова появится ваш эмодзи. Потраченное право установки не вернётся.",
@@ -5115,7 +5136,7 @@ function fn_fd72cadd() {
 const local_f81543a8 = [
   {
     id: "account",
-    icon: imported_67,
+    icon: imported_68,
     label: "Аккаунт",
     color: "#3b82f6",
   },
@@ -5127,7 +5148,7 @@ const local_f81543a8 = [
   },
   {
     id: "appearance",
-    icon: imported_68,
+    icon: imported_69,
     label: "Оформление",
     color: "#8b5cf6",
   },
@@ -5145,25 +5166,25 @@ const local_f81543a8 = [
   },
   {
     id: "notifications",
-    icon: imported_59,
+    icon: imported_60,
     label: "Уведомления",
     color: "#ec4899",
   },
   {
     id: "event",
-    icon: imported_68,
+    icon: imported_69,
     label: "Ивент",
     color: "#a855f7",
   },
 ];
 export function fn_76ac1a68({ onClose: arg }) {
-  const local = imported_66();
+  const local = imported_67();
   const local_2 = local_f81543a8.filter(
     (arg) => arg.id !== "event" || local.status === "allowed",
   );
-  const local_3 = imported_20();
+  const local_3 = imported_21();
   const [local_4, local_5] = imported_8("account");
-  imported_23(() => {
+  imported_24(() => {
     if (local.status !== "allowed" && local_4 === "event") {
       local_5("account");
     }
@@ -5172,12 +5193,12 @@ export function fn_76ac1a68({ onClose: arg }) {
   const [local_8, local_9] = imported_8(false);
   const [local_10, local_11] = imported_8({});
   const [local_12, local_13] = imported_8({});
-  const local_14 = imported_22(null);
-  const local_15 = imported_22(null);
-  const local_16 = imported_22(null);
+  const local_14 = imported_23(null);
+  const local_15 = imported_23(null);
+  const local_16 = imported_23(null);
   const local_17 = Object.values(local_10).some(Boolean);
   const local_18 = Object.values(local_12).some(Boolean);
-  const local_19 = imported_25(
+  const local_19 = imported_26(
     (arg) => (arg) => {
       local_11((arg) => ({
         ...arg,
@@ -5186,7 +5207,7 @@ export function fn_76ac1a68({ onClose: arg }) {
     },
     [],
   );
-  const local_20 = imported_25(
+  const local_20 = imported_26(
     (arg) => (arg) => {
       local_13((arg) => ({
         ...arg,
@@ -5287,7 +5308,7 @@ export function fn_76ac1a68({ onClose: arg }) {
         ],
       })
     : null;
-  return imported(imported_11, {
+  return imported(imported_12, {
     onClose: local_25,
     frameless: true,
     size: "wide",
@@ -5330,7 +5351,7 @@ export function fn_76ac1a68({ onClose: arg }) {
                               }),
                               imported("span", {
                                 className: local_98798dac.mobileMenuChevron,
-                                children: imported(imported_73, {
+                                children: imported(imported_74, {
                                   size: 18,
                                 }),
                               }),
@@ -5361,7 +5382,7 @@ export function fn_76ac1a68({ onClose: arg }) {
                         className: local_98798dac.mobileBack,
                         onClick: local_24,
                         children: [
-                          imported(imported_74, {
+                          imported(imported_75, {
                             size: 22,
                           }),
                           imported("span", {
@@ -5385,7 +5406,7 @@ export function fn_76ac1a68({ onClose: arg }) {
               }),
             ],
           })
-        : imported(imported_28, {
+        : imported(imported_29, {
             children: [
               imported("div", {
                 className: local_98798dac.sidebar,

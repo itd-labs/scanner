@@ -1,6 +1,6 @@
-const local_bc62b29a = (
+const local_f33a1189 = (
   arg,
-  arg_2 = local_bc62b29a,
+  arg_2 = local_f33a1189,
   arg_3 = arg_2.f ||
     (arg_2.f = [
       "./drawing-canvas.js",
@@ -8,25 +8,25 @@ const local_bc62b29a = (
       "../entry.css",
       "./drawing-canvas.css",
       "./report-modal.js",
-      "../components/icon-check-circle-9399731a0f7e.js",
+      "../components/icon-check-circle-114d845c6270.js",
       "./report-modal.css",
       "./subscription-modal.js",
-      "../shared/index-46813a09523b.js",
-      "../shared/use-purchase-dialog-ab7fa67f9129.js",
-      "../shared/use-purchase-dialog-ab7fa67f9129.css",
+      "../shared/index-bc9c7ed51408.js",
+      "../shared/use-purchase-dialog-984ef65b615d.js",
+      "../shared/use-purchase-dialog-984ef65b615d.css",
       "../styles/index.css",
-      "../shared/mobile-subscription-warning-84f83504006c.js",
-      "../shared/index-625ab62b0a53.js",
-      "../shared/index-625ab62b0a53.css",
-      "../shared/index-32ead99ccbcc.js",
-      "../components/icon-info-5142c4c50cdb.js",
-      "../components/icon-chevron-down-71828b1019d8.js",
-      "../components/icon-chevron-right-62196eed1a92.js",
-      "../components/icon-chevron-left-1012aa4dcaa3.js",
+      "../shared/mobile-subscription-warning-713812dc3dca.js",
+      "../shared/index-4a0cdc3a1dbd.js",
+      "../shared/index-4a0cdc3a1dbd.css",
+      "../shared/index-15c597b836cb.js",
+      "../components/icon-info-97fe231b3d9d.js",
+      "../components/icon-chevron-down-f987fe0408d0.js",
+      "../components/icon-chevron-right-cdb5886e5305.js",
+      "../components/icon-chevron-left-af126faf900e.js",
       "./subscription-modal.css",
-      "../shared/index-62146eee6880.js",
-      "../components/icon-check-85324a3dbc9c.js",
-      "../shared/index-62146eee6880.css",
+      "../shared/index-aaf8483b5a9b.js",
+      "../components/icon-check-63ac709dff82.js",
+      "../shared/index-aaf8483b5a9b.css",
     ]),
 ) => arg.map((arg) => arg_3[arg]);
 import {
@@ -107,10 +107,10 @@ import {
 import {
   u as imported_74,
   f as imported_75,
-} from "../shared/format-last-seen-9d2fab7f1772.js";
-import { I as imported_76 } from "../components/icon-check-85324a3dbc9c.js";
-import { I as imported_77 } from "../components/icon-chevron-left-1012aa4dcaa3.js";
-import { ConfirmModal as imported_78 } from "../shared/index-625ab62b0a53.js";
+} from "../shared/format-last-seen-cce99f00c355.js";
+import { I as imported_76 } from "../components/icon-check-63ac709dff82.js";
+import { I as imported_77 } from "../components/icon-chevron-left-af126faf900e.js";
+import { ConfirmModal as imported_78 } from "../shared/index-4a0cdc3a1dbd.js";
 const local_e67a7b1e = ({ size: arg = 24 }) =>
   imported("svg", {
     width: arg,
@@ -3039,7 +3039,7 @@ function fn_9acc0eb5({
 const local_06128897 = imported_50(() =>
   imported_57(
     () => import("./drawing-canvas.js"),
-    local_bc62b29a([0, 1, 2, 3]),
+    local_f33a1189([0, 1, 2, 3]),
   ).then((arg) => ({
     default: arg.DrawingCanvas,
   })),
@@ -3047,7 +3047,7 @@ const local_06128897 = imported_50(() =>
 const local_f8603183 = imported_50(() =>
   imported_57(
     () => import("./report-modal.js"),
-    local_bc62b29a([4, 1, 2, 5, 6]),
+    local_f33a1189([4, 1, 2, 5, 6]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -4107,15 +4107,15 @@ function fn_29dd6153({ username: arg }) {
 const local_1b6acf59 = imported_50(() =>
   imported_57(
     () => import("./subscription-modal.js"),
-    local_bc62b29a([7, 1, 2, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
+    local_f33a1189([7, 1, 2, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
   ).then((arg) => ({
     default: arg.SettingsModal,
   })),
 );
-const local_0726fa18 = imported_50(() =>
+const local_b203c3e0 = imported_50(() =>
   imported_57(
-    () => import("../shared/index-62146eee6880.js"),
-    local_bc62b29a([21, 1, 2, 22, 5, 23]),
+    () => import("../shared/index-aaf8483b5a9b.js"),
+    local_f33a1189([21, 1, 2, 22, 5, 23]),
   ).then((arg) => ({
     default: arg.UserListModal,
   })),
@@ -4212,7 +4212,7 @@ export const local_cd906cd3 = ({ username: arg }) => {
   const local_43 = imported_30(() => {
     if (local_14) {
       local_6(
-        imported(local_0726fa18, {
+        imported(local_b203c3e0, {
           userId: local_14.id,
           type: "followers",
           title: "Подписчики",
@@ -4223,7 +4223,7 @@ export const local_cd906cd3 = ({ username: arg }) => {
   const local_44 = imported_30(() => {
     if (local_14) {
       local_6(
-        imported(local_0726fa18, {
+        imported(local_b203c3e0, {
           userId: local_14.id,
           type: "following",
           title: "Подписки",
