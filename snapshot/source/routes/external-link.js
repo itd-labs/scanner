@@ -3,8 +3,8 @@ import {
   symbol_036 as imported_2,
   symbol_001 as imported_3,
 } from "../entry-2.js";
-import { I as imported_4 } from "../components/icon-chevron-left-af126faf900e.js";
-import { I as imported_5 } from "../components/icon-info-97fe231b3d9d.js";
+import { I as imported_4 } from "../components/icon-chevron-left-279e10cd33c2.js";
+import { I as imported_5 } from "../components/icon-info-0f203c95ca15.js";
 const local_c32857d0 = ({ size: arg = 48 }) =>
   imported("svg", {
     width: arg,

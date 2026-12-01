@@ -1,8 +1,8 @@
 # ITD frontend snapshot
 
-- Build fingerprint: `f2edf185901334d894869d388538cb21597cded550062180e701750c570fc7e9`
+- Build fingerprint: `a742f9ba44447cb324041d846b2c4eea3a9214246488af6348c7a6147e67d8e7`
 - Resources: 199
-- Downloaded bytes: 20681329
+- Downloaded bytes: 20686780
 - Sentry releases: none
 
 ## Routes
@@ -25,6 +25,4 @@ No changes.
 
 ## User-visible strings
 
-- Added: `Запросите код, чтобы подтвердить новый номер.`
-- Added: `Повторный звонок`
-- Removed: `Позвоним на него, чтобы убедиться, что номер ваш.`
+No changes.
