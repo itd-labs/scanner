@@ -11,7 +11,7 @@ import {
 import {
   I as imported_9,
   a as imported_10,
-} from "../components/icon-play-3f4b387000f1.js";
+} from "../components/icon-play-d75aba12d6ce.js";
 const local_0ee2786e = "c_voiceMessage";
 const local_66fefc28 = "c_playButton";
 const local_4d84dbb6 = "c_content";

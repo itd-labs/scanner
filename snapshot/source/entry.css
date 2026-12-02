@@ -11325,3 +11325,8 @@ body:has([data-halloween-tour]) .c_stack {
   color: var(--text-secondary);
   font-size: 15px;
 }
+
+.itd-phone-other-number {
+  align-self: center;
+  min-height: 44px;
+}
