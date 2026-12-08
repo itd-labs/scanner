@@ -6,7 +6,7 @@ import {
   symbol_020 as imported_5,
   symbol_001 as imported_6,
 } from "../entry-2.js";
-import { I as imported_7 } from "../components/icon-chevron-left-5bf0b7c87dda.js";
+import { I as imported_7 } from "../components/icon-chevron-left-f692da74c6fc.js";
 async function fn_2883989d(arg) {
   const local = await fetch(arg, {
     credentials: "include",

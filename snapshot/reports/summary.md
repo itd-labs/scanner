@@ -1,8 +1,8 @@
 # ITD frontend snapshot
 
-- Build fingerprint: `a70e2d929986b4f373e7d0e3ee6d3dcdb3d85c31fc24fa844cfd9dda1b992189`
+- Build fingerprint: `40edd826904e094206457bb6073d4e17ef09275d88ed201de466deacaf492fde`
 - Resources: 199
-- Downloaded bytes: 20696544
+- Downloaded bytes: 20697895
 - Sentry releases: none
 
 ## Routes
@@ -25,5 +25,5 @@ No changes.
 
 ## User-visible strings
 
-- Added: `Не удалось подготовить номер для звонка.`
-- Removed: `Повторить попытку`
+- Added: `Некорректный ответ сервера`
+- Removed: `Слишком большая страница истории`

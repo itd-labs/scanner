@@ -5,8 +5,8 @@ import {
   symbol_003 as imported_4,
   symbol_001 as imported_5,
 } from "../entry-2.js";
-import { M as imported_6 } from "../shared/mobile-subscription-warning-78ae995abe90.js";
-import { I as imported_7 } from "../components/icon-chevron-left-5bf0b7c87dda.js";
+import { M as imported_6 } from "../shared/mobile-subscription-warning-338702cba5ae.js";
+import { I as imported_7 } from "../components/icon-chevron-left-f692da74c6fc.js";
 const local_87ee5215 = "c_legal";
 const local_85b1b822 = "c_backButton";
 const local_9d9cf508 = "c_title";

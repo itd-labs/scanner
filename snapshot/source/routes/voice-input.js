@@ -10,8 +10,8 @@ import {
 import {
   I as imported_8,
   a as imported_9,
-} from "../components/icon-play-d75aba12d6ce.js";
-import { I as imported_10 } from "../components/icon-stop-51c66365d10d.js";
+} from "../components/icon-play-7e52930384c5.js";
+import { I as imported_10 } from "../components/icon-stop-366cf9c43300.js";
 function fn_3506a85a() {
   const [local, local_2] = imported(false);
   const [local_3, local_4] = imported(false);

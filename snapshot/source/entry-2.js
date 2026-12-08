@@ -1,35 +1,35 @@
-const local_4104ef92 = (
+const local_7dfb4c66 = (
   arg,
-  arg_2 = local_4104ef92,
+  arg_2 = local_7dfb4c66,
   arg_3 = arg_2.f ||
     (arg_2.f = [
-      "./shared/index-dad721c0a145.js",
-      "./shared/search-api-c671689e2497.js",
-      "./shared/index-804ca5575e46.js",
-      "./shared/use-purchase-dialog-6116c0823e4b.js",
-      "./shared/use-purchase-dialog-6116c0823e4b.css",
+      "./shared/index-d9c6c2804387.js",
+      "./shared/search-api-88af99545cc5.js",
+      "./shared/index-2a98b557ae3b.js",
+      "./shared/use-purchase-dialog-076ec683bcad.js",
+      "./shared/use-purchase-dialog-076ec683bcad.css",
       "./styles/index.css",
-      "./shared/index-dad721c0a145.css",
+      "./shared/index-d9c6c2804387.css",
       "./routes/subscription-modal.js",
-      "./shared/mobile-subscription-warning-78ae995abe90.js",
-      "./shared/index-1a650d4102ec.js",
-      "./shared/index-1a650d4102ec.css",
-      "./shared/index-cb0bfe572fb8.js",
-      "./components/icon-info-c13e99205739.js",
-      "./components/icon-chevron-down-362a0465c1a9.js",
-      "./components/icon-chevron-right-792ea17d7a77.js",
-      "./components/icon-chevron-left-5bf0b7c87dda.js",
+      "./shared/mobile-subscription-warning-338702cba5ae.js",
+      "./shared/index-c66293a91217.js",
+      "./shared/index-c66293a91217.css",
+      "./shared/index-8172601166f9.js",
+      "./components/icon-info-43ecf0438905.js",
+      "./components/icon-chevron-down-13407ee31a07.js",
+      "./components/icon-chevron-right-2d79ca8500f6.js",
+      "./components/icon-chevron-left-f692da74c6fc.js",
       "./routes/subscription-modal.css",
       "./routes/changelog-modal.js",
       "./routes/changelog-modal.css",
       "./routes/voice-input.js",
-      "./components/icon-play-d75aba12d6ce.js",
-      "./components/icon-stop-51c66365d10d.js",
+      "./components/icon-play-7e52930384c5.js",
+      "./components/icon-stop-366cf9c43300.js",
       "./routes/voice-input.css",
       "./routes/post-media-video.js",
       "./routes/post-media-video.css",
       "./routes/report-modal.js",
-      "./components/icon-check-circle-4604b2a91b25.js",
+      "./components/icon-check-circle-2acd6b1bd09c.js",
       "./routes/report-modal.css",
       "./routes/poll.js",
       "./routes/poll.css",
@@ -40,15 +40,15 @@ const local_4104ef92 = (
       "./routes/drawing-canvas.js",
       "./routes/drawing-canvas.css",
       "./routes/image-viewer.js",
-      "./components/icon-download-2dd931de0e99.js",
+      "./components/icon-download-05979a205956.js",
       "./routes/image-viewer.css",
       "./routes/auth-layout.js",
       "./routes/auth-layout.css",
-      "./shared/route-9c229f7839be.js",
-      "./shared/format-last-seen-ed43f60fa81b.js",
-      "./components/icon-check-94e4ad2105c7.js",
-      "./shared/messenger-media-api-6cedbbbe34d8.js",
-      "./shared/route-9c229f7839be.css",
+      "./shared/route-9fe6472f4f36.js",
+      "./shared/format-last-seen-162136018583.js",
+      "./components/icon-check-4fe702e345b2.js",
+      "./shared/messenger-media-api-3f22064f14e2.js",
+      "./shared/route-9fe6472f4f36.css",
       "./routes/global-video-player.js",
       "./routes/global-video-player.css",
       "./routes/hashtag.js",
@@ -78,12 +78,12 @@ const local_4104ef92 = (
       "./routes/events-page.js",
       "./routes/events-page.css",
       "./routes/login.js",
-      "./shared/index-93fa1eaa93e3.js",
-      "./shared/index-ba76e7032e8f.js",
+      "./shared/index-4c2dc3c62d52.js",
+      "./shared/index-0a112b7865e6.js",
       "./styles/index-3.css",
-      "./shared/index-827e529112c5.js",
-      "./shared/index-827e529112c5.css",
-      "./components/icon-eye-off-d91e3837485a.js",
+      "./shared/index-6ffc1fe03bb6.js",
+      "./shared/index-6ffc1fe03bb6.css",
+      "./components/icon-eye-off-45fe8eb9a384.js",
       "./routes/login.css",
       "./routes/register.js",
       "./routes/forgot-password.js",
@@ -22691,6 +22691,34 @@ function symbol_177(arg, arg_2, arg_3) {
         symbol_172(arg.lastMessage?.text ?? "").includes(local)),
   );
 }
+function fn_532eef4d(arg) {
+  const local = (arg) =>
+    arg !== null && typeof arg === "object" && !Array.isArray(arg);
+  const local_2 = (arg) => typeof arg === "string" && arg.length > 0;
+  const local_3 = (arg) => Number.isSafeInteger(arg) && arg >= 0;
+  const local_4 = (arg) =>
+    local(arg) &&
+    local_2(arg.message_id) &&
+    local_2(arg.sender_id) &&
+    typeof arg.created_at === "string" &&
+    Number.isFinite(Date.parse(arg.created_at)) &&
+    typeof arg.snippet === "string" &&
+    local(arg.highlight) &&
+    local_3(arg.highlight.offset) &&
+    local_3(arg.highlight.length) &&
+    arg.highlight.length > 0 &&
+    arg.highlight.offset + arg.highlight.length <= arg.snippet.length;
+  if (
+    !local(arg) ||
+    !Array.isArray(arg.results) ||
+    !arg.results.every(local_4) ||
+    !(arg.next_before === null || local_2(arg.next_before)) ||
+    !local_3(arg.scanned)
+  ) {
+    throw Error("Некорректный ответ сервера");
+  }
+  return arg;
+}
 async function symbol_179(arg, arg_2, arg_3, arg_4, arg_5 = 100, arg_6 = 5) {
   const local = symbol_172(arg.trim());
   const local_2 = [];
@@ -25411,6 +25439,21 @@ const symbol_219 = {
           : undefined,
       )
       .then(fn_6f9bae8e);
+  },
+  async searchMessages(arg, arg_2, arg_3, arg_4) {
+    return symbol_142
+      .post(
+        `/chats/${arg}/messages/search`,
+        {
+          q: arg_2,
+          ...arg_3,
+        },
+        {
+          signal: arg_4,
+          skipErrorToast: true,
+        },
+      )
+      .then(fn_532eef4d);
   },
   async getMessagesAround(arg, arg_2, arg_3 = 40, arg_4) {
     return symbol_142
@@ -29237,7 +29280,7 @@ async function fn_747952d6(arg) {
     if (local) {
       return (
         local.cancelUpload(arg, true),
-        await fn_d0d170f1(
+        await fn_c98d7728(
           local_4.target,
           local,
           local_4.attachmentIds,
@@ -29257,7 +29300,7 @@ async function fn_747952d6(arg) {
     local_a1e12a9e_39.delete(local_3);
   }
 }
-async function fn_d0d170f1(
+async function fn_c98d7728(
   arg,
   arg_2,
   arg_3,
@@ -29501,7 +29544,7 @@ async function fn_d0d170f1(
       try {
         const { uploadFile: local } = await symbol_138(async () => {
           const { uploadFile: local } =
-            await import("./shared/messenger-media-api-6cedbbbe34d8.js");
+            await import("./shared/messenger-media-api-3f22064f14e2.js");
           return {
             uploadFile: local,
           };
@@ -29572,7 +29615,7 @@ async function fn_d0d170f1(
       try {
         const { uploadFile: local } = await symbol_138(async () => {
           const { uploadFile: local } =
-            await import("./shared/messenger-media-api-6cedbbbe34d8.js");
+            await import("./shared/messenger-media-api-3f22064f14e2.js");
           return {
             uploadFile: local,
           };
@@ -32553,7 +32596,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
   },
   async sendMessage(arg, arg_2, arg_3, arg_4, arg_5, arg_6) {
     return (
-      (await fn_d0d170f1(
+      (await fn_c98d7728(
         {
           kind: "chat",
           chatId: arg,
@@ -32572,7 +32615,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     );
   },
   async sendVoiceMessage(arg, arg_2, arg_3, arg_4, arg_5) {
-    await fn_d0d170f1(
+    await fn_c98d7728(
       {
         kind: "chat",
         chatId: arg,
@@ -32616,7 +32659,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     });
   },
   async sendFirstMessage(arg, arg_2, arg_3, arg_4) {
-    return fn_d0d170f1(
+    return fn_c98d7728(
       {
         kind: "draft",
         userId: arg,
@@ -32630,7 +32673,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     );
   },
   async sendFirstVoice(arg, arg_2, arg_3, arg_4) {
-    return fn_d0d170f1(
+    return fn_c98d7728(
       {
         kind: "draft",
         userId: arg,
@@ -33215,7 +33258,7 @@ const symbol_105 = symbol_096((arg, arg_2) => ({
     return true;
   },
 }));
-async function fn_2ab77162() {
+async function fn_70c192ae() {
   fn_53be1ce4();
   local_657db3b7_39 = undefined;
   local_572f2e39();
@@ -33276,12 +33319,12 @@ async function fn_2ab77162() {
   await Promise.all([
     symbol_215.clearAll(),
     symbol_138(
-      () => import("./shared/file-box-maintenance-2826db49bd15.js"),
+      () => import("./shared/file-box-maintenance-660c3aa24690.js"),
       [],
     ).then((arg) => arg.purgeFileBox()),
   ]);
 }
-symbol_040(fn_2ab77162);
+symbol_040(fn_70c192ae);
 symbol_174(fn_248011d6);
 symbol_040(() => {
   local_0a9fda83_20?.();
@@ -33371,7 +33414,7 @@ const local_c5704e80 = Object.freeze(
       invalidateChatReads: fn_9614467d,
       setWillReplaceWindowHook: symbol_270,
       useMessagesStore: symbol_105,
-      wipeMessengerLocalState: fn_2ab77162,
+      wipeMessengerLocalState: fn_70c192ae,
     },
     Symbol.toStringTag,
     {
@@ -35727,10 +35770,10 @@ const local_339f5c81 = {
   pin: local_9073986e,
   hint: local_ca66b2a4_3,
 };
-const local_5574f33b = fn_52650602(() =>
+const local_4032bb3d = fn_52650602(() =>
   symbol_138(
-    () => import("./shared/index-dad721c0a145.js"),
-    local_4104ef92([0, 1, 2, 3, 4, 5, 6]),
+    () => import("./shared/index-d9c6c2804387.js"),
+    local_7dfb4c66([0, 1, 2, 3, 4, 5, 6]),
   ),
 );
 function fn_6977fc30({
@@ -35840,7 +35883,7 @@ function fn_6977fc30({
           document.body,
         ),
       local &&
-        symbol_295(local_5574f33b, {
+        symbol_295(local_4032bb3d, {
           isOpen: true,
           userId: arg,
           name: arg_2,
@@ -35853,7 +35896,7 @@ function fn_6977fc30({
 const symbol_120 = fn_52650602(() =>
   symbol_138(
     () => import("./routes/subscription-modal.js"),
-    local_4104ef92([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
+    local_7dfb4c66([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
   ).then((arg) => ({
     default: arg.SubscriptionModal,
   })),
@@ -35861,7 +35904,7 @@ const symbol_120 = fn_52650602(() =>
 const symbol_118 = fn_52650602(() =>
   symbol_138(
     () => import("./routes/subscription-modal.js"),
-    local_4104ef92([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
+    local_7dfb4c66([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
   ).then((arg) => ({
     default: arg.GiftSubscriptionModal,
   })),
@@ -41711,7 +41754,7 @@ function fn_3215cb92() {
 const local_f88ff501 = symbol_136(() =>
   symbol_138(
     () => import("./routes/changelog-modal.js"),
-    local_4104ef92([17, 18]),
+    local_7dfb4c66([17, 18]),
   ).then((arg) => ({
     default: arg.ChangelogModal,
   })),
@@ -43769,7 +43812,7 @@ function fn_3d8dbb94({
 const local_f5011ed7 = symbol_136(() =>
   symbol_138(
     () => import("./routes/voice-input.js"),
-    local_4104ef92([19, 20, 21, 22]),
+    local_7dfb4c66([19, 20, 21, 22]),
   ).then((arg) => ({
     default: arg.VoiceInput,
   })),
@@ -45202,7 +45245,7 @@ const local_89a6df8b = {
 const local_8e69546a = symbol_136(() =>
   symbol_138(
     () => import("./routes/post-media-video.js"),
-    local_4104ef92([23, 24]),
+    local_7dfb4c66([23, 24]),
   ).then((arg) => ({
     default: arg.PostMediaVideo,
   })),
@@ -53576,7 +53619,7 @@ function symbol_057({
 const local_b84ad31b = symbol_136(() =>
   symbol_138(
     () => import("./routes/report-modal.js"),
-    local_4104ef92([25, 26, 27]),
+    local_7dfb4c66([25, 26, 27]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -54006,7 +54049,7 @@ function fn_88bd67ce({
   });
 }
 const local_0da67384 = symbol_136(() =>
-  symbol_138(() => import("./routes/poll.js"), local_4104ef92([28, 29])).then(
+  symbol_138(() => import("./routes/poll.js"), local_7dfb4c66([28, 29])).then(
     (arg) => ({
       default: arg.Poll,
     }),
@@ -54569,7 +54612,7 @@ const local_dd7b1146 = {
 const local_22c6c85e = symbol_136(() =>
   symbol_138(
     () => import("./routes/voice-message.js"),
-    local_4104ef92([30, 20, 31]),
+    local_7dfb4c66([30, 20, 31]),
   ).then((arg) => ({
     default: arg.VoiceMessage,
   })),
@@ -55271,7 +55314,7 @@ const local_116edfe5 = {
 const local_76950eb5 = symbol_136(() =>
   symbol_138(
     () => import("./routes/emoji-picker.js"),
-    local_4104ef92([32, 33]),
+    local_7dfb4c66([32, 33]),
   ).then((arg) => ({
     default: arg.EmojiPicker,
   })),
@@ -55754,7 +55797,7 @@ function fn_ffc48304({
 const local_b84ad31b_2 = symbol_136(() =>
   symbol_138(
     () => import("./routes/report-modal.js"),
-    local_4104ef92([25, 26, 27]),
+    local_7dfb4c66([25, 26, 27]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -56367,7 +56410,7 @@ function fn_9b2f4a75({ value: arg, onChange: arg_2 }) {
 const local_c65d5c43 = symbol_136(() =>
   symbol_138(
     () => import("./routes/drawing-canvas.js"),
-    local_4104ef92([34, 35]),
+    local_7dfb4c66([34, 35]),
   ).then((arg) => ({
     default: arg.DrawingCanvas,
   })),
@@ -59177,7 +59220,7 @@ function symbol_058() {
 const local_a20d6bae = symbol_136(() =>
   symbol_138(
     () => import("./routes/subscription-modal.js"),
-    local_4104ef92([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
+    local_7dfb4c66([7, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
   ).then((arg) => ({
     default: arg.SubscriptionModal,
   })),
@@ -60162,7 +60205,7 @@ function fn_5367fdbc(arg, arg_2) {
 const local_e5f18eb8 = symbol_136(() =>
   symbol_138(
     () => import("./routes/image-viewer.js"),
-    local_4104ef92([36, 37, 15, 14, 38]),
+    local_7dfb4c66([36, 37, 15, 14, 38]),
   ).then((arg) => ({
     default: arg.ImageViewer,
   })),
@@ -61144,7 +61187,7 @@ function fn_e3d8aefb({ ownerId: arg }) {
 const local_8e5652b5 = symbol_136(() =>
   symbol_138(
     () => import("./routes/auth-layout.js"),
-    local_4104ef92([39, 40]),
+    local_7dfb4c66([39, 40]),
   ).then((arg) => ({
     default: arg.AuthLayout,
   })),
@@ -62987,7 +63030,7 @@ function fn_2fc4e490({ route: arg }) {
 }
 let local_0a9fda83_33 = null;
 let local_0a9fda83_34 = null;
-function fn_e95eb815() {
+function fn_7a6207e6() {
   if (local_0a9fda83_33) {
     return Promise.resolve(local_0a9fda83_33);
   }
@@ -62995,8 +63038,8 @@ function fn_e95eb815() {
     local_0a9fda83_34 ||
       (local_0a9fda83_34 = fn_55804296(() =>
         symbol_138(
-          () => import("./shared/route-9c229f7839be.js"),
-          local_4104ef92([41, 42, 43, 1, 15, 14, 37, 26, 13, 21, 44, 45]),
+          () => import("./shared/route-9fe6472f4f36.js"),
+          local_7dfb4c66([41, 42, 43, 1, 15, 14, 37, 26, 13, 21, 44, 45]),
         ),
       )
         .then((arg) => {
@@ -63019,7 +63062,7 @@ function fn_8ac5b2f1(arg) {
     }
     let local = true;
     local_4(false);
-    fn_e95eb815()
+    fn_7a6207e6()
       .then((arg) => {
         if (local) {
           local_2(() => arg);
@@ -63056,7 +63099,7 @@ function fn_8ac5b2f1(arg) {
 const local_1757783e = symbol_136(() =>
   symbol_138(
     () => import("./routes/global-video-player.js"),
-    local_4104ef92([46, 37, 47]),
+    local_7dfb4c66([46, 37, 47]),
   ).then((arg) => ({
     default: arg.GlobalVideoPlayer,
   })),
@@ -63065,7 +63108,7 @@ fn_dda86da6();
 const local_3f597d55 = symbol_136(() =>
   symbol_138(
     () => import("./routes/hashtag.js"),
-    local_4104ef92([48, 15, 49]),
+    local_7dfb4c66([48, 15, 49]),
   ).then((arg) => ({
     default: arg.Hashtag,
   })),
@@ -63073,7 +63116,7 @@ const local_3f597d55 = symbol_136(() =>
 const local_b5dfba78 = symbol_136(() =>
   symbol_138(
     () => import("./routes/profile.js"),
-    local_4104ef92([50, 42, 43, 15, 9, 10, 51]),
+    local_7dfb4c66([50, 42, 43, 15, 9, 10, 51]),
   ).then((arg) => ({
     default: arg.Profile,
   })),
@@ -63081,7 +63124,7 @@ const local_b5dfba78 = symbol_136(() =>
 const local_dd51dc2e = symbol_136(() =>
   symbol_138(
     () => import("./routes/post-page.js"),
-    local_4104ef92([52, 15, 53]),
+    local_7dfb4c66([52, 15, 53]),
   ).then((arg) => ({
     default: arg.PostPage,
   })),
@@ -63089,7 +63132,7 @@ const local_dd51dc2e = symbol_136(() =>
 const local_f096a0cf = symbol_136(() =>
   symbol_138(
     () => import("./routes/notifications.js"),
-    local_4104ef92([54, 11, 3, 4, 12, 43, 55]),
+    local_7dfb4c66([54, 11, 3, 4, 12, 43, 55]),
   ).then((arg) => ({
     default: arg.Notifications,
   })),
@@ -63097,7 +63140,7 @@ const local_f096a0cf = symbol_136(() =>
 const local_ef7f526d = symbol_136(() =>
   symbol_138(
     () => import("./routes/search.js"),
-    local_4104ef92([56, 1, 57]),
+    local_7dfb4c66([56, 1, 57]),
   ).then((arg) => ({
     default: arg.Search,
   })),
@@ -63105,7 +63148,7 @@ const local_ef7f526d = symbol_136(() =>
 const local_e757f6d6 = symbol_136(() =>
   symbol_138(
     () => import("./routes/shop-frame.js"),
-    local_4104ef92([58, 59]),
+    local_7dfb4c66([58, 59]),
   ).then((arg) => ({
     default: arg.ShopFrame,
   })),
@@ -63113,7 +63156,7 @@ const local_e757f6d6 = symbol_136(() =>
 const local_2f6a7e7d = symbol_136(() =>
   symbol_138(
     () => import("./routes/event-frame.js"),
-    local_4104ef92([60, 61]),
+    local_7dfb4c66([60, 61]),
   ).then((arg) => ({
     default: arg.EventFrame,
   })),
@@ -63121,7 +63164,7 @@ const local_2f6a7e7d = symbol_136(() =>
 const local_bce15d50 = symbol_136(() =>
   symbol_138(
     () => import("./routes/event-frame-2.js"),
-    local_4104ef92([62, 63]),
+    local_7dfb4c66([62, 63]),
   ).then((arg) => ({
     default: arg.EventFrame,
   })),
@@ -63160,7 +63203,7 @@ function fn_0c76ecb8({ children: arg }) {
 const local_13153565 = symbol_136(() =>
   symbol_138(
     () => import("./routes/delete-account.js"),
-    local_4104ef92([64, 8, 15, 65]),
+    local_7dfb4c66([64, 8, 15, 65]),
   ).then((arg) => ({
     default: arg.DeleteAccount,
   })),
@@ -63168,7 +63211,7 @@ const local_13153565 = symbol_136(() =>
 const local_c4da111f = symbol_136(() =>
   symbol_138(
     () => import("./routes/legal-documents-page.js"),
-    local_4104ef92([66, 15, 67]),
+    local_7dfb4c66([66, 15, 67]),
   ).then((arg) => ({
     default: arg.LegalDocumentsPage,
   })),
@@ -63176,7 +63219,7 @@ const local_c4da111f = symbol_136(() =>
 const local_c4da111f_2 = symbol_136(() =>
   symbol_138(
     () => import("./routes/legal-documents-page.js"),
-    local_4104ef92([66, 15, 67]),
+    local_7dfb4c66([66, 15, 67]),
   ).then((arg) => ({
     default: arg.LegalDocumentPage,
   })),
@@ -63184,7 +63227,7 @@ const local_c4da111f_2 = symbol_136(() =>
 const local_c4da111f_3 = symbol_136(() =>
   symbol_138(
     () => import("./routes/legal-documents-page.js"),
-    local_4104ef92([66, 15, 67]),
+    local_7dfb4c66([66, 15, 67]),
   ).then((arg) => ({
     default: arg.LegalHistoryPage,
   })),
@@ -63192,7 +63235,7 @@ const local_c4da111f_3 = symbol_136(() =>
 const local_7e8db683 = symbol_136(() =>
   symbol_138(
     () => import("./routes/external-link.js"),
-    local_4104ef92([68, 15, 12, 69]),
+    local_7dfb4c66([68, 15, 12, 69]),
   ).then((arg) => ({
     default: arg.ExternalLink,
   })),
@@ -63200,7 +63243,7 @@ const local_7e8db683 = symbol_136(() =>
 const local_abff2b23 = symbol_136(() =>
   symbol_138(
     () => import("./routes/support.js"),
-    local_4104ef92([70, 15, 71]),
+    local_7dfb4c66([70, 15, 71]),
   ).then((arg) => ({
     default: arg.Support,
   })),
@@ -63208,7 +63251,7 @@ const local_abff2b23 = symbol_136(() =>
 const local_98c5ab21 = symbol_136(() =>
   symbol_138(
     () => import("./routes/events-page.js"),
-    local_4104ef92([72, 73]),
+    local_7dfb4c66([72, 73]),
   ).then((arg) => ({
     default: arg.EventsPage,
   })),
@@ -63216,7 +63259,7 @@ const local_98c5ab21 = symbol_136(() =>
 const local_3640f490 = symbol_136(() =>
   symbol_138(
     () => import("./routes/login.js"),
-    local_4104ef92([74, 75, 76, 77, 78, 79, 80, 81]),
+    local_7dfb4c66([74, 75, 76, 77, 78, 79, 80, 81]),
   ).then((arg) => ({
     default: arg.Login,
   })),
@@ -63224,7 +63267,7 @@ const local_3640f490 = symbol_136(() =>
 const local_8fdc18ed = symbol_136(() =>
   symbol_138(
     () => import("./routes/register.js"),
-    local_4104ef92([82, 75, 76, 77]),
+    local_7dfb4c66([82, 75, 76, 77]),
   ).then((arg) => ({
     default: arg.Register,
   })),
@@ -63232,7 +63275,7 @@ const local_8fdc18ed = symbol_136(() =>
 const local_326ccdf5 = symbol_136(() =>
   symbol_138(
     () => import("./routes/forgot-password.js"),
-    local_4104ef92([83, 76, 77, 78, 79, 80, 84]),
+    local_7dfb4c66([83, 76, 77, 78, 79, 80, 84]),
   ).then((arg) => ({
     default: arg.ForgotPassword,
   })),
@@ -63240,7 +63283,7 @@ const local_326ccdf5 = symbol_136(() =>
 const local_ed3a5f6b = symbol_136(() =>
   symbol_138(
     () => import("./routes/reset-password.js"),
-    local_4104ef92([85, 80, 86]),
+    local_7dfb4c66([85, 80, 86]),
   ).then((arg) => ({
     default: arg.ResetPassword,
   })),
@@ -63253,7 +63296,7 @@ const local_5926c003 = symbol_136(() =>
 const local_df5e24cd = symbol_136(() =>
   symbol_138(
     () => import("./routes/onboarding.js"),
-    local_4104ef92([87, 88]),
+    local_7dfb4c66([87, 88]),
   ).then((arg) => ({
     default: arg.Onboarding,
   })),
