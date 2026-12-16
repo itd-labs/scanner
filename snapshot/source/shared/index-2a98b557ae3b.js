@@ -11,7 +11,7 @@ import {
   symbol_044 as imported_10,
   symbol_045 as imported_11,
   symbol_046 as imported_12,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import {
   symbol_004 as imported_13,
   symbol_002 as imported_14,

@@ -7,7 +7,7 @@ import {
   symbol_291 as imported_6,
   symbol_295 as imported_7,
   symbol_048 as imported_8,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import {
   I as imported_9,
   a as imported_10,

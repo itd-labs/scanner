@@ -35,21 +35,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="apple-itunes-app" content="app-id=6759969018" />
     <title>ИТД</title>
-    <script type="module" crossorigin src="../entry-2.js"></script>
+    <script type="module" crossorigin src="../entry-3.js"></script>
     <link rel="stylesheet" crossorigin href="../entry.css" />
     <style>
       [data-purchase-step="routes"] [data-purchase-heading] {
         text-align: center;
       }
     </style>
-    <script defer src="../entry.js"></script>
+    <script defer src="../entry-2.js"></script>
+    <script type="module" src="../entry.js"></script>
   </head>
   <body>
     <div id="root"></div>
 
-    <script id="awards-portal-nav">
+    <script id="recap-portal-nav">
       (() => {
-        const destination = "/awards";
+        const destination = "/#recap";
         const name = "\u0418\u0432\u0435\u043d\u0442";
         const activeImage = "/assets/portal/portal-active.gif";
 
@@ -61,15 +62,18 @@
             const href = link.getAttribute("href");
             if (
               !image ||
-              (href && ![destination, "/event", "/event/awards"].includes(href))
+              (href &&
+                ![destination, "/awards", "/event", "/event/awards"].includes(
+                  href,
+                ))
             )
               continue;
             if (link.getAttribute("href") !== destination)
               link.setAttribute("href", destination);
             if (link.hasAttribute("aria-disabled"))
               link.removeAttribute("aria-disabled");
-            if (!link.hasAttribute("data-awards-portal-link"))
-              link.dataset.awardsPortalLink = "";
+            if (!link.hasAttribute("data-recap-portal-link"))
+              link.dataset.recapPortalLink = "";
             if (image.getAttribute("src") !== activeImage)
               image.setAttribute("src", activeImage);
             const [element, glow] = link.classList.contains("vV5R")
@@ -115,10 +119,21 @@
                 return;
               const link =
                 event.target instanceof Element &&
-                event.target.closest("nav a[data-awards-portal-link]");
+                event.target.closest("nav a[data-recap-portal-link]");
               if (!link) return;
               event.preventDefault();
               event.stopImmediatePropagation();
+              const action = document.querySelector(
+                "[data-year-recap-banner] button:enabled",
+              );
+              if (action) {
+                action.click();
+                return;
+              }
+              if (location.pathname === "/") {
+                location.hash = "recap";
+                return;
+              }
               location.assign(destination);
             },
             true,

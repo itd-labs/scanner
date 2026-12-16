@@ -12,7 +12,7 @@ import {
   symbol_100 as imported_11,
   symbol_041 as imported_12,
   symbol_103 as imported_13,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { I as imported_14 } from "../components/icon-download-05979a205956.js";
 import { I as imported_15 } from "../components/icon-chevron-left-f692da74c6fc.js";
 import { I as imported_16 } from "../components/icon-chevron-right-2d79ca8500f6.js";

@@ -4,7 +4,7 @@ import {
   symbol_295 as imported_3,
   symbol_003 as imported_4,
   symbol_001 as imported_5,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { M as imported_6 } from "../shared/mobile-subscription-warning-338702cba5ae.js";
 import { I as imported_7 } from "../components/icon-chevron-left-f692da74c6fc.js";
 const local_87ee5215 = "c_legal";

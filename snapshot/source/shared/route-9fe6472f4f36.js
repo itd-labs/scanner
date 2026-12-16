@@ -1,10 +1,10 @@
-const local_9d05b4d9 = (
+const local_b88dbbdb = (
   arg,
-  arg_2 = local_9d05b4d9,
+  arg_2 = local_b88dbbdb,
   arg_3 = arg_2.f ||
     (arg_2.f = [
       "./index-7a6030f36153.js",
-      "../entry-2.js",
+      "../entry-3.js",
       "../entry.css",
       "./index-7a6030f36153.css",
       "./index-c66293a91217.js",
@@ -157,7 +157,7 @@ import {
   symbol_252 as imported_140,
   symbol_253 as imported_141,
   symbol_196 as imported_142,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import {
   symbol_001 as imported_143,
   a as imported_144,
@@ -5669,7 +5669,7 @@ const local_c2837da0_2 = {
 const local_37d3c536 = imported_83(() =>
   imported_85(
     () => import("./index-7a6030f36153.js"),
-    local_9d05b4d9([0, 1, 2, 3]),
+    local_b88dbbdb([0, 1, 2, 3]),
   ).then((arg) => ({
     default: arg.MessengerPost,
   })),
@@ -14397,7 +14397,7 @@ function fn_7de513f6({ items: arg, onShowInChat: arg_2, scrollRoot: arg_3 }) {
 const local_856b3ab5 = imported_83(() =>
   imported_85(
     () => import("./index-c66293a91217.js"),
-    local_9d05b4d9([4, 1, 2, 5]),
+    local_b88dbbdb([4, 1, 2, 5]),
   ).then((arg) => ({
     default: arg.ConfirmModal,
   })),
@@ -14405,7 +14405,7 @@ const local_856b3ab5 = imported_83(() =>
 const local_54a150da = imported_83(() =>
   imported_85(
     () => import("../routes/report-modal.js"),
-    local_9d05b4d9([6, 1, 2, 7, 8]),
+    local_b88dbbdb([6, 1, 2, 7, 8]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),

@@ -70,7 +70,7 @@ import {
   symbol_212 as imported_68,
   symbol_162 as imported_69,
   symbol_067 as useSettingsStore,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { G as GiftSubscriptionModal } from "../shared/index-2a98b557ae3b.js";
 import { M as imported_70 } from "../shared/mobile-subscription-warning-338702cba5ae.js";
 import { ConfirmModal as imported_71 } from "../shared/index-c66293a91217.js";

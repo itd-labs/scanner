@@ -9,7 +9,7 @@ import {
   symbol_034 as imported_8,
   symbol_035 as imported_9,
   symbol_001 as imported_10,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { I as imported_11 } from "../components/icon-chevron-left-f692da74c6fc.js";
 const local_ef251bc6 = "c_page";
 const local_f1c23efb = "c_header";

@@ -2,7 +2,7 @@ import {
   symbol_295 as imported,
   symbol_036 as imported_2,
   symbol_001 as imported_3,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { I as imported_4 } from "../components/icon-chevron-left-f692da74c6fc.js";
 import { I as imported_5 } from "../components/icon-info-43ecf0438905.js";
 const local_c32857d0 = ({ size: arg = 48 }) =>

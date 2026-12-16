@@ -15,7 +15,7 @@ import {
   symbol_035 as imported_14,
   symbol_069 as imported_15,
   symbol_070 as imported_16,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { I as imported_17 } from "../components/icon-chevron-left-f692da74c6fc.js";
 const local_301dfc98 = "c_postPage";
 const local_969d651e = "c_pageHeader";

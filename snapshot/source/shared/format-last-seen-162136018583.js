@@ -11,7 +11,7 @@ import {
   symbol_091 as imported_10,
   symbol_092 as imported_11,
   symbol_040 as imported_12,
-} from "../entry-2.js";
+} from "../entry-3.js";
 const { usePeerProfile: symbol_001, subscribePeerProfilePoll } = ((
   arg,
   arg_2,

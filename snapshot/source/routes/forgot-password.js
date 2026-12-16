@@ -10,7 +10,7 @@ import {
   symbol_003 as imported_9,
   symbol_281 as imported_10,
   symbol_020 as imported_11,
-} from "../entry-2.js";
+} from "../entry-3.js";
 import { C as imported_12 } from "../shared/index-0a112b7865e6.js";
 import { O as imported_13 } from "../shared/index-6ffc1fe03bb6.js";
 import {

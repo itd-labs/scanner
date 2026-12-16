@@ -1,4 +1,4 @@
-import { symbol_295 as imported } from "../entry-2.js";
+import { symbol_295 as imported } from "../entry-3.js";
 export const local_c0242ea8 = ({ size: arg = 16 }) =>
   imported("svg", {
     xmlns: "http://www.w3.org/2000/svg",
