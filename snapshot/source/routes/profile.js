@@ -1,11 +1,11 @@
-const local_3a29dd10 = (
+const local_bf183ca3 = (
   arg,
-  arg_2 = local_3a29dd10,
+  arg_2 = local_bf183ca3,
   arg_3 = arg_2.f ||
     (arg_2.f = [
       "./drawing-canvas.js",
       "../entry-3.js",
-      "../entry.css",
+      "../entry-2.css",
       "./drawing-canvas.css",
       "./report-modal.js",
       "../components/icon-check-circle-2acd6b1bd09c.js",
@@ -3039,7 +3039,7 @@ function fn_9acc0eb5({
 const local_06128897 = imported_50(() =>
   imported_57(
     () => import("./drawing-canvas.js"),
-    local_3a29dd10([0, 1, 2, 3]),
+    local_bf183ca3([0, 1, 2, 3]),
   ).then((arg) => ({
     default: arg.DrawingCanvas,
   })),
@@ -3047,7 +3047,7 @@ const local_06128897 = imported_50(() =>
 const local_f8603183 = imported_50(() =>
   imported_57(
     () => import("./report-modal.js"),
-    local_3a29dd10([4, 1, 2, 5, 6]),
+    local_bf183ca3([4, 1, 2, 5, 6]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -4107,7 +4107,7 @@ function fn_29dd6153({ username: arg }) {
 const local_1b6acf59 = imported_50(() =>
   imported_57(
     () => import("./subscription-modal.js"),
-    local_3a29dd10([7, 1, 2, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
+    local_bf183ca3([7, 1, 2, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
   ).then((arg) => ({
     default: arg.SettingsModal,
   })),
@@ -4115,7 +4115,7 @@ const local_1b6acf59 = imported_50(() =>
 const local_d71396e0 = imported_50(() =>
   imported_57(
     () => import("../shared/index-386fe9e46196.js"),
-    local_3a29dd10([21, 1, 2, 22, 5, 23]),
+    local_bf183ca3([21, 1, 2, 22, 5, 23]),
   ).then((arg) => ({
     default: arg.UserListModal,
   })),

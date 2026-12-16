@@ -249,7 +249,7 @@ function symbol_004(arg, arg_2 = imported_18) {
   local_fdf659df.observe(local);
   if (!local_f06debfc) {
     local_f06debfc_2 = performance.now();
-    local_f06debfc = requestAnimationFrame(fn_9a58090e);
+    local_f06debfc = requestAnimationFrame(fn_feb2e299);
   }
   return local;
 }
@@ -265,7 +265,7 @@ function symbol_007(arg, arg_2) {
     local.face.src = local.image(`g-face-${local_e2a6eff6[arg_2].face}.webp`);
   }
 }
-function fn_9a58090e(arg) {
+function fn_feb2e299(arg) {
   if (!local_a1e12a9e.size) {
     local_f06debfc = 0;
     return;
@@ -303,16 +303,16 @@ function fn_9a58090e(arg) {
     local.shadow.style.transform = `scale(${(1 - local_10 * 0.25).toFixed(3)})`;
     local.shadow.style.opacity = (1 - local_10 * 0.4).toFixed(3);
     if (local.state === "idle" && local_2 && arg > local.blinkAt) {
-      local.face.src = local.image("g-face-blink.webp");
+      local.face.src = local.image("../assets/g-face-blink.webp");
       setTimeout(() => {
         if (local.state === "idle") {
-          local.face.src = local.image("g-face-smirk.webp");
+          local.face.src = local.image("../assets/g-face-smirk.webp");
         }
       }, 130);
       local.blinkAt = arg + 2500 + Math.random() * 3000;
     }
   }
-  local_f06debfc = requestAnimationFrame(fn_9a58090e);
+  local_f06debfc = requestAnimationFrame(fn_feb2e299);
 }
 const local_a1e12a9e_2 = new Map();
 let local_f06debfc_3 = 0;

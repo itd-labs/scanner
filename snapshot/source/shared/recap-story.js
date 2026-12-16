@@ -394,11 +394,11 @@ function fn_bcd66966({ title: arg }) {
     ],
   });
 }
-const local_4072b6b1 = [
-  "eye-lollipop.webp",
-  "toffee.webp",
-  "chocolate-bat.webp",
-  "toffee.webp",
+const local_6375d06e = [
+  "../assets/eye-lollipop.webp",
+  "../assets/toffee.webp",
+  "../assets/chocolate-bat.webp",
+  "../assets/toffee.webp",
 ];
 function fn_3aa85a4e() {
   const local = imported_2(null);
@@ -442,7 +442,7 @@ function fn_3aa85a4e() {
         {
           className: local_0e21dba6.sweets,
           "aria-hidden": "true",
-          children: local_4072b6b1.map((arg, arg_2) =>
+          children: local_6375d06e.map((arg, arg_2) =>
             imported_8(
               "img",
               {
@@ -541,7 +541,7 @@ const local_d54d1d4a = "../assets/post-first-meme-oq-csz020.webp";
 const local_b2d8f3c6 = "../assets/post-ios-bio-cml1i.webp";
 const local_ee8270ef = "../assets/post-million-63-nb7-w9.webp";
 const local_a6dc4ee7 = "../assets/post-pixels-byxavy1n.webp";
-const local_15517b1d = [
+const local_3524015d = [
   {
     kind: "first-itd",
     title: "Первый пост в ИТД",
@@ -704,7 +704,7 @@ const local_15517b1d = [
     reposts: 37,
     views: 7367,
     description:
-      "В ленте завелись призраки, и мы вместе с друзьями изгоняли их и охотились за Ириской",
+      "В ленте завелись призраки, и мы вместе с друзьями изгоняли их и охотились за мармеладной летучкой",
   },
   {
     kind: "chats",
@@ -720,32 +720,32 @@ const local_15517b1d = [
     description: "Разговор из комментариев можно было продолжить в личке",
   },
 ];
-const local_45f4283f = {
-  "./art/post-alice.webp": local_dc35ee8e,
-  "./art/post-android.webp": local_8e95d081,
-  "./art/post-clans.webp": local_c604b9f2,
-  "./art/post-drawing.webp": local_6f00399c,
-  "./art/post-first-itd.webp": local_90179d6f,
-  "./art/post-first-meme.webp": local_62e85de5,
-  "./art/post-ios.webp": local_33660a2e,
-  "./art/post-million.webp": local_fa78c885,
-  "./art/post-pixels.webp": local_bdd3b6a7,
+const local_3f74fad7 = {
+  "../assets/post-alice.webp": local_dc35ee8e,
+  "../assets/post-android.webp": local_8e95d081,
+  "../assets/post-clans.webp": local_c604b9f2,
+  "../assets/post-drawing.webp": local_6f00399c,
+  "../assets/post-first-itd.webp": local_90179d6f,
+  "../assets/post-first-meme.webp": local_62e85de5,
+  "../assets/post-ios.webp": local_33660a2e,
+  "../assets/post-million.webp": local_fa78c885,
+  "../assets/post-pixels.webp": local_bdd3b6a7,
 };
-const local_d25fb189 = {
-  "./art/full/post-alice.webp": local_83d01f71,
-  "./art/full/post-android.webp": local_07c6ff2c,
-  "./art/full/post-clans.webp": local_36184779,
-  "./art/full/post-drawing.webp": local_d2601c69,
-  "./art/full/post-first-itd.webp": local_04b04334,
-  "./art/full/post-first-meme.webp": local_d54d1d4a,
-  "./art/full/post-ios.webp": local_b2d8f3c6,
-  "./art/full/post-million.webp": local_ee8270ef,
-  "./art/full/post-pixels.webp": local_a6dc4ee7,
+const local_a4e5a217 = {
+  "../assets/post-alice-2.webp": local_83d01f71,
+  "../assets/post-android-2.webp": local_07c6ff2c,
+  "../assets/post-clans-2.webp": local_36184779,
+  "../assets/post-drawing-2.webp": local_d2601c69,
+  "../assets/post-first-itd-2.webp": local_04b04334,
+  "../assets/post-first-meme-2.webp": local_d54d1d4a,
+  "../assets/post-ios-2.webp": local_b2d8f3c6,
+  "../assets/post-million-2.webp": local_ee8270ef,
+  "../assets/post-pixels-2.webp": local_a6dc4ee7,
 };
-const local_551d7dd7 = local_15517b1d.map((arg) => ({
+const local_551d7dd7 = local_3524015d.map((arg) => ({
   ...arg,
-  image: local_45f4283f[`./art/post-${arg.kind}.webp`],
-  fullImage: local_d25fb189[`./art/full/post-${arg.kind}.webp`],
+  image: local_3f74fad7[`./art/post-${arg.kind}.webp`],
+  fullImage: local_a4e5a217[`./art/full/post-${arg.kind}.webp`],
 }));
 const local_bf5ec767 = (arg) => `https://итд.com/@nowkie/post/${arg}`;
 const local_9573f22a = "../assets/final-canvas-dodms-bv-n.png";
@@ -761,7 +761,7 @@ const local_05076949 = "yr26_yWTD0FMx";
 const local_0c4e6fdd = "yr26_eEF3p6Fk";
 const local_e265632f = "yr26_NFCsHzvb";
 const local_7c852a7e = "yr26_ND5XeImM";
-const local_fe020361 = {
+const local_f5de08b6 = {
   canvasTools: local_8fb05de2,
   canvasViewport: local_2e8b932f,
   battle: local_b0f32a44,
@@ -807,7 +807,7 @@ function fn_4c37cb8a({ close: arg }) {
     size: "wide",
     children: [
       imported_8("div", {
-        className: local_fe020361.canvasTools,
+        className: local_f5de08b6.canvasTools,
         children: [
           imported_8("strong", {
             children: "PixelBattle",
@@ -832,7 +832,7 @@ function fn_4c37cb8a({ close: arg }) {
         ],
       }),
       imported_8("div", {
-        className: local_fe020361.canvasViewport,
+        className: local_f5de08b6.canvasViewport,
         "data-zoom": local,
         tabIndex: 0,
         children: imported_8("img", {
@@ -854,7 +854,7 @@ function fn_465ddf64() {
       }),
     );
 }
-function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
+function fn_607f6f5d({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
   const local = fn_3f5c7448(19713820, arg_4, 1900, 700);
   const [local_2, local_3] = imported_9(false);
   const local_4 = fn_465ddf64();
@@ -911,12 +911,12 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
     });
   };
   return imported_8("div", {
-    className: local_fe020361.battle,
+    className: local_f5de08b6.battle,
     "data-event": "pixels",
     "data-editing": local_2 || undefined,
     children: [
       imported_8("header", {
-        className: local_fe020361.head,
+        className: local_f5de08b6.head,
         children: [
           imported_8("h3", {
             children: imported_8(fn_3181c2ad, {
@@ -924,7 +924,7 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
             }),
           }),
           imported_8("strong", {
-            className: local_fe020361.figure,
+            className: local_f5de08b6.figure,
             ref: local,
           }),
           imported_8("p", {
@@ -937,13 +937,13 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
         ],
       }),
       imported_8("div", {
-        className: local_fe020361.stage,
+        className: local_f5de08b6.stage,
         children: imported_8("div", {
-          className: local_fe020361.frame,
+          className: local_f5de08b6.frame,
           "data-interactive": true,
           children: [
             imported_8("div", {
-              className: local_fe020361.zoom,
+              className: local_f5de08b6.zoom,
               ref: local_12,
               children: [
                 imported_8("img", {
@@ -961,7 +961,7 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
             }),
             imported_8("div", {
               ref: local_13,
-              className: local_fe020361.board,
+              className: local_f5de08b6.board,
               tabIndex: 0,
               "aria-label":
                 "Выбери клетку стрелками и поставь пиксель пробелом",
@@ -1031,7 +1031,7 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
             }),
             imported_8("button", {
               type: "button",
-              className: local_fe020361.whole,
+              className: local_f5de08b6.whole,
               onClick: (arg) => {
                 arg.currentTarget.focus({
                   preventScroll: true,
@@ -1042,7 +1042,7 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
             }),
             imported_8("button", {
               type: "button",
-              className: local_fe020361.mode,
+              className: local_f5de08b6.mode,
               onClick: () => {
                 if (local_2) {
                   return local_3(false);
@@ -1055,7 +1055,7 @@ function fn_f378a83b({ book: arg, date: arg_2, url: arg_3, animate: arg_4 }) {
         }),
       }),
       imported_8("div", {
-        className: local_fe020361.palette,
+        className: local_f5de08b6.palette,
         "data-interactive": true,
         children: local_070c9deb.map((arg, arg_2) =>
           imported_8(
@@ -1536,7 +1536,7 @@ function fn_88533eac(arg) {
     };
   });
 }
-function fn_071a1242(arg) {
+function fn_8f0a0188(arg) {
   const local = local_0086c774(arg.posts, ["пост", "поста", "постов"]);
   const local_2 = local_0086c774(arg.comments, [
     "комментарий",
@@ -1705,10 +1705,9 @@ function fn_071a1242(arg) {
     detail: "За год ни одного поста, комментария, репоста или лайка",
   };
 }
-const local_f204ae99 = {
+const local_d793b387 = {
   apps: "ИТД в телефоне",
   race: "Гонка кланов",
-  museum: "Музей года",
   crowd: "Твой круг",
   ascent: "Год в ленте",
   words: "Твои слова",
@@ -1720,7 +1719,7 @@ const local_1a60bae1 = (arg, arg_2) => {
     return [
       {
         kind: arg,
-        label: local_f204ae99[arg],
+        label: local_d793b387[arg],
         stamp: "ИТД 1 год",
       },
     ];
@@ -1771,9 +1770,8 @@ function fn_5a30e11d(arg) {
   return local >>> 0;
 }
 const local_f06debfc_3 = 79700000;
-function fn_361733bf(arg, arg_2) {
+function fn_755bfb66(arg, arg_2) {
   return [
-    ...local_1a60bae1("museum", arg_2.gallery?.length || arg_2.picks?.length),
     ...local_1a60bae1(
       "crowd",
       arg_2.favorites?.length ||
@@ -1799,14 +1797,12 @@ function fn_361733bf(arg, arg_2) {
 const local_655208b0 = "yr26_GvvDfD3M";
 const local_034ded64 = "yr26_-39RvCqB";
 const local_0ece90ce = "yr26_udyJBiBK";
-const local_76046b4a = "yr26_-sfptAIw";
 const local_8067c270 = "yr26_jWfvPedQ";
 const local_389871fe = "yr26_VQG-OqJm";
-const local_754eb128 = {
+const local_fcd1eed3 = {
   page: local_655208b0,
   cta: local_034ded64,
   tabs: local_0ece90ce,
-  browse: local_76046b4a,
   huge: local_8067c270,
   link: local_389871fe,
 };
@@ -1817,7 +1813,7 @@ function fn_05ef3709({
   center: arg_4 = true,
 }) {
   return imported_8("section", {
-    className: local_754eb128.page,
+    className: local_fcd1eed3.page,
     "data-center": arg_4,
     children: [
       imported_8("header", {
@@ -1842,7 +1838,7 @@ function fn_05ef3709({
 }
 function fn_7f453fc8({ values: arg, value: arg_2, select: arg_3 }) {
   return imported_8("div", {
-    className: local_754eb128.tabs,
+    className: local_fcd1eed3.tabs,
     role: "group",
     "data-switch": true,
     style: {
@@ -1874,29 +1870,6 @@ function fn_7f453fc8({ values: arg, value: arg_2, select: arg_3 }) {
     ),
   });
 }
-function fn_4766b3a5({ pos: arg, total: arg_2, select: arg_3, label: arg_4 }) {
-  return imported_8("div", {
-    className: local_754eb128.browse,
-    children: [
-      imported_8("button", {
-        type: "button",
-        "aria-label": "Предыдущее",
-        onClick: () => arg_3((arg + arg_2 - 1) % arg_2),
-        children: "‹",
-      }),
-      imported_8("b", {
-        "aria-live": "polite",
-        children: arg_4,
-      }),
-      imported_8("button", {
-        type: "button",
-        "aria-label": "Следующее",
-        onClick: () => arg_3((arg + 1) % arg_2),
-        children: "›",
-      }),
-    ],
-  });
-}
 function fn_1b334e98({ x: arg, y: arg_2, r: arg_3 = 5 }) {
   return imported_8("path", {
     transform: `translate(${arg} ${arg_2}) scale(${arg_3 / 10})`,
@@ -1904,7 +1877,7 @@ function fn_1b334e98({ x: arg, y: arg_2, r: arg_3 = 5 }) {
     d: "M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10",
   });
 }
-function fn_26f71911({
+function fn_d99bcd37({
   text: arg,
   label: arg_2,
   share: arg_3,
@@ -1990,7 +1963,7 @@ function fn_26f71911({
   return imported_8(imported_7, {
     children: [
       imported_8("button", {
-        className: local_754eb128.cta,
+        className: local_fcd1eed3.cta,
         type: "button",
         onClick: fn,
         disabled: !arg.trim() || local_3,
@@ -2386,7 +2359,7 @@ const local_4f5257de = [
   local_d8ed265c,
   local_ed5c22c6,
 ];
-function fn_942b3b5b({
+function fn_d3ef65f2({
   total: arg,
   all: arg_2,
   paused: arg_3,
@@ -2590,7 +2563,7 @@ function fn_32893a80({ d: arg, reduced: arg_2, paused: arg_3, seed: arg_4 }) {
         children: local_2293605f(local_4),
       }),
       imported_8(
-        fn_942b3b5b,
+        fn_d3ef65f2,
         {
           total: local_4,
           all: local,
@@ -2660,7 +2633,7 @@ function fn_5dd7282e({
     },
   );
   if (local === "pixels") {
-    return imported_8(fn_f378a83b, {
+    return imported_8(fn_607f6f5d, {
       ...local_2,
     });
   }
@@ -3001,14 +2974,14 @@ function fn_221d2942(arg) {
         ? imported_8(fn_6fa5dedb, {
             ...arg,
           })
-        : imported_8(fn_64aaebf3, {
+        : imported_8(fn_fba052a1, {
             ...arg,
             onPick: () => local_4(true),
           }),
     ],
   });
 }
-function fn_64aaebf3({
+function fn_fba052a1({
   data: arg,
   still: arg_2,
   paused: arg_3,
@@ -3441,7 +3414,7 @@ function fn_e6bd6d1d(arg, arg_2, arg_3, arg_4, arg_5 = 0) {
   }
   arg.fill();
 }
-function fn_7d15d796(
+function fn_a38ae62b(
   arg,
   arg_2,
   arg_3,
@@ -3638,7 +3611,7 @@ function fn_7d15d796(
   });
   return local_2;
 }
-function fn_d365c6bf({
+function fn_9c7f4b13({
   recap: arg,
   extra: arg_2,
   still: arg_3,
@@ -3748,7 +3721,7 @@ function fn_d365c6bf({
       local_10.current = local_10.current.filter(
         (arg) => local - arg < local_f06debfc_8,
       );
-      local_7 = fn_7d15d796(
+      local_7 = fn_a38ae62b(
         local,
         local_4,
         local_14,
@@ -4263,7 +4236,7 @@ function fn_47b22914({ value: arg, animate: arg_2 }) {
     ref: local,
   });
 }
-function fn_531acb8a({ post: arg, identity: arg_2, countUp: arg_3 }) {
+function fn_7a73abbb({ post: arg, identity: arg_2, countUp: arg_3 }) {
   const local = arg_2 ?? local_39b20d51;
   const local_2 = arg_2
     ? `/@${encodeURIComponent(local.username)}/post/${arg.id}`
@@ -4543,7 +4516,7 @@ function fn_6b5ee748({ item: arg, animate: arg_2 }) {
     description: local_3,
     date: local_4,
   } = arg;
-  const local_5 = imported_8(fn_531acb8a, {
+  const local_5 = imported_8(fn_7a73abbb, {
     post: arg,
     countUp: local === "first-meme" ? arg_2 : undefined,
   });
@@ -5456,7 +5429,7 @@ function fn_f46e2126(arg) {
   }
   return local_5;
 }
-function fn_af83476c({ recap: arg, selected: arg_2, select: arg_3 }) {
+function fn_a9210cff({ recap: arg, selected: arg_2, select: arg_3 }) {
   const local = fn_f46e2126(arg);
   const local_2 = new Map(arg.monthlyActivity?.map((arg) => [arg.month, arg]));
   const local_3 = Math.max(
@@ -5637,7 +5610,7 @@ function fn_496c6778({ recap: arg, title: arg_2 }) {
         }),
       !!arg.monthlyActivity?.length &&
         local_6 &&
-        imported_8(fn_af83476c, {
+        imported_8(fn_a9210cff, {
           recap: arg,
           selected: local_6,
           select: (arg) => {
@@ -5681,7 +5654,7 @@ const local_893e4685_2 = new Intl.NumberFormat("ru-RU", {
   notation: "compact",
   maximumSignificantDigits: 2,
 });
-function fn_beadd6dd(arg) {
+function fn_42beeab2(arg) {
   if (arg.posts === 0) {
     return "В этом году ты обошёлся без своих постов";
   }
@@ -5696,7 +5669,7 @@ function fn_beadd6dd(arg) {
   }
   return null;
 }
-function fn_0b2b4339({ recap: arg }) {
+function fn_2d33f2c9({ recap: arg }) {
   const local = arg.monthlyActivity;
   if (!local || local.length < 2 || !arg.posts) {
     return null;
@@ -5781,7 +5754,7 @@ function fn_0738b0fc(arg) {
   const local = Math.round(arg * 10) / 10;
   return `${local.toLocaleString("ru-RU")} ${Number.isInteger(local) ? fn_78050863(local, ["раз", "раза", "раз"]) : "раза"}`;
 }
-function fn_b7920951({
+function fn_d1b51d5e({
   recap: arg,
   title: arg_2,
   identity: arg_3,
@@ -5853,7 +5826,7 @@ function fn_b7920951({
     children: [
       imported_8(fn_8f2d48fb, {
         title: arg_2,
-        children: fn_beadd6dd(arg),
+        children: fn_42beeab2(arg),
       }),
       imported_8("section", {
         className: local_a4da2ba4.hero,
@@ -5887,7 +5860,7 @@ function fn_b7920951({
             ],
           }),
           local_10.key === "posts" &&
-            imported_8(fn_0b2b4339, {
+            imported_8(fn_2d33f2c9, {
               recap: arg,
             }),
         ],
@@ -6044,7 +6017,7 @@ function fn_a87cabd1({ joinedOn: arg, identity: arg_2 }) {
     ],
   });
 }
-function fn_f5bc9a54(arg) {
+function fn_55d737f9(arg) {
   if (arg) {
     switch (arg) {
       case 1:
@@ -6136,7 +6109,7 @@ function fn_aab73efd({ identity: arg, order: arg_2, animate: arg_3 }) {
           imported_8("span", {
             "data-caption": true,
             children: imported_8(fn_3181c2ad, {
-              text: fn_f5bc9a54(arg_2),
+              text: fn_55d737f9(arg_2),
             }),
           }),
         ],
@@ -6208,7 +6181,7 @@ function fn_44d48695({
   });
 }
 function fn_5f90348c({ recap: arg, title: arg_2 }) {
-  const local = fn_071a1242(arg);
+  const local = fn_8f0a0188(arg);
   return imported_8("div", {
     className: local_9d382cde.award,
     children: [
@@ -6361,7 +6334,7 @@ function fn_372ef1d4({
                 }),
               ],
             }),
-        imported_8(fn_531acb8a, {
+        imported_8(fn_7a73abbb, {
           identity: arg_3,
           post: {
             id: local.id,
@@ -6374,7 +6347,7 @@ function fn_372ef1d4({
     });
   }
   if (local_2 === "writing") {
-    return imported_8(fn_b7920951, {
+    return imported_8(fn_d1b51d5e, {
       title: local_3,
       recap: arg_2,
       identity: arg_3,
@@ -6457,10 +6430,18 @@ const local_e68152b2 = {
   month: "rhythm",
   streak: "rhythm",
 };
-function fn_abcc91af(arg, arg_2) {
+function fn_434cac6c(arg, arg_2) {
   const local = arg.findIndex((arg) => arg.kind === arg_2);
   if (local >= 0) {
     return local;
+  }
+  if (arg_2 === "museum") {
+    const local = arg.findIndex((arg) =>
+      ["crowd", "ascent", "words", "cookie", "summary", "final"].includes(
+        arg.kind,
+      ),
+    );
+    return Math.max(0, local - 1);
   }
   const local_2 = local_e68152b2[arg_2];
   if (local_2) {
@@ -6482,8 +6463,8 @@ function fn_931aac79(arg, arg_2, arg_3, arg_4) {
   }
   const local_2 = Math.max(
     arg_3,
-    fn_abcc91af(arg_2, local.furthest),
-    arg_4 ? fn_abcc91af(arg_2, arg_4.furthest) : 0,
+    fn_434cac6c(arg_2, local.furthest),
+    arg_4 ? fn_434cac6c(arg_2, arg_4.furthest) : 0,
   );
   const local_3 = {
     current: arg_2[arg_3].kind,
@@ -6876,7 +6857,7 @@ function fn_2f30d3de(arg, arg_2, arg_3, arg_4) {
     mode: arg_2,
   };
 }
-const local_4f27be7b = {
+const local_bbf2f60d = {
   launch: fn_2f30d3de("night", "fanfare", "#4aa8ff", "#2a2f9e"),
   "first-itd": fn_2f30d3de("wine", "ink", "#ff6f8f", "#7a1f55"),
   apps: fn_2f30d3de("teal", "signal", "#40dac0", "#0a5f7a"),
@@ -6895,7 +6876,6 @@ const local_4f27be7b = {
   emoji: fn_2f30d3de("amber", "sunburst", "#ffd84a", "#a44a0e"),
   rhythm: fn_2f30d3de("plum", "tide", "#a29cff", "#3a33a8"),
   title: fn_2f30d3de("amber", "flame", "#ff8a3d", "#9e2614"),
-  museum: fn_2f30d3de("wine", "spotlight", "#ffc9a6", "#6e1f43"),
   crowd: fn_2f30d3de("night", "links", "#8fa4ff", "#3d34b0"),
   ascent: fn_2f30d3de("blue", "sky", "#61cef8", "#193a9e"),
   words: fn_2f30d3de("plum", "pages", "#c18cff", "#4c2a85"),
@@ -6906,10 +6886,10 @@ const local_4f27be7b = {
   scale: fn_2f30d3de("night", "planet", "#5c8bff", "#1c2380"),
 };
 function fn_0b6178e6(arg) {
-  return local_4f27be7b[arg] ?? local_4f27be7b.launch;
+  return local_bbf2f60d[arg] ?? local_bbf2f60d.launch;
 }
 const local_e304c571 = "attribute vec2 p;void main(){gl_Position=vec4(p,0,1);}";
-const local_d8ef1a04 = `precision highp float;
+const local_7e3f0693 = `precision highp float;
 uniform vec2 size;
 uniform vec3 glowA, tintA, glowB, tintB;
 uniform float time, progress, energy, plain, weightA[${local_fe9825b8.length}], weightB[${local_fe9825b8.length}];
@@ -7176,7 +7156,7 @@ function fn_e6bfabcb(arg, arg_2, arg_3) {
   const local = imported_19(
     arg,
     local_e304c571,
-    local_d8ef1a04,
+    local_7e3f0693,
     (arg, arg_2) => {
       arg.useProgram(arg_2);
       arg.bindBuffer(arg.ARRAY_BUFFER, arg.createBuffer());
@@ -7398,7 +7378,7 @@ function fn_31e8e0c2() {
               className: local_bf41e54c.post,
               "aria-hidden": local !== arg_2,
               inert: local !== arg_2,
-              children: imported_8(fn_531acb8a, {
+              children: imported_8(fn_7a73abbb, {
                 post: arg,
               }),
             },
@@ -7457,7 +7437,7 @@ function fn_128fab02({ rows: arg }) {
     ],
   });
 }
-function fn_e096b771({
+function fn_dbc1461c({
   d: arg,
   r: arg_2,
   name: arg_3,
@@ -7590,7 +7570,7 @@ function fn_e096b771({
                       ],
                     }),
                   local_2[0] &&
-                    imported_8(fn_26f71911, {
+                    imported_8(fn_d99bcd37, {
                       text: "Весь год ждал твои посты. Давай ещё!",
                       share: arg_4,
                       subtitle: `Для @${local_2[0].handle}`,
@@ -7669,204 +7649,9 @@ function fn_e096b771({
     ],
   });
 }
-const local_6b3bcdcd = "yr26_AbXc0HUt";
-const local_7a46038e = "yr26_OHOpFBh8";
-const local_f0f438d0 = "yr26_-g-k0ze6";
-const local_cc3850f6 = "yr26_rX2j7ocs";
-const local_1afd856d = "yr26_x1rbJ-XH";
-const local_c494b9af = "yr26_Hff1uEin";
-const local_f9d14ec1 = {
-  wall: local_6b3bcdcd,
-  exhibit: local_7a46038e,
-  lamp: local_f0f438d0,
-  frame: local_cc3850f6,
-  post: local_1afd856d,
-  plaque: local_c494b9af,
-};
-function fn_b82bf0b8({ work: arg, rank: arg_2, active: arg_3 }) {
-  const local = local_551d7dd7.find((arg) => arg.kind === arg.art);
-  return imported_8("figure", {
-    className: local_f9d14ec1.exhibit,
-    "data-active": arg_3,
-    "aria-hidden": !arg_3,
-    inert: !arg_3,
-    children: [
-      imported_8("i", {
-        className: local_f9d14ec1.lamp,
-      }),
-      imported_8("div", {
-        className: local_f9d14ec1.frame,
-        children: imported_8("div", {
-          className: `${symbol_003.snapshot} ${local_f9d14ec1.post}`,
-          children: [
-            imported_8(imported_35, {
-              src: arg.author[0],
-              size: "sm",
-            }),
-            imported_8("div", {
-              className: symbol_003.snapshotByline,
-              children: imported_8("span", {
-                className: local_be2f7d6b.author,
-                children: imported_8("b", {
-                  children: arg.author,
-                }),
-              }),
-            }),
-            arg.text.trim() &&
-              imported_8("div", {
-                className: `${imported_43.text} ${symbol_003.snapshotText}`,
-                children: imported_8(imported_36, {
-                  text: arg.text,
-                }),
-              }),
-            local?.image &&
-              imported_8(fn_19c038a6, {
-                className: symbol_003.snapshotImage,
-                src: local.image,
-                fullSrc: local.fullImage,
-                alt: arg.title,
-                showZoomHint: true,
-              }),
-            imported_8("footer", {
-              className: local_be2f7d6b.counts,
-              children: imported_8("span", {
-                className: imported_45.views,
-                "aria-label": `Лайки, ${arg.likes}`,
-                children: [
-                  imported_8(imported_44, {
-                    size: 15,
-                  }),
-                  local_2293605f(arg.likes),
-                ],
-              }),
-            }),
-          ],
-        }),
-      }),
-      imported_8("figcaption", {
-        className: local_f9d14ec1.plaque,
-        children: [
-          imported_8("b", {
-            children: arg_2
-              ? `№${arg_2}`
-              : imported_8(imported_48, {
-                  size: 22,
-                }),
-          }),
-          imported_8("span", {
-            children: [
-              imported_8("strong", {
-                children: arg_2 ? `"${arg.title}"` : arg.author,
-              }),
-              arg_2 ? arg.author : `Под постом "${arg.title}"`,
-            ],
-          }),
-        ],
-      }),
-    ],
-  });
-}
-function fn_1f81e937({ d: arg }) {
-  const [local, local_2] = imported_9(arg.gallery?.length ? 0 : 1);
-  const [local_3, local_4] = imported_9(0);
-  const local_5 = imported_2(null);
-  const local_6 = imported_2(false);
-  const local_7 = (local ? arg.picks : arg.gallery).slice(0, 5);
-  const local_8 = arg.comments?.[local];
-  const local_9 = local_8 ? [...local_7, local_8] : local_7;
-  const local_10 = local_3 === local_7.length;
-  function fn(arg) {
-    if (!(!arg.isPrimary || arg.button !== 0)) {
-      local_5.current = {
-        x: arg.clientX,
-        y: arg.clientY,
-        id: arg.pointerId,
-      };
-      local_6.current = false;
-    }
-  }
-  function fn_2(arg) {
-    const local = local_5.current;
-    if (!local || local.id !== arg.pointerId) {
-      return;
-    }
-    local_5.current = null;
-    const local_2 = arg.clientX - local.x;
-    if (!(
-      Math.abs(local_2) < 32 ||
-      Math.abs(local_2) < Math.abs(arg.clientY - local.y)
-    )) {
-      local_6.current = true;
-      local_4(
-        Math.max(
-          0,
-          Math.min(local_9.length - 1, local_3 + (local_2 < 0 ? 1 : -1)),
-        ),
-      );
-    }
-  }
-  return imported_8(fn_05ef3709, {
-    title: "Музей года",
-    sub: local_10
-      ? "Самый популярный комментарий"
-      : "Посты, которые собрали больше всего лайков",
-    children: [
-      !!arg.picks?.length &&
-        !!arg.gallery?.length &&
-        imported_8(fn_7f453fc8, {
-          values: ["Мой зал", "Общий зал"],
-          value: local,
-          select: (arg) => {
-            local_2(arg);
-            local_4(0);
-          },
-        }),
-      imported_8("div", {
-        className: local_f9d14ec1.wall,
-        "data-interactive": true,
-        style: {
-          "--offset": -local_3,
-        },
-        onPointerDown: fn,
-        onPointerUp: fn_2,
-        onPointerLeave: fn_2,
-        onPointerCancel: () => {
-          local_5.current = null;
-        },
-        onDragStart: (arg) => arg.preventDefault(),
-        onClickCapture: (arg) => {
-          if (local_6.current && arg.detail) {
-            arg.stopPropagation();
-            arg.preventDefault();
-          }
-        },
-        children: local_9.map((arg, arg_2) =>
-          imported_8(
-            fn_b82bf0b8,
-            {
-              work: arg,
-              rank: arg_2 < local_7.length ? arg_2 + 1 : null,
-              active: arg_2 === local_3,
-            },
-            `${local}:${arg_2}`,
-          ),
-        ),
-      }),
-      local_9.length > 1 &&
-        imported_8(fn_4766b3a5, {
-          pos: local_3,
-          total: local_9.length,
-          select: local_4,
-          label: local_10
-            ? "Комментарий года"
-            : `Пост ${local_3 + 1} из ${local_7.length}`,
-        }),
-    ],
-  });
-}
 const local_f06debfc_17 = 1800;
 const local_58eaec6f = "Буду через 15 минут";
-const local_d1bd3e60 = [
+const local_baeac292 = [
   {
     size: local_58eaec6f.length,
     title: `Записка на двери магазина "${local_58eaec6f}"`,
@@ -7881,7 +7666,7 @@ const local_d1bd3e60 = [
   },
 ];
 function fn_41b05709(arg) {
-  const local = local_d1bd3e60.reduce((arg, arg_2) => {
+  const local = local_baeac292.reduce((arg, arg_2) => {
     if (Math.abs(arg_2.size - arg) < Math.abs(arg.size - arg)) {
       return arg_2;
     }
@@ -8159,7 +7944,7 @@ function fn_a6584fa1({
                           ),
                         ),
                       }),
-                    imported_8(fn_26f71911, {
+                    imported_8(fn_d99bcd37, {
                       text: local_12,
                       share: arg_3,
                       label: "В редактор поста",
@@ -8212,7 +7997,7 @@ const local_97c8ee24 = [
 const local_308caee7 = ["фильм", "фильма", "фильмов"];
 const local_6e9878ab = ["сезон", "сезона", "сезонов"];
 const local_88226806 = ["серия", "серии", "серий"];
-const local_8bc33bc8 = (arg, arg_2) =>
+const local_c5964ec7 = (arg, arg_2) =>
   `${local_2293605f(arg)} ${fn_78050863(arg, arg_2)}`;
 function fn_42b662d7(arg, arg_2) {
   const local = arg_2.reduce((arg, arg_2) => arg + arg_2);
@@ -8230,7 +8015,7 @@ function fn_42b662d7(arg, arg_2) {
   };
 }
 const local_f06debfc_18 = 55;
-const local_eec9d510 = (arg, arg_2, arg_3) => {
+const local_88874407 = (arg, arg_2, arg_3) => {
   if (arg) {
     return (
       arg_2 +
@@ -8240,7 +8025,7 @@ const local_eec9d510 = (arg, arg_2, arg_3) => {
   }
   return arg_3;
 };
-function fn_46053b6e(arg) {
+function fn_a646b692(arg) {
   const local = fn_42b662d7(
     arg,
     local_2e104cd5.map((arg) => arg[1]),
@@ -8253,7 +8038,7 @@ function fn_46053b6e(arg) {
   const local_4 = Math.floor(local_3.fill * 100);
   const local_5 = [
     local_3.cycles &&
-      local_8bc33bc8(local_3.cycles, [
+      local_c5964ec7(local_3.cycles, [
         "прохождение",
         "прохождения",
         "прохождений",
@@ -8270,22 +8055,22 @@ function fn_46053b6e(arg) {
     gta: local_3,
     story: local_5,
     films:
-      local_eec9d510(
+      local_88874407(
         local.cycles,
         "Все 8 фильмов",
         local.position
           ? local.cycles
             ? local_2293605f(local.position)
-            : local_8bc33bc8(local.position, local_308caee7)
+            : local_c5964ec7(local.position, local_308caee7)
           : "",
       ) || `${local_2293605f(arg)} мин первого фильма`,
     tv:
-      local_eec9d510(
+      local_88874407(
         local_2.cycles,
         "Все 8 сезонов",
         [
-          local_2.position && local_8bc33bc8(local_2.position, local_6e9878ab),
-          local_8 && local_8bc33bc8(local_8, local_88226806),
+          local_2.position && local_c5964ec7(local_2.position, local_6e9878ab),
+          local_8 && local_c5964ec7(local_8, local_88226806),
         ]
           .filter(Boolean)
           .join(" и "),
@@ -8351,7 +8136,7 @@ function fn_f5fce850({
     ],
   });
 }
-function fn_3c4a0bb5({ minutes: arg, still: arg_2 }) {
+function fn_c587cac4({ minutes: arg, still: arg_2 }) {
   const [local, local_2, local_3] =
     arg >= 60
       ? [
@@ -8370,7 +8155,7 @@ function fn_3c4a0bb5({ minutes: arg, still: arg_2 }) {
     tv: local_10,
     film: local_11,
     episode: local_12,
-  } = fn_46053b6e(arg);
+  } = fn_a646b692(arg);
   return imported_8("div", {
     className: local_db8ccb1e.cinema,
     children: [
@@ -9017,7 +8802,7 @@ const local_0894793a = [
     transform: "none",
   },
 ];
-function fn_3a571088({ d: arg, reduced: arg_2, paused: arg_3 }) {
+function fn_afa5a6fd({ d: arg, reduced: arg_2, paused: arg_3 }) {
   const local = arg.race;
   const local_2 = imported_2(null);
   const local_3 = imported_14(() => fn_999a25d6(local), [local]);
@@ -9091,65 +8876,60 @@ function fn_3a571088({ d: arg, reduced: arg_2, paused: arg_3 }) {
   return imported_8(fn_05ef3709, {
     title: "Гонка кланов",
     sub: "Доля постов каждого клана за последние семь дней",
-    children: [
-      imported_8("div", {
-        ref: local_2,
-        className: local_f20a9f39.race,
-        children: [
-          imported_8("time", {
-            children: local_4[0],
-          }),
-          imported_8("ol", {
-            style: {
-              "--rows": local.labels.length,
-            },
-            children: local.labels.map((arg, arg_2) =>
-              imported_8(
-                "li",
-                {
-                  style: {
-                    "--clan": local_c9609ed4_2[arg_2 % local_c9609ed4_2.length],
-                    transform: `translateY(${100 * arg_2}%)`,
-                  },
-                  "aria-label": `Клан ${arg}`,
-                  children: imported_8("div", {
-                    children: [
-                      imported_8("span", {
-                        children: arg,
-                      }),
-                      imported_8("b", {}),
-                    ],
-                  }),
+    children: imported_8("div", {
+      ref: local_2,
+      className: local_f20a9f39.race,
+      children: [
+        imported_8("time", {
+          children: local_4[0],
+        }),
+        imported_8("ol", {
+          style: {
+            "--rows": local.labels.length,
+          },
+          children: local.labels.map((arg, arg_2) =>
+            imported_8(
+              "li",
+              {
+                style: {
+                  "--clan": local_c9609ed4_2[arg_2 % local_c9609ed4_2.length],
+                  transform: `translateY(${100 * arg_2}%)`,
                 },
-                arg,
-              ),
+                "aria-label": `Клан ${arg}`,
+                children: imported_8("div", {
+                  children: [
+                    imported_8("span", {
+                      children: arg,
+                    }),
+                    imported_8("b", {}),
+                  ],
+                }),
+              },
+              arg,
             ),
-          }),
-          imported_8("div", {
-            className: local_f20a9f39.timeline,
-            children: [
-              imported_8("i", {
-                "data-progress": true,
-              }),
-              imported_8("small", {
-                children: local_4[0],
-              }),
-              imported_8("small", {
-                children: local_a988a5ac
-                  .format(
-                    Date.parse(`${local.start}T12:00:00+03:00`) +
-                      (local.shares.length - 1) * 86400000,
-                  )
-                  .replace(/\s*г\.$/, ""),
-              }),
-            ],
-          }),
-        ],
-      }),
-      imported_8("small", {
-        children: "Клан определили по эмодзи в конце года",
-      }),
-    ],
+          ),
+        }),
+        imported_8("div", {
+          className: local_f20a9f39.timeline,
+          children: [
+            imported_8("i", {
+              "data-progress": true,
+            }),
+            imported_8("small", {
+              children: local_4[0],
+            }),
+            imported_8("small", {
+              children: local_a988a5ac
+                .format(
+                  Date.parse(`${local.start}T12:00:00+03:00`) +
+                    (local.shares.length - 1) * 86400000,
+                )
+                .replace(/\s*г\.$/, ""),
+            }),
+          ],
+        }),
+      ],
+    }),
   });
 }
 const local_7c678be8 = [
@@ -9268,7 +9048,7 @@ function fn_834fc514(arg) {
 }
 const local_f06debfc_28 = 0.14;
 const local_f06debfc_29 = 384400000;
-function fn_67f0682a({ d: arg, reduced: arg_2, paused: arg_3 }) {
+function fn_aae611fd({ d: arg, reduced: arg_2, paused: arg_3 }) {
   const local = local_6fd692fd(arg.activeMinutes) ? arg.activeMinutes : 0;
   const local_2 = local_6fd692fd(arg.swipes);
   const [local_3, local_4] = imported_9(local_2 ? 0 : 1);
@@ -9301,7 +9081,7 @@ function fn_67f0682a({ d: arg, reduced: arg_2, paused: arg_3 }) {
         "data-beat": local_3,
         children: [
           local_2 &&
-            imported_8(fn_57e65831, {
+            imported_8(fn_37290551, {
               turns: arg.swipes,
               reduced: arg_2,
               paused: arg_3,
@@ -9313,7 +9093,7 @@ function fn_67f0682a({ d: arg, reduced: arg_2, paused: arg_3 }) {
             }),
           local > 0 &&
             local_5 &&
-            imported_8(fn_3c4a0bb5, {
+            imported_8(fn_c587cac4, {
               minutes: local,
               still: arg_2,
             }),
@@ -9333,7 +9113,7 @@ function fn_67f0682a({ d: arg, reduced: arg_2, paused: arg_3 }) {
   });
 }
 const local_f06debfc_30 = 3500;
-function fn_57e65831({
+function fn_37290551({
   turns: arg,
   reduced: arg_2,
   paused: arg_3,
@@ -9688,7 +9468,7 @@ function fn_da617a49(arg) {
   }
   return local_3 / local_4;
 }
-function fn_85b6fdd1({ drafts: arg, reduced: arg_2 }) {
+function fn_f1f68e83({ drafts: arg, reduced: arg_2 }) {
   const local = imported_2(null);
   const local_2 = imported_2(null);
   const [local_3, local_4] = imported_9(arg.scratched ? "open" : "foil");
@@ -9846,19 +9626,19 @@ function fn_85b6fdd1({ drafts: arg, reduced: arg_2 }) {
       }),
       local_3 !== "open"
         ? imported_8("button", {
-            className: `${local_754eb128.link} ${local_abb3a42c.action}`,
+            className: `${local_fcd1eed3.link} ${local_abb3a42c.action}`,
             disabled: local_3 === "melting",
             onClick: local_16,
             children: "Открыть без стирания",
           })
         : local_9
           ? imported_8("button", {
-              className: local_754eb128.cta,
+              className: local_fcd1eed3.cta,
               onClick: () => local_6((arg) => arg + 1),
               children: "Попробовать снова",
             })
           : imported_8("button", {
-              className: local_754eb128.cta,
+              className: local_fcd1eed3.cta,
               disabled: !local_7,
               onClick: async () => {
                 try {
@@ -9903,7 +9683,7 @@ const local_70fc4932 = {
   letter: local_5b89c1d0,
   envelope: local_c52d08e9,
 };
-function fn_d51c25e4({
+function fn_250405a6({
   r: arg,
   d: arg_2,
   drafts: arg_3,
@@ -10110,7 +9890,7 @@ function fn_81ca0510({ stored: arg, save: arg_2, busy: arg_3 }) {
           ],
         }),
         imported_8("button", {
-          className: local_754eb128.link,
+          className: local_fcd1eed3.link,
           onClick: () => local_2(true),
           children: "Изменить цель",
         }),
@@ -10153,7 +9933,7 @@ function fn_81ca0510({ stored: arg, save: arg_2, busy: arg_3 }) {
             }),
       }),
       imported_8("button", {
-        className: local_754eb128.cta,
+        className: local_fcd1eed3.cta,
         disabled: !local_9 || arg_3,
         onClick: async () => {
           if (
@@ -10267,7 +10047,7 @@ function fn_e0227e87({ d: arg, drafts: arg_2 }) {
                   }),
                   imported_8("p", {
                     role: "status",
-                    className: local_754eb128.huge,
+                    className: local_fcd1eed3.huge,
                     children: "Письмо в почте!",
                   }),
                   imported_8("p", {
@@ -10305,7 +10085,7 @@ function fn_e0227e87({ d: arg, drafts: arg_2 }) {
                       "Письмо увидят администраторы ИТД, в ленту оно не попадёт",
                   }),
                   imported_8("button", {
-                    className: local_754eb128.cta,
+                    className: local_fcd1eed3.cta,
                     onClick: () =>
                       fn({
                         message: local_5.trim(),
@@ -10322,7 +10102,7 @@ function fn_e0227e87({ d: arg, drafts: arg_2 }) {
             })
         : local_9
           ? imported_8("button", {
-              className: local_754eb128.cta,
+              className: local_fcd1eed3.cta,
               onClick: () => local_8((arg) => arg + 1),
               children: "Попробовать снова",
             })
@@ -10337,18 +10117,17 @@ function fn_e0227e87({ d: arg, drafts: arg_2 }) {
     ],
   });
 }
-const local_999c7af2 = {
+const local_a358e71b = {
   apps: fn_31e8e0c2,
-  race: fn_3a571088,
-  crowd: fn_e096b771,
-  museum: fn_1f81e937,
-  ascent: fn_67f0682a,
+  race: fn_afa5a6fd,
+  crowd: fn_dbc1461c,
+  ascent: fn_aae611fd,
   words: fn_a6584fa1,
-  gift: fn_85b6fdd1,
-  cookie: fn_d51c25e4,
+  gift: fn_f1f68e83,
+  cookie: fn_250405a6,
 };
 function fn_fcf82dcd(arg) {
-  const local = local_999c7af2[arg.id];
+  const local = local_a358e71b[arg.id];
   return imported_8("div", {
     "data-stop": arg.paused || undefined,
     "data-chapter": arg.id,
@@ -10595,7 +10374,7 @@ function fn_cb0d87c0(arg, arg_2, arg_3) {
   }
   arg.putImageData(local, 0, 0);
 }
-async function fn_db84cb78(arg, arg_2) {
+async function fn_1ed9f75c(arg, arg_2) {
   const local = document.createElement("canvas");
   local.width = local_f06debfc_32;
   local.height = local_f06debfc_33;
@@ -10674,7 +10453,7 @@ async function fn_db84cb78(arg, arg_2) {
       ),
     );
   };
-  const local_11 = fn_071a1242(arg);
+  const local_11 = fn_8f0a0188(arg);
   const { tones: local_12, accent: local_13 } = local_a4fe452a(
     local_ce93754f[local_11.name] ?? "blue",
   );
@@ -10804,7 +10583,7 @@ function fn_35b51d47(arg, arg_2, arg_3) {
     let local = true;
     let local_2;
     local_4(false);
-    fn_db84cb78(arg_2, arg_3)
+    fn_1ed9f75c(arg_2, arg_3)
       .then((arg) => {
         if (local) {
           local_2 = URL.createObjectURL(arg);
@@ -10912,10 +10691,9 @@ const local_9995fe4c = [
   "rhythm",
   "summary",
 ];
-const local_70813c92 = {
+const local_6179dc05 = {
   apps: "android",
   race: "clans",
-  museum: "favorite",
   crowd: "community",
   ascent: "growth-posts",
   words: "comments",
@@ -10923,7 +10701,7 @@ const local_70813c92 = {
   gift: "final",
   scale: "launch",
 };
-const local_b5a66c7f = {
+const local_5e6878aa = {
   race: 12000,
   crowd: 22000,
   ascent: 32000,
@@ -10932,7 +10710,6 @@ const local_b5a66c7f = {
   profile: 12500,
   writing: 16000,
   rhythm: 15000,
-  museum: 32000,
   exam: 45000,
   pixels: 40000,
   words: 50000,
@@ -10943,7 +10720,7 @@ const local_b5a66c7f = {
   alice: 40000,
   halloween: 30000,
 };
-const local_c48597c2 = (arg) => local_b5a66c7f[arg] ?? 11500;
+const local_c48597c2 = (arg) => local_5e6878aa[arg] ?? 11500;
 const local_9c8bb940 =
   'a,button,input,textarea,select,canvas,img,[data-interactive],[role="button"]';
 const local_d35b9e17 =
@@ -11070,7 +10847,7 @@ function symbol_001({
               label: arg.title,
               stamp: "Твой год",
             })),
-            ...(local_6 ? fn_361733bf(local, local_6) : []),
+            ...(local_6 ? fn_755bfb66(local, local_6) : []),
             ...(local_5.length >= 3
               ? [
                   {
@@ -11111,9 +10888,9 @@ function symbol_001({
   const local_17 =
     local_16.furthest === "final"
       ? local_11
-      : fn_abcc91af(local_10, local_16.furthest);
+      : fn_434cac6c(local_10, local_16.furthest);
   const local_18 = local_17 === local_11;
-  const local_19 = fn_abcc91af(local_10, local_16.current);
+  const local_19 = fn_434cac6c(local_10, local_16.current);
   const local_20 = Math.min(local_11, arg_4 ?? Math.max(0, local_19));
   const [local_21, local_22] = imported_22(fn_1df020b2, {
     index: local_20,
@@ -11128,7 +10905,7 @@ function symbol_001({
   });
   const { index: local_23, phase: local_24 } = local_21;
   const local_25 = local_10[local_23].kind;
-  const local_26 = Object.hasOwn(local_f204ae99, local_25);
+  const local_26 = Object.hasOwn(local_d793b387, local_25);
   const local_27 = local_551d7dd7.find((arg) => arg.kind === local_25);
   const local_28 = imported_23.find((arg) => arg.kind === local_25);
   const local_29 = local_4.find((arg) => arg.kind === local_25);
@@ -11145,7 +10922,7 @@ function symbol_001({
     local_34(
       local.furthest === "final"
         ? local_10.length - 1
-        : fn_abcc91af(local_10, local.furthest),
+        : fn_434cac6c(local_10, local.furthest),
     );
   }, [local_23, local_32, local_15, local_10, arg_5]);
   const {
@@ -11472,7 +11249,7 @@ function symbol_001({
     local_40.current?.style.setProperty("--px", (local_2 * 2 - 1).toFixed(3));
     local_40.current?.style.setProperty("--py", (local_3 * 2 - 1).toFixed(3));
   };
-  const local_71 = local_9995fe4c.indexOf(local_70813c92[local_25] ?? local_25);
+  const local_71 = local_9995fe4c.indexOf(local_6179dc05[local_25] ?? local_25);
   const local_72 = () =>
     local_45({
       count: local_44.count + 1,
@@ -11558,7 +11335,7 @@ function symbol_001({
                           paused: local_55,
                         })
                       : local_25 === "scale" && local_3
-                        ? imported_8(fn_d365c6bf, {
+                        ? imported_8(fn_9c7f4b13, {
                             recap: local,
                             extra: local_6,
                             still: local_13,
@@ -11644,7 +11421,7 @@ function symbol_001({
                                           animate: !local_13,
                                           open: (arg) =>
                                             local_56(
-                                              fn_abcc91af(local_10, arg),
+                                              fn_434cac6c(local_10, arg),
                                             ),
                                         })
                                       : local_25 === "launch"

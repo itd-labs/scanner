@@ -21,36 +21,36 @@ const local_4429bfed = "../assets/g-body-dwwgfl-w5.webp";
 const local_5154d32a = "../assets/g-face-blink-bhnz715w.webp";
 const local_9b2f8b75 = "../assets/g-face-smirk-dm-kk-q8-ta.webp";
 const local_a81fca20 = "../assets/moon-c2-es-ek4k.webp";
-const local_b36d67ac = {
-  "./art/halloween/bat.webp": local_4400c87e,
-  "./art/halloween/candle.webp": local_b23a0ca3,
-  "./art/halloween/chocolate-bat.webp": local_86603274,
-  "./art/halloween/ear-l.webp": local_6bc4fe23,
-  "./art/halloween/ear-r.webp": local_863d6cac,
-  "./art/halloween/eye-lollipop.webp": local_d8ed265c,
-  "./art/halloween/fire.webp": local_2682b3ee,
-  "./art/halloween/g-face-strain.webp": local_1d02a92f,
-  "./art/halloween/g-face-surprised.webp": local_e4f089ce,
-  "./art/halloween/g-face-weak.webp": local_52488d6c,
-  "./art/halloween/hand-grab.webp": local_459f1a60,
-  "./art/halloween/hand-point.webp": local_1db2c6b6,
-  "./art/halloween/puff.webp": local_f9bd85f5,
-  "./art/halloween/toffee.webp": local_8fdb5178,
-  "./art/halloween/web-corner-br.webp": local_2e3d84e9,
-  "./art/halloween/web-corner.webp": local_955c11ec,
-  "./art/halloween/wolf-fang.webp": local_d41917a9,
+const local_45af1bcc = {
+  "../assets/bat-2.webp": local_4400c87e,
+  "../assets/candle.webp": local_b23a0ca3,
+  "../assets/chocolate-bat-2.webp": local_86603274,
+  "../assets/ear-l.webp": local_6bc4fe23,
+  "../assets/ear-r.webp": local_863d6cac,
+  "../assets/eye-lollipop-2.webp": local_d8ed265c,
+  "../assets/fire.webp": local_2682b3ee,
+  "../assets/g-face-strain.webp": local_1d02a92f,
+  "../assets/g-face-surprised.webp": local_e4f089ce,
+  "../assets/g-face-weak.webp": local_52488d6c,
+  "../assets/hand-grab.webp": local_459f1a60,
+  "../assets/hand-point.webp": local_1db2c6b6,
+  "../assets/puff.webp": local_f9bd85f5,
+  "../assets/toffee-2.webp": local_8fdb5178,
+  "../assets/web-corner-br.webp": local_2e3d84e9,
+  "../assets/web-corner-2.webp": local_955c11ec,
+  "../assets/wolf-fang.webp": local_d41917a9,
 };
-const local_6cf7068e = {
-  "./art/g-arm-l.webp": local_71c5f32f,
-  "./art/g-arm-r.webp": local_10c5c02a,
-  "./art/g-body.webp": local_4429bfed,
-  "./art/g-face-blink.webp": local_5154d32a,
-  "./art/g-face-smirk.webp": local_9b2f8b75,
-  "./art/moon.webp": local_a81fca20,
+const local_3bb32479 = {
+  "../assets/g-arm-l-2.webp": local_71c5f32f,
+  "../assets/g-arm-r-2.webp": local_10c5c02a,
+  "../assets/g-body-2.webp": local_4429bfed,
+  "../assets/g-face-blink-2.webp": local_5154d32a,
+  "../assets/g-face-smirk-2.webp": local_9b2f8b75,
+  "../assets/moon-2.webp": local_a81fca20,
 };
 export const local_e0ce0167 = (arg) => {
   const local =
-    local_b36d67ac[`./art/halloween/${arg}`] ?? local_6cf7068e[`./art/${arg}`];
+    local_45af1bcc[`./art/halloween/${arg}`] ?? local_3bb32479[`./art/${arg}`];
   if (!local) {
     throw new Error(`Missing recap Halloween asset: ${arg}`);
   }

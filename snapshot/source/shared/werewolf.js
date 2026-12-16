@@ -773,7 +773,7 @@ function symbol_016({ origin: arg, onDone: arg_2 }) {
     document.body,
   );
 }
-function fn_ca32928c({
+function fn_d2ec747f({
   className: arg,
   badge: arg_2,
   text: arg_3,
@@ -806,11 +806,11 @@ function fn_ca32928c({
               className: symbol_004.miniBadge,
               children: [
                 imported_6("img", {
-                  src: local("ear-l.webp"),
+                  src: local("../assets/ear-l-2.webp"),
                   alt: "",
                 }),
                 imported_6("img", {
-                  src: local("ear-r.webp"),
+                  src: local("../assets/ear-r-2.webp"),
                   alt: "",
                 }),
                 arg_2,
@@ -864,7 +864,7 @@ function fn_ca32928c({
     ],
   });
 }
-function fn_5ea9eda5({ scene: arg }) {
+function fn_d88bc321({ scene: arg }) {
   const local = imported_11();
   const [local_2, local_3] = imported_3(arg !== "write");
   imported_5(() => {
@@ -887,7 +887,7 @@ function fn_5ea9eda5({ scene: arg }) {
       }),
       imported_6("img", {
         className: symbol_004.skyMoon,
-        src: local("moon.webp"),
+        src: local("../assets/moon.webp"),
         alt: "",
       }),
       imported_6("div", {
@@ -895,21 +895,21 @@ function fn_5ea9eda5({ scene: arg }) {
         children: [
           imported_6("img", {
             className: `${symbol_004.miniEar} ${symbol_004.l}`,
-            src: local("ear-l.webp"),
+            src: local("../assets/ear-l-2.webp"),
             alt: "",
           }),
           imported_6("img", {
             className: `${symbol_004.miniEar} ${symbol_004.r}`,
-            src: local("ear-r.webp"),
+            src: local("../assets/ear-r-2.webp"),
             alt: "",
           }),
-          imported_6(fn_ca32928c, {
+          imported_6(fn_d2ec747f, {
             className: symbol_004.day,
             badge: "",
             text: "Ну и погодка сегодня, конечно",
             liked: false,
           }),
-          imported_6(fn_ca32928c, {
+          imported_6(fn_d2ec747f, {
             className: symbol_004.night,
             badge: "Ночная сторона до 9:00",
             text: "А ночью я оборотень, р-р-р",
@@ -920,7 +920,7 @@ function fn_5ea9eda5({ scene: arg }) {
       arg === "like" &&
         imported_6("img", {
           className: symbol_004.miniCandy,
-          src: local("wolf-fang.webp"),
+          src: local("../assets/wolf-fang-2.webp"),
           alt: "",
         }),
     ],
@@ -999,7 +999,7 @@ function symbol_003({ composing: arg = false }) {
                   onClick: (arg) => local_9(arg.currentTarget),
                   children: "×",
                 }),
-                imported_6(fn_5ea9eda5, {
+                imported_6(fn_d88bc321, {
                   scene: local_7.scene,
                 }),
                 imported_6(

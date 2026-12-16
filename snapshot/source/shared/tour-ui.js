@@ -271,7 +271,7 @@ function fn_04894990({ prefix: arg = "hw" }) {
     ],
   });
 }
-function fn_46bc9e68() {
+function fn_3bc02848() {
   const [local, local_2] = imported_8(0);
   const [local_3, local_4] = imported_8("new");
   imported_6(() => {
@@ -283,7 +283,7 @@ function fn_46bc9e68() {
   }, [local_3]);
   const local_5 = imported_9();
   const local_6 = imported(fn_91cb9f29, {
-    image: imported_19("moon.webp"),
+    image: imported_19("../assets/moon.webp"),
     onCall: () => local_2((arg) => arg + 1),
   });
   return imported(imported_2, {
@@ -300,7 +300,7 @@ function fn_46bc9e68() {
               prefix: "recap-hw",
             }),
             imported(fn_614cc172, {
-              image: imported_19("web-corner.webp"),
+              image: imported_19("../assets/web-corner.webp"),
             }),
             !local_5 && local_6,
             imported("div", {
@@ -328,7 +328,7 @@ function fn_46bc9e68() {
                   {
                     id: 0,
                     ...imported_15,
-                    img: imported_19("bat.webp"),
+                    img: imported_19("../assets/bat.webp"),
                   },
                 ],
               }),
@@ -402,7 +402,7 @@ function fn_f9db91cf({ tour: arg, onReturn: arg_2 }) {
     children: imported("div", {
       className: imported_18.returnPanel,
       children: [
-        arg.theme === "halloween" && imported(fn_46bc9e68, {}),
+        arg.theme === "halloween" && imported(fn_3bc02848, {}),
         imported("button", {
           ref: local,
           className: imported_18.returnButton,

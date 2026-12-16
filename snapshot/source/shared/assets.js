@@ -627,7 +627,7 @@ function fn_18a25eef(
   }
   return null;
 }
-function fn_0b9c5ffe({
+function fn_90ed3f33({
   possession: arg,
   justHeld: arg_2,
   timer: arg_3,
@@ -671,7 +671,7 @@ function fn_0b9c5ffe({
     children: [
       imported_3("img", {
         className: local_32525b2c.icon,
-        src: local("hand-grab.webp"),
+        src: local("../assets/hand-grab-2.webp"),
         alt: "",
       }),
       imported_3("b", {
@@ -802,7 +802,7 @@ function fn_fbbb1db2({ side: arg }) {
     ],
   });
 }
-function fn_f0771119({
+function fn_8c969ff9({
   rig: arg,
   id: arg_2,
   stage: arg_3,
@@ -931,7 +931,7 @@ function fn_f0771119({
             role: "tooltip",
             children: [
               imported_3("img", {
-                src: local("hand-point.webp"),
+                src: local("../assets/hand-point-2.webp"),
                 alt: "",
               }),
               arg_5.text,
@@ -1068,7 +1068,7 @@ function fn_52ed26ed({ possessionId: arg, onClose: arg_2 }) {
     sandbox: "allow-scripts allow-same-origin",
   });
 }
-function fn_c23ba293({ possession: arg, replay: arg_2 = false }) {
+function fn_083c61b8({ possession: arg, replay: arg_2 = false }) {
   const local = imported_17();
   const local_2 = imported_11();
   const local_3 = local_2?.id ?? null;
@@ -1105,11 +1105,11 @@ function fn_c23ba293({ possession: arg, replay: arg_2 = false }) {
         "data-hint-at": "stamp",
         children: [
           imported_3("img", {
-            src: local("candle.webp"),
+            src: local("../assets/candle-2.webp"),
             alt: "",
           }),
           imported_3("img", {
-            src: local("candle.webp"),
+            src: local("../assets/candle-2.webp"),
             alt: "",
           }),
         ],
@@ -2175,11 +2175,11 @@ function fn_c8d97047(arg, arg_2, arg_3) {
     webFrom: local_6,
   };
 }
-async function fn_23ea422d(arg, arg_2, arg_3 = 1.6, arg_4 = imported_23) {
+async function fn_0f401abe(arg, arg_2, arg_3 = 1.6, arg_4 = imported_23) {
   const local = arg.getBoundingClientRect();
   const local_2 = arg_2.getBoundingClientRect();
   const local_3 = document.createElement("img");
-  local_3.src = arg_4("puff.webp");
+  local_3.src = arg_4("../assets/puff-2.webp");
   local_3.alt = "";
   const local_4 = local.width * arg_3;
   Object.assign(local_3.style, {
@@ -2282,7 +2282,7 @@ function fn_936a520d(arg, arg_2, arg_3, arg_4) {
     },
   ).then(() => local.remove());
 }
-async function fn_3db6ace5(arg, arg_2, arg_3) {
+async function fn_e4216a25(arg, arg_2, arg_3) {
   imported_32(arg, "poof");
   const local = arg.getBoundingClientRect();
   const local_2 = arg_2.getBoundingClientRect();
@@ -2291,7 +2291,7 @@ async function fn_3db6ace5(arg, arg_2, arg_3) {
   const local_5 = local.left - local_2.left + local.width / 2;
   const local_6 = local.bottom - local_2.top + local.height * 0.1;
   const local_7 = document.createElement("img");
-  local_7.src = arg_3("fire.webp");
+  local_7.src = arg_3("../assets/fire-2.webp");
   local_7.alt = "";
   Object.assign(local_7.style, {
     width: `${local_3}px`,
@@ -2382,7 +2382,7 @@ async function fn_3db6ace5(arg, arg_2, arg_3) {
       easing: "ease-in",
     },
   );
-  const local_9 = fn_23ea422d(local_7, arg_2, 1, arg_3);
+  const local_9 = fn_0f401abe(local_7, arg_2, 1, arg_3);
   await imported_20(
     local_7,
     [
@@ -2449,7 +2449,7 @@ async function fn_a7b34cb0(arg, arg_2, arg_3) {
       easing: "ease-in",
     },
   );
-  await fn_23ea422d(arg, arg_2, 1.2, arg_3);
+  await fn_0f401abe(arg, arg_2, 1.2, arg_3);
 }
 async function fn_f0440270(arg, arg_2) {
   imported_32(arg, "poof");
@@ -2563,7 +2563,7 @@ async function fn_76827e33(arg, arg_2) {
 function fn_9789c6fa(arg, arg_2, arg_3, arg_4 = imported_23) {
   switch (arg) {
     case "salt":
-      return fn_3db6ace5(arg_2, arg_3, arg_4);
+      return fn_e4216a25(arg_2, arg_3, arg_4);
     case "water":
       return fn_a7b34cb0(arg_2, arg_3, arg_4);
     default:
@@ -3098,7 +3098,7 @@ function fn_3e1cac0b(arg, arg_2, arg_3) {
   arg.style.bottom = `${local.bottom - local_2.top + local_f06debfc_5}px`;
   arg.style.maxWidth = `${Math.min(260, (local_4 ? local_3 : local.width - local_3) - local_f06debfc_4 - 8)}px`;
 }
-function fn_b8edd467({ hint: arg }) {
+function fn_399baa4d({ hint: arg }) {
   const local = imported_4(null);
   const local_2 = imported_17();
   const local_3 = arg.show && !local_d502831a(arg.kind);
@@ -3121,7 +3121,7 @@ function fn_b8edd467({ hint: arg }) {
       role: "tooltip",
       children: [
         imported_3("img", {
-          src: local_2("hand-point.webp"),
+          src: local_2("../assets/hand-point-2.webp"),
           alt: "",
         }),
         arg.text,
@@ -3223,7 +3223,7 @@ function symbol_002({
           ),
         }),
       !local_10 &&
-        imported_3(fn_f0771119, {
+        imported_3(fn_8c969ff9, {
           rig: local_15,
           id: local_3,
           stage: local_4,
@@ -3259,7 +3259,7 @@ function symbol_002({
         }),
       !local_5 &&
         local_4 !== "taken" &&
-        imported_3(fn_0b9c5ffe, {
+        imported_3(fn_90ed3f33, {
           possession: arg_2,
           justHeld: local_23.justHeld,
           timer: local_19,
@@ -3283,7 +3283,7 @@ function symbol_002({
           onClose: local_26,
         }),
       local_21 &&
-        imported_3(fn_c23ba293, {
+        imported_3(fn_083c61b8, {
           possession: {
             ...arg_2,
             resolved: local_5,
@@ -3291,7 +3291,7 @@ function symbol_002({
           },
           replay: !!arg_4,
         }),
-      imported_3(fn_b8edd467, {
+      imported_3(fn_399baa4d, {
         hint: local_22,
       }),
       !arg_4 &&
@@ -3330,11 +3330,11 @@ function symbol_005({ wolf: arg, own: arg_2, flipped: arg_3, onFlip: arg_4 }) {
             "aria-hidden": "true",
             children: [
               imported_3("img", {
-                src: local("ear-l.webp"),
+                src: local("../assets/ear-l-2.webp"),
                 alt: "",
               }),
               imported_3("img", {
-                src: local("ear-r.webp"),
+                src: local("../assets/ear-r-2.webp"),
                 alt: "",
               }),
             ],
@@ -3400,12 +3400,12 @@ function symbol_004({ postId: arg, night: arg_2 }) {
         children: [
           imported_3("img", {
             className: `${imported_27.ear} ${imported_27.l}`,
-            src: local("ear-l.webp"),
+            src: local("../assets/ear-l-2.webp"),
             alt: "",
           }),
           imported_3("img", {
             className: `${imported_27.ear} ${imported_27.r}`,
-            src: local("ear-r.webp"),
+            src: local("../assets/ear-r-2.webp"),
             alt: "",
           }),
         ],
@@ -3731,13 +3731,13 @@ function symbol_003({ root: arg, corrections: arg_2 }) {
     ),
   });
 }
-const local_10a3de91 = "/anniversary26/r04/assets/cushion_fart-CMDuTici.mp3";
-const local_c646aaaa = "/anniversary26/r04/assets/glass_break-dVY7K4gp.wav";
-const local_0d61628a = "/anniversary26/r04/assets/school_bell-D__r0mih.mp3";
+const local_be791d7f = "/anniversary26/r06/assets/cushion_fart-CMDuTici.mp3";
+const local_b7edfa04 = "/anniversary26/r06/assets/glass_break-dVY7K4gp.wav";
+const local_bb68baa3 = "/anniversary26/r06/assets/school_bell-D__r0mih.mp3";
 const local_c38c8f06 = {
-  "./assets/cushion_fart.mp3": local_10a3de91,
-  "./assets/glass_break.wav": local_c646aaaa,
-  "./assets/school_bell.mp3": local_0d61628a,
+  "./assets/cushion_fart.mp3": local_be791d7f,
+  "./assets/glass_break.wav": local_b7edfa04,
+  "./assets/school_bell.mp3": local_bb68baa3,
 };
 const local_603ced16 = {};
 for (const [local, local_2] of Object.entries(local_c38c8f06)) {

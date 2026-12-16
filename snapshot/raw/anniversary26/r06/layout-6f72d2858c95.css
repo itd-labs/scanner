@@ -1,0 +1,142 @@
+
+  .hw-ghost {
+    position: relative;
+    width: var(--gw, 72px);
+    aspect-ratio: 289 / 343;
+  }
+  .hw-rig,
+  .hw-rig img,
+  .hw-shadow {
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  .hw-rig {
+    position: absolute;
+    inset: 0;
+    transform-origin: 55% 97%;
+  }
+  .hw-rig img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+  .hw-body {
+    z-index: 1;
+  }
+  .hw-arm {
+    z-index: 2;
+  }
+  .hw-arm.hw-l {
+    transform-origin: 29.4% 65.6%;
+  }
+  .hw-arm.hw-r {
+    transform-origin: 84.8% 62.4%;
+  }
+  .hw-face {
+    z-index: 3;
+  }
+  .hw-shadow {
+    position: absolute;
+    left: 18%;
+    right: 18%;
+    bottom: -7%;
+    height: 9%;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(40, 20, 60, 0.28), rgba(40, 20, 60, 0));
+  }
+/* Reserve the gesture gutters and size the full-resolution poster by both available axes. */
+#page [data-kind=final] [data-portal-content]>div:first-child{
+  padding-inline:clamp(42px,12vw,62px);
+  overflow:clip;
+  container-type:size;
+  bottom:calc(var(--floor) + 6px);
+}
+#page [data-kind=final] article[data-fill]{
+  min-width:0;
+  min-height:0;
+  width:100%;
+}
+#page [data-kind=final] article[data-fill] > div{
+  height:100%; width:100%; min-width:0; min-height:0;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr) auto;
+  align-content:center;
+}
+#page [data-kind=final] article[data-fill] > div > button{
+  height:auto;
+  justify-self:center;
+  min-width:0;
+  max-width:100%;
+  width:min(100%,calc((100cqh - 79px) * .5625));
+  rotate:0deg;
+  aspect-ratio:9/16;
+}
+#page [data-kind=final] article[data-fill] > div > button > img{
+  display:block;width:100%;max-width:100%;height:auto;object-fit:contain;aspect-ratio:9/16;
+}
+#page [data-kind=final] article[data-fill] > div > div:last-child{
+  max-width:calc(100% + 38px); width:calc(100% + 38px);
+  margin:10px 0 0; gap:7px; flex-flow:row nowrap;
+}
+#page [data-kind=final] article[data-fill] > div > div:last-child button{
+  font-size:clamp(12px,3.48vw,15px); min-width:0; padding-inline:5px; min-height:44px;
+}
+@media (orientation:landscape) and (max-height:520px) {
+  #page [data-kind=final] article[data-fill] > div{grid-template-columns:minmax(0,1fr) minmax(124px,42%);grid-template-rows:minmax(0,1fr)}
+  #page [data-kind=final] article[data-fill] > div > button{width:min(100%,calc((100cqh - 6px) * .5625))}
+  #page [data-kind=final] article[data-fill] > div > div:last-child{flex-direction:column;width:100%}
+}
+
+@media(orientation:landscape) and (max-height:520px){
+ #page [data-portal-content]{margin-inline:0!important}
+}
+@media (orientation:portrait) {
+ #page [data-kind=final] article[data-fill] > div{
+   grid-template-rows:minmax(0,min(177cqw,calc(100cqh - 76px))) auto;
+ }
+}
+
+@media (max-width:620px) and (orientation:portrait){
+/* Reserve the gesture gutters and size the full-resolution poster by both available axes. */
+section[data-kind=final]:not(#page *) [data-portal-content]>div:first-child{
+  padding-inline:clamp(42px,12vw,62px);
+  overflow:clip;
+  container-type:size;
+  bottom:calc(var(--floor) + 5px);
+}
+section[data-kind=final]:not(#page *) article[data-fill]{
+  min-width:0;
+  min-height:0;
+  width:100%;
+}
+section[data-kind=final]:not(#page *) article[data-fill] > div{
+  height:100%; width:100%; min-width:0; min-height:0;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr) auto;
+  align-content:center;
+}
+section[data-kind=final]:not(#page *) article[data-fill] > div > button{
+  height:auto;
+  justify-self:center;
+  min-width:0;
+  max-width:100%;
+  width:min(100%,calc((100cqh - 79px) * .5625));
+  rotate:0deg;
+  aspect-ratio:9/16;
+}
+section[data-kind=final]:not(#page *) article[data-fill] > div > button > img{
+  display:block;width:100%;max-width:100%;height:auto;object-fit:contain;aspect-ratio:9/16;
+}
+section[data-kind=final]:not(#page *) article[data-fill] > div > div:last-child{
+  max-width:calc(100% + 38px); width:calc(100% + 38px);
+  margin:10px 0 0; gap:7px; flex-flow:row nowrap;
+}
+section[data-kind=final]:not(#page *) article[data-fill] > div > div:last-child button{
+  font-size:clamp(12px,3.48vw,15px); min-width:0; padding-inline:5px; min-height:44px;
+}
+
+}
