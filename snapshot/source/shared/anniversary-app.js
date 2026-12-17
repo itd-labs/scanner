@@ -35,8 +35,8 @@ const local_080376f9 = (
     ]),
 ) => arg.map((arg) => arg_3[arg]);
 const local_e454ea41 = "modulepreload";
-const local_97956192 = function (arg) {
-  return `/anniversary26/r06/${arg}`;
+const local_04d62bd9 = function (arg) {
+  return `/anniversary26/r08/${arg}`;
 };
 const local_603ced16 = {};
 const symbol_028 = function (arg, arg_2, arg_3) {
@@ -63,7 +63,7 @@ const symbol_028 = function (arg, arg_2, arg_3) {
     const local_3 = local_2?.nonce || local_2?.getAttribute("nonce");
     local = local(
       arg_2.map((arg) => {
-        arg = local_97956192(arg);
+        arg = local_04d62bd9(arg);
         if (arg in local_603ced16) {
           return;
         }
@@ -3888,7 +3888,7 @@ function fn_2f6b3bda(arg) {
   }, [arg]);
   return arg && local;
 }
-const local_a4dd10a6 = "/anniversary26/r06/assets/recap-sounds-D2VeJHd3.mp3";
+const local_2648c73b = "/anniversary26/r08/assets/recap-sounds-D2VeJHd3.mp3";
 const local_f06debfc_5 = 2.42;
 function fn_d0c3d0c5() {
   let local;
@@ -3994,7 +3994,7 @@ function fn_d0c3d0c5() {
         }
         const local_2 = new AbortController();
         local_3 = local_2;
-        fetch(local_a4dd10a6, {
+        fetch(local_2648c73b, {
           signal: local_2.signal,
           credentials: "omit",
         })

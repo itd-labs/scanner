@@ -3731,13 +3731,13 @@ function symbol_003({ root: arg, corrections: arg_2 }) {
     ),
   });
 }
-const local_be791d7f = "/anniversary26/r06/assets/cushion_fart-CMDuTici.mp3";
-const local_b7edfa04 = "/anniversary26/r06/assets/glass_break-dVY7K4gp.wav";
-const local_bb68baa3 = "/anniversary26/r06/assets/school_bell-D__r0mih.mp3";
+const local_a895680f = "/anniversary26/r08/assets/cushion_fart-CMDuTici.mp3";
+const local_9fc3f04f = "/anniversary26/r08/assets/glass_break-dVY7K4gp.wav";
+const local_3196550e = "/anniversary26/r08/assets/school_bell-D__r0mih.mp3";
 const local_c38c8f06 = {
-  "./assets/cushion_fart.mp3": local_be791d7f,
-  "./assets/glass_break.wav": local_b7edfa04,
-  "./assets/school_bell.mp3": local_bb68baa3,
+  "./assets/cushion_fart.mp3": local_a895680f,
+  "./assets/glass_break.wav": local_9fc3f04f,
+  "./assets/school_bell.mp3": local_3196550e,
 };
 const local_603ced16 = {};
 for (const [local, local_2] of Object.entries(local_c38c8f06)) {

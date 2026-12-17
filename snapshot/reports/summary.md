@@ -1,6 +1,6 @@
 # ITD frontend snapshot
 
-- Build fingerprint: `ddc10aaa443f98d5740adcfa9d3c749da3c3e69b3d0361a68831754b58fb44f8`
+- Build fingerprint: `ff37191ceb90de8415d1698af1121af95afcd9cd3dc076e622e9a27e10f2de7b`
 - Resources: 424
 - Downloaded bytes: 31429703
 - Sentry releases: none
@@ -25,16 +25,4 @@ No changes.
 
 ## User-visible strings
 
-- Added: `В ленте завелись призраки, и мы вместе с друзьями изгоняли их и охотились за мармеладной летучкой`
-- Removed: `В ленте завелись призраки, и мы вместе с друзьями изгоняли их и охотились за Ириской`
-- Removed: `Клан определили по эмодзи в конце года`
-- Removed: `Комментарий года`
-- Removed: `Лайки,`
-- Removed: `Мой зал`
-- Removed: `Музей года`
-- Removed: `Общий зал`
-- Removed: `Под постом "`
-- Removed: `Посты, которые собрали больше всего лайков`
-- Removed: `Предыдущее`
-- Removed: `Самый популярный комментарий`
-- Removed: `Следующее`
+No changes.

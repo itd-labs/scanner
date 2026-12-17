@@ -8,7 +8,7 @@
   },
   "target": "https://xn--d1ah4a.com/",
   "documentUrl": "https://xn--d1ah4a.com/",
-  "buildFingerprint": "ddc10aaa443f98d5740adcfa9d3c749da3c3e69b3d0361a68831754b58fb44f8",
+  "buildFingerprint": "ff37191ceb90de8415d1698af1121af95afcd9cd3dc076e622e9a27e10f2de7b",
   "entrypoints": [
     "entry.js",
     "entry-2.js",
@@ -18,8 +18,8 @@
   ],
   "resources": [
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/ad-rkd3YRWc.svg",
-      "originalPath": "anniversary26/r06/assets/ad-rkd3YRWc.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/ad-rkd3YRWc.svg",
+      "originalPath": "anniversary26/r08/assets/ad-rkd3YRWc.svg",
       "logicalPath": "assets/ad-rkd3-yrwc-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -60,8 +60,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e077-7883\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-7883\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/ad-rkd3YRWc.svg",
@@ -110,8 +110,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ad.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ad.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ad.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ad.svg",
       "logicalPath": "assets/ad.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -156,8 +156,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/al-BDCdGh0I.svg",
-      "originalPath": "anniversary26/r06/assets/al-BDCdGh0I.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/al-BDCdGh0I.svg",
+      "originalPath": "anniversary26/r08/assets/al-BDCdGh0I.svg",
       "logicalPath": "assets/al-bdcd-gh0-i.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -198,12 +198,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e077-c3b\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-c3b\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/al.svg",
-      "originalPath": "anniversary26/r06/assets/flags/al.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/al.svg",
+      "originalPath": "anniversary26/r08/assets/flags/al.svg",
       "logicalPath": "assets/al.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -248,8 +248,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/am.svg",
-      "originalPath": "anniversary26/r06/assets/flags/am.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/am.svg",
+      "originalPath": "anniversary26/r08/assets/flags/am.svg",
       "logicalPath": "assets/am.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -294,8 +294,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/at.svg",
-      "originalPath": "anniversary26/r06/assets/flags/at.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/at.svg",
+      "originalPath": "anniversary26/r08/assets/flags/at.svg",
       "logicalPath": "assets/at.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -340,8 +340,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/az.svg",
-      "originalPath": "anniversary26/r06/assets/flags/az.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/az.svg",
+      "originalPath": "anniversary26/r08/assets/flags/az.svg",
       "logicalPath": "assets/az.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -386,8 +386,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ba.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ba.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ba.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ba.svg",
       "logicalPath": "assets/ba.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -432,8 +432,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/banner-chechik-D21Jrlal.png",
-      "originalPath": "anniversary26/r06/assets/banner-chechik-D21Jrlal.png",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/banner-chechik-D21Jrlal.png",
+      "originalPath": "anniversary26/r08/assets/banner-chechik-D21Jrlal.png",
       "logicalPath": "assets/banner-chechik-d21-jrlal.png",
       "kind": "image",
       "mediaType": "image/png",
@@ -474,12 +474,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-e1d\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-e1d\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/bat.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/bat.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/bat.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/bat.webp",
       "logicalPath": "assets/bat-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -524,8 +524,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/bat-BmjKnXdS.webp",
-      "originalPath": "anniversary26/r06/assets/bat-BmjKnXdS.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/bat-BmjKnXdS.webp",
+      "originalPath": "anniversary26/r08/assets/bat-BmjKnXdS.webp",
       "logicalPath": "assets/bat-bmj-kn-xd-s.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -566,12 +566,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-c18\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-c18\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/bat-C2KSpm25.webp",
-      "originalPath": "anniversary26/r06/assets/bat-C2KSpm25.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/bat-C2KSpm25.webp",
+      "originalPath": "anniversary26/r08/assets/bat-C2KSpm25.webp",
       "logicalPath": "assets/bat-c2-kspm25.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -612,12 +612,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-b9e\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-b9e\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/bat.webp",
-      "originalPath": "anniversary26/r06/assets/bat.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/bat.webp",
+      "originalPath": "anniversary26/r08/assets/bat.webp",
       "logicalPath": "assets/bat.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -662,8 +662,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/be.svg",
-      "originalPath": "anniversary26/r06/assets/flags/be.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/be.svg",
+      "originalPath": "anniversary26/r08/assets/flags/be.svg",
       "logicalPath": "assets/be.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -708,8 +708,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/bg.svg",
-      "originalPath": "anniversary26/r06/assets/flags/bg.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/bg.svg",
+      "originalPath": "anniversary26/r08/assets/flags/bg.svg",
       "logicalPath": "assets/bg.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -754,8 +754,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/by-BeHSdmql.svg",
-      "originalPath": "anniversary26/r06/assets/by-BeHSdmql.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/by-BeHSdmql.svg",
+      "originalPath": "anniversary26/r08/assets/by-BeHSdmql.svg",
       "logicalPath": "assets/by-be-hsdmql.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -796,12 +796,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e077-830\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-830\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/by.svg",
-      "originalPath": "anniversary26/r06/assets/flags/by.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/by.svg",
+      "originalPath": "anniversary26/r08/assets/flags/by.svg",
       "logicalPath": "assets/by.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -846,8 +846,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ca.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ca.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ca.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ca.svg",
       "logicalPath": "assets/ca.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -892,8 +892,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/candle.webp",
-      "originalPath": "anniversary26/r06/assets/candle.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/candle.webp",
+      "originalPath": "anniversary26/r08/assets/candle.webp",
       "logicalPath": "assets/candle-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -938,8 +938,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/candle-CoaAwzmV.webp",
-      "originalPath": "anniversary26/r06/assets/candle-CoaAwzmV.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/candle-CoaAwzmV.webp",
+      "originalPath": "anniversary26/r08/assets/candle-CoaAwzmV.webp",
       "logicalPath": "assets/candle-coa-awzm-v.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -980,12 +980,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-677e\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-677e\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/candle.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/candle.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/candle.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/candle.webp",
       "logicalPath": "assets/candle.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -1076,8 +1076,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ch.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ch.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ch.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ch.svg",
       "logicalPath": "assets/ch.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1122,8 +1122,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/chalk_icon-mgaQZG0s.svg",
-      "originalPath": "anniversary26/r06/assets/chalk_icon-mgaQZG0s.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/chalk_icon-mgaQZG0s.svg",
+      "originalPath": "anniversary26/r08/assets/chalk_icon-mgaQZG0s.svg",
       "logicalPath": "assets/chalk-icon-mga-qzg0s-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1164,8 +1164,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e077-18bb\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-18bb\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/chalk_icon-mgaQZG0s.svg",
@@ -1260,8 +1260,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/chocolate-bat.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/chocolate-bat.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/chocolate-bat.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/chocolate-bat.webp",
       "logicalPath": "assets/chocolate-bat-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -1306,8 +1306,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/chocolate-bat-DM5MwTFh.webp",
-      "originalPath": "anniversary26/r06/assets/chocolate-bat-DM5MwTFh.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/chocolate-bat-DM5MwTFh.webp",
+      "originalPath": "anniversary26/r08/assets/chocolate-bat-DM5MwTFh.webp",
       "logicalPath": "assets/chocolate-bat-dm5-mw-tfh.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -1348,12 +1348,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-4aa6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-4aa6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/chocolate-bat.webp",
-      "originalPath": "anniversary26/r06/assets/chocolate-bat.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/chocolate-bat.webp",
+      "originalPath": "anniversary26/r08/assets/chocolate-bat.webp",
       "logicalPath": "assets/chocolate-bat.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -1444,8 +1444,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/cn.svg",
-      "originalPath": "anniversary26/r06/assets/flags/cn.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/cn.svg",
+      "originalPath": "anniversary26/r08/assets/flags/cn.svg",
       "logicalPath": "assets/cn.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1628,8 +1628,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/cy-CBWsmQMD.svg",
-      "originalPath": "anniversary26/r06/assets/cy-CBWsmQMD.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/cy-CBWsmQMD.svg",
+      "originalPath": "anniversary26/r08/assets/cy-CBWsmQMD.svg",
       "logicalPath": "assets/cy-cbwsm-qmd-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1670,8 +1670,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e077-1560\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-1560\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/cy-CBWsmQMD.svg",
@@ -1720,8 +1720,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/cy.svg",
-      "originalPath": "anniversary26/r06/assets/flags/cy.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/cy.svg",
+      "originalPath": "anniversary26/r08/assets/flags/cy.svg",
       "logicalPath": "assets/cy.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1766,8 +1766,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/cz.svg",
-      "originalPath": "anniversary26/r06/assets/flags/cz.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/cz.svg",
+      "originalPath": "anniversary26/r08/assets/flags/cz.svg",
       "logicalPath": "assets/cz.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1812,8 +1812,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/de.svg",
-      "originalPath": "anniversary26/r06/assets/flags/de.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/de.svg",
+      "originalPath": "anniversary26/r08/assets/flags/de.svg",
       "logicalPath": "assets/de.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1858,8 +1858,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/dk.svg",
-      "originalPath": "anniversary26/r06/assets/flags/dk.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/dk.svg",
+      "originalPath": "anniversary26/r08/assets/flags/dk.svg",
       "logicalPath": "assets/dk.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -1904,8 +1904,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/ear-l.webp",
-      "originalPath": "anniversary26/r06/assets/ear-l.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/ear-l.webp",
+      "originalPath": "anniversary26/r08/assets/ear-l.webp",
       "logicalPath": "assets/ear-l-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -1950,8 +1950,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/ear-l-Dko1iUuE.webp",
-      "originalPath": "anniversary26/r06/assets/ear-l-Dko1iUuE.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/ear-l-Dko1iUuE.webp",
+      "originalPath": "anniversary26/r08/assets/ear-l-Dko1iUuE.webp",
       "logicalPath": "assets/ear-l-dko1i-uu-e.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -1992,12 +1992,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-1d4c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-1d4c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/ear-l.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/ear-l.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/ear-l.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/ear-l.webp",
       "logicalPath": "assets/ear-l.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2042,8 +2042,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/ear-r.webp",
-      "originalPath": "anniversary26/r06/assets/ear-r.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/ear-r.webp",
+      "originalPath": "anniversary26/r08/assets/ear-r.webp",
       "logicalPath": "assets/ear-r-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2088,8 +2088,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/ear-r-CGus0nj2.webp",
-      "originalPath": "anniversary26/r06/assets/ear-r-CGus0nj2.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/ear-r-CGus0nj2.webp",
+      "originalPath": "anniversary26/r08/assets/ear-r-CGus0nj2.webp",
       "logicalPath": "assets/ear-r-cgus0nj2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2130,12 +2130,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-1d7c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-1d7c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/ear-r.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/ear-r.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/ear-r.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/ear-r.webp",
       "logicalPath": "assets/ear-r.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2180,8 +2180,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ee.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ee.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ee.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ee.svg",
       "logicalPath": "assets/ee.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -2226,8 +2226,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/es-CKXimbJ1.svg",
-      "originalPath": "anniversary26/r06/assets/es-CKXimbJ1.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/es-CKXimbJ1.svg",
+      "originalPath": "anniversary26/r08/assets/es-CKXimbJ1.svg",
       "logicalPath": "assets/es-ckximb-j1-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -2268,8 +2268,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e077-1412d\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-1412d\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/es-CKXimbJ1.svg",
@@ -2318,8 +2318,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/es.svg",
-      "originalPath": "anniversary26/r06/assets/flags/es.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/es.svg",
+      "originalPath": "anniversary26/r08/assets/flags/es.svg",
       "logicalPath": "assets/es.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -2364,8 +2364,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/exam-C1CooUkf.webp",
-      "originalPath": "anniversary26/r06/assets/exam-C1CooUkf.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/exam-C1CooUkf.webp",
+      "originalPath": "anniversary26/r08/assets/exam-C1CooUkf.webp",
       "logicalPath": "assets/exam-c1-coo-ukf.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2406,12 +2406,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-14dc\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-14dc\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/eye-lollipop.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/eye-lollipop.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/eye-lollipop.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/eye-lollipop.webp",
       "logicalPath": "assets/eye-lollipop-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2456,8 +2456,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/eye-lollipop-UNmViTG1.webp",
-      "originalPath": "anniversary26/r06/assets/eye-lollipop-UNmViTG1.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/eye-lollipop-UNmViTG1.webp",
+      "originalPath": "anniversary26/r08/assets/eye-lollipop-UNmViTG1.webp",
       "logicalPath": "assets/eye-lollipop-unm-vi-tg1.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2498,12 +2498,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-5a90\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-5a90\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/eye-lollipop.webp",
-      "originalPath": "anniversary26/r06/assets/eye-lollipop.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/eye-lollipop.webp",
+      "originalPath": "anniversary26/r08/assets/eye-lollipop.webp",
       "logicalPath": "assets/eye-lollipop.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2594,8 +2594,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/fi.svg",
-      "originalPath": "anniversary26/r06/assets/flags/fi.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/fi.svg",
+      "originalPath": "anniversary26/r08/assets/flags/fi.svg",
       "logicalPath": "assets/fi.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -2640,8 +2640,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/final-canvas-DODmsBvN.png",
-      "originalPath": "anniversary26/r06/assets/final-canvas-DODmsBvN.png",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/final-canvas-DODmsBvN.png",
+      "originalPath": "anniversary26/r08/assets/final-canvas-DODmsBvN.png",
       "logicalPath": "assets/final-canvas-dodms-bv-n.png",
       "kind": "image",
       "mediaType": "image/png",
@@ -2682,12 +2682,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-5096f\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-5096f\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/fire.webp",
-      "originalPath": "anniversary26/r06/assets/fire.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/fire.webp",
+      "originalPath": "anniversary26/r08/assets/fire.webp",
       "logicalPath": "assets/fire-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2732,8 +2732,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/fire-DywbK4UD.webp",
-      "originalPath": "anniversary26/r06/assets/fire-DywbK4UD.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/fire-DywbK4UD.webp",
+      "originalPath": "anniversary26/r08/assets/fire-DywbK4UD.webp",
       "logicalPath": "assets/fire-dywb-k4-ud.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2774,12 +2774,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-410c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-410c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/fire.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/fire.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/fire.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/fire.webp",
       "logicalPath": "assets/fire.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2824,8 +2824,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/fr.svg",
-      "originalPath": "anniversary26/r06/assets/flags/fr.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/fr.svg",
+      "originalPath": "anniversary26/r08/assets/flags/fr.svg",
       "logicalPath": "assets/fr.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -2870,8 +2870,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/full-moon-BIwQFl-n.webp",
-      "originalPath": "anniversary26/r06/assets/full-moon-BIwQFl-n.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/full-moon-BIwQFl-n.webp",
+      "originalPath": "anniversary26/r08/assets/full-moon-BIwQFl-n.webp",
       "logicalPath": "assets/full-moon-biw-qfl-n.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2912,12 +2912,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-57b8\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-57b8\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/g-arm-l.webp",
-      "originalPath": "anniversary26/r06/assets/art/g-arm-l.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/g-arm-l.webp",
+      "originalPath": "anniversary26/r08/assets/art/g-arm-l.webp",
       "logicalPath": "assets/g-arm-l-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -2962,8 +2962,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-arm-l-Dchdhpuo.webp",
-      "originalPath": "anniversary26/r06/assets/g-arm-l-Dchdhpuo.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-arm-l-Dchdhpuo.webp",
+      "originalPath": "anniversary26/r08/assets/g-arm-l-Dchdhpuo.webp",
       "logicalPath": "assets/g-arm-l-dchdhpuo.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3004,12 +3004,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-7ca\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-7ca\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-arm-l.webp",
-      "originalPath": "anniversary26/r06/assets/g-arm-l.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-arm-l.webp",
+      "originalPath": "anniversary26/r08/assets/g-arm-l.webp",
       "logicalPath": "assets/g-arm-l.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3054,8 +3054,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/g-arm-r.webp",
-      "originalPath": "anniversary26/r06/assets/art/g-arm-r.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/g-arm-r.webp",
+      "originalPath": "anniversary26/r08/assets/art/g-arm-r.webp",
       "logicalPath": "assets/g-arm-r-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3100,8 +3100,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-arm-r-B327RLWp.webp",
-      "originalPath": "anniversary26/r06/assets/g-arm-r-B327RLWp.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-arm-r-B327RLWp.webp",
+      "originalPath": "anniversary26/r08/assets/g-arm-r-B327RLWp.webp",
       "logicalPath": "assets/g-arm-r-b327-rlwp.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3142,12 +3142,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-6ca\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-6ca\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-arm-r.webp",
-      "originalPath": "anniversary26/r06/assets/g-arm-r.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-arm-r.webp",
+      "originalPath": "anniversary26/r08/assets/g-arm-r.webp",
       "logicalPath": "assets/g-arm-r.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3192,8 +3192,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/g-body.webp",
-      "originalPath": "anniversary26/r06/assets/art/g-body.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/g-body.webp",
+      "originalPath": "anniversary26/r08/assets/art/g-body.webp",
       "logicalPath": "assets/g-body-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3238,8 +3238,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-body-DwwgflW5.webp",
-      "originalPath": "anniversary26/r06/assets/g-body-DwwgflW5.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-body-DwwgflW5.webp",
+      "originalPath": "anniversary26/r08/assets/g-body-DwwgflW5.webp",
       "logicalPath": "assets/g-body-dwwgfl-w5.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3280,12 +3280,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-3aca\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-3aca\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-body.webp",
-      "originalPath": "anniversary26/r06/assets/g-body.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-body.webp",
+      "originalPath": "anniversary26/r08/assets/g-body.webp",
       "logicalPath": "assets/g-body.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3330,8 +3330,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/g-face-blink.webp",
-      "originalPath": "anniversary26/r06/assets/art/g-face-blink.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/g-face-blink.webp",
+      "originalPath": "anniversary26/r08/assets/art/g-face-blink.webp",
       "logicalPath": "assets/g-face-blink-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3376,8 +3376,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-blink-BHnz715w.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-blink-BHnz715w.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-blink-BHnz715w.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-blink-BHnz715w.webp",
       "logicalPath": "assets/g-face-blink-bhnz715w.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3418,12 +3418,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-1340\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-1340\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-blink.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-blink.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-blink.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-blink.webp",
       "logicalPath": "assets/g-face-blink.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3468,8 +3468,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/g-face-smirk.webp",
-      "originalPath": "anniversary26/r06/assets/art/g-face-smirk.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/g-face-smirk.webp",
+      "originalPath": "anniversary26/r08/assets/art/g-face-smirk.webp",
       "logicalPath": "assets/g-face-smirk-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3514,8 +3514,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-smirk-DmKkQ8Ta.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-smirk-DmKkQ8Ta.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-smirk-DmKkQ8Ta.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-smirk-DmKkQ8Ta.webp",
       "logicalPath": "assets/g-face-smirk-dm-kk-q8-ta.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3556,12 +3556,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-11a8\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-11a8\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-smirk.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-smirk.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-smirk.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-smirk.webp",
       "logicalPath": "assets/g-face-smirk.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3606,8 +3606,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-strain-k980gxIA.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-strain-k980gxIA.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-strain-k980gxIA.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-strain-k980gxIA.webp",
       "logicalPath": "assets/g-face-strain-k980gx-ia.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3648,12 +3648,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-191c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-191c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/g-face-strain.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/g-face-strain.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/g-face-strain.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/g-face-strain.webp",
       "logicalPath": "assets/g-face-strain.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3698,8 +3698,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-surprised-DsMPnVZe.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-surprised-DsMPnVZe.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-surprised-DsMPnVZe.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-surprised-DsMPnVZe.webp",
       "logicalPath": "assets/g-face-surprised-ds-mpn-vze.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3740,12 +3740,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-14ba\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-14ba\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/g-face-surprised.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/g-face-surprised.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/g-face-surprised.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/g-face-surprised.webp",
       "logicalPath": "assets/g-face-surprised.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3790,8 +3790,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/g-face-weak-9qHdoNWc.webp",
-      "originalPath": "anniversary26/r06/assets/g-face-weak-9qHdoNWc.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/g-face-weak-9qHdoNWc.webp",
+      "originalPath": "anniversary26/r08/assets/g-face-weak-9qHdoNWc.webp",
       "logicalPath": "assets/g-face-weak-9q-hdo-nwc.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3832,12 +3832,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e077-16da\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-16da\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/g-face-weak.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/g-face-weak.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/g-face-weak.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/g-face-weak.webp",
       "logicalPath": "assets/g-face-weak.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -3882,8 +3882,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/gb.svg",
-      "originalPath": "anniversary26/r06/assets/flags/gb.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/gb.svg",
+      "originalPath": "anniversary26/r08/assets/flags/gb.svg",
       "logicalPath": "assets/gb.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -3928,8 +3928,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ge.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ge.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ge.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ge.svg",
       "logicalPath": "assets/ge.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -3974,8 +3974,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/gr.svg",
-      "originalPath": "anniversary26/r06/assets/flags/gr.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/gr.svg",
+      "originalPath": "anniversary26/r08/assets/flags/gr.svg",
       "logicalPath": "assets/gr.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4020,8 +4020,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/hand-grab.webp",
-      "originalPath": "anniversary26/r06/assets/hand-grab.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/hand-grab.webp",
+      "originalPath": "anniversary26/r08/assets/hand-grab.webp",
       "logicalPath": "assets/hand-grab-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -4066,8 +4066,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/hand-grab-B6fQh9lW.webp",
-      "originalPath": "anniversary26/r06/assets/hand-grab-B6fQh9lW.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/hand-grab-B6fQh9lW.webp",
+      "originalPath": "anniversary26/r08/assets/hand-grab-B6fQh9lW.webp",
       "logicalPath": "assets/hand-grab-b6f-qh9l-w.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -4108,12 +4108,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-4262\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-4262\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/hand-grab.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/hand-grab.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/hand-grab.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/hand-grab.webp",
       "logicalPath": "assets/hand-grab.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -4158,8 +4158,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/hand-point.webp",
-      "originalPath": "anniversary26/r06/assets/hand-point.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/hand-point.webp",
+      "originalPath": "anniversary26/r08/assets/hand-point.webp",
       "logicalPath": "assets/hand-point-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -4204,8 +4204,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/hand-point-fy9R8Rqt.webp",
-      "originalPath": "anniversary26/r06/assets/hand-point-fy9R8Rqt.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/hand-point-fy9R8Rqt.webp",
+      "originalPath": "anniversary26/r08/assets/hand-point-fy9R8Rqt.webp",
       "logicalPath": "assets/hand-point-fy9-r8-rqt.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -4246,12 +4246,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e077-2bb6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "\"6b23db7f-2bb6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/hand-point.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/hand-point.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/hand-point.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/hand-point.webp",
       "logicalPath": "assets/hand-point.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -4296,8 +4296,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/hr-BSG-sOde.svg",
-      "originalPath": "anniversary26/r06/assets/hr-BSG-sOde.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/hr-BSG-sOde.svg",
+      "originalPath": "anniversary26/r08/assets/hr-BSG-sOde.svg",
       "logicalPath": "assets/hr-bsg-s-ode-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4338,8 +4338,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e077-7972\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-7972\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/hr-BSG-sOde.svg",
@@ -4388,8 +4388,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/hr.svg",
-      "originalPath": "anniversary26/r06/assets/flags/hr.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/hr.svg",
+      "originalPath": "anniversary26/r08/assets/flags/hr.svg",
       "logicalPath": "assets/hr.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4434,8 +4434,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/hu.svg",
-      "originalPath": "anniversary26/r06/assets/flags/hu.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/hu.svg",
+      "originalPath": "anniversary26/r08/assets/flags/hu.svg",
       "logicalPath": "assets/hu.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4480,8 +4480,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/icon-37-WRaw5P7H.svg",
-      "originalPath": "anniversary26/r06/assets/icon-37-WRaw5P7H.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/icon-37-WRaw5P7H.svg",
+      "originalPath": "anniversary26/r08/assets/icon-37-WRaw5P7H.svg",
       "logicalPath": "assets/icon-37-wraw5-p7-h-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4522,8 +4522,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e077-28ed\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-28ed\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/icon-37-WRaw5P7H.svg",
@@ -4572,8 +4572,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/icon2-44-Dv1BiWsO.svg",
-      "originalPath": "anniversary26/r06/assets/icon2-44-Dv1BiWsO.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/icon2-44-Dv1BiWsO.svg",
+      "originalPath": "anniversary26/r08/assets/icon2-44-Dv1BiWsO.svg",
       "logicalPath": "assets/icon2-44-dv1-bi-ws-o-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4614,8 +4614,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e078-19fc\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-19fc\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/icon2-44-Dv1BiWsO.svg",
@@ -4710,8 +4710,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ie.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ie.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ie.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ie.svg",
       "logicalPath": "assets/ie.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -4756,8 +4756,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/in.svg",
-      "originalPath": "anniversary26/r06/assets/flags/in.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/in.svg",
+      "originalPath": "anniversary26/r08/assets/flags/in.svg",
       "logicalPath": "assets/in.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5124,8 +5124,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/ir-zeExHxH4.svg",
-      "originalPath": "anniversary26/r06/assets/ir-zeExHxH4.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/ir-zeExHxH4.svg",
+      "originalPath": "anniversary26/r08/assets/ir-zeExHxH4.svg",
       "logicalPath": "assets/ir-ze-ex-hx-h4-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5166,8 +5166,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e078-3d00\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-3d00\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/ir-zeExHxH4.svg",
@@ -5216,8 +5216,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ir.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ir.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ir.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ir.svg",
       "logicalPath": "assets/ir.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5262,8 +5262,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/is.svg",
-      "originalPath": "anniversary26/r06/assets/flags/is.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/is.svg",
+      "originalPath": "anniversary26/r08/assets/flags/is.svg",
       "logicalPath": "assets/is.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5308,8 +5308,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/it.svg",
-      "originalPath": "anniversary26/r06/assets/flags/it.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/it.svg",
+      "originalPath": "anniversary26/r08/assets/flags/it.svg",
       "logicalPath": "assets/it.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5400,8 +5400,8 @@
       "lastModified": "Wed, 18 Nov 2026 20:06:40 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/kg-D9uIRQcl.svg",
-      "originalPath": "anniversary26/r06/assets/kg-D9uIRQcl.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/kg-D9uIRQcl.svg",
+      "originalPath": "anniversary26/r08/assets/kg-D9uIRQcl.svg",
       "logicalPath": "assets/kg-d9u-irqcl-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5442,8 +5442,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-12f6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-12f6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/kg-D9uIRQcl.svg",
@@ -5492,8 +5492,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/kg.svg",
-      "originalPath": "anniversary26/r06/assets/flags/kg.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/kg.svg",
+      "originalPath": "anniversary26/r08/assets/flags/kg.svg",
       "logicalPath": "assets/kg.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5538,8 +5538,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/kz-sISqHHgR.svg",
-      "originalPath": "anniversary26/r06/assets/kz-sISqHHgR.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/kz-sISqHHgR.svg",
+      "originalPath": "anniversary26/r08/assets/kz-sISqHHgR.svg",
       "logicalPath": "assets/kz-s-isq-hhg-r-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5580,8 +5580,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e078-1be6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-1be6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/kz-sISqHHgR.svg",
@@ -5630,8 +5630,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/kz.svg",
-      "originalPath": "anniversary26/r06/assets/flags/kz.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/kz.svg",
+      "originalPath": "anniversary26/r08/assets/flags/kz.svg",
       "logicalPath": "assets/kz.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5676,8 +5676,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/lk-Dpa3Nlz6.svg",
-      "originalPath": "anniversary26/r06/assets/lk-Dpa3Nlz6.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/lk-Dpa3Nlz6.svg",
+      "originalPath": "anniversary26/r08/assets/lk-Dpa3Nlz6.svg",
       "logicalPath": "assets/lk-dpa3-nlz6-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5718,8 +5718,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-29fa\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-29fa\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/lk-Dpa3Nlz6.svg",
@@ -5768,8 +5768,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/lk.svg",
-      "originalPath": "anniversary26/r06/assets/flags/lk.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/lk.svg",
+      "originalPath": "anniversary26/r08/assets/flags/lk.svg",
       "logicalPath": "assets/lk.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5814,8 +5814,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/lt.svg",
-      "originalPath": "anniversary26/r06/assets/flags/lt.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/lt.svg",
+      "originalPath": "anniversary26/r08/assets/flags/lt.svg",
       "logicalPath": "assets/lt.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5860,8 +5860,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/lu.svg",
-      "originalPath": "anniversary26/r06/assets/flags/lu.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/lu.svg",
+      "originalPath": "anniversary26/r08/assets/flags/lu.svg",
       "logicalPath": "assets/lu.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5906,8 +5906,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/lv.svg",
-      "originalPath": "anniversary26/r06/assets/flags/lv.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/lv.svg",
+      "originalPath": "anniversary26/r08/assets/flags/lv.svg",
       "logicalPath": "assets/lv.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5952,8 +5952,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/mc.svg",
-      "originalPath": "anniversary26/r06/assets/flags/mc.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/mc.svg",
+      "originalPath": "anniversary26/r08/assets/flags/mc.svg",
       "logicalPath": "assets/mc.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -5998,8 +5998,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/md-uVh9o3lH.svg",
-      "originalPath": "anniversary26/r06/assets/md-uVh9o3lH.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/md-uVh9o3lH.svg",
+      "originalPath": "anniversary26/r08/assets/md-uVh9o3lH.svg",
       "logicalPath": "assets/md-u-vh9o3l-h-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6040,8 +6040,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-2bbc\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-2bbc\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/md-uVh9o3lH.svg",
@@ -6090,8 +6090,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/md.svg",
-      "originalPath": "anniversary26/r06/assets/flags/md.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/md.svg",
+      "originalPath": "anniversary26/r08/assets/flags/md.svg",
       "logicalPath": "assets/md.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6136,8 +6136,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/me-BbqaulHH.svg",
-      "originalPath": "anniversary26/r06/assets/me-BbqaulHH.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/me-BbqaulHH.svg",
+      "originalPath": "anniversary26/r08/assets/me-BbqaulHH.svg",
       "logicalPath": "assets/me-bbqaul-hh-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6178,8 +6178,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-dd5b\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-dd5b\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/me-BbqaulHH.svg",
@@ -6228,8 +6228,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/me.svg",
-      "originalPath": "anniversary26/r06/assets/flags/me.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/me.svg",
+      "originalPath": "anniversary26/r08/assets/flags/me.svg",
       "logicalPath": "assets/me.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6274,8 +6274,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/merch-B0fQQQiB.webp",
-      "originalPath": "anniversary26/r06/assets/merch-B0fQQQiB.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/merch-B0fQQQiB.webp",
+      "originalPath": "anniversary26/r08/assets/merch-B0fQQQiB.webp",
       "logicalPath": "assets/merch-b0f-qqqi-b.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -6316,12 +6316,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-480c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-480c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/mk.svg",
-      "originalPath": "anniversary26/r06/assets/flags/mk.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/mk.svg",
+      "originalPath": "anniversary26/r08/assets/flags/mk.svg",
       "logicalPath": "assets/mk.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6366,8 +6366,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/moon.webp",
-      "originalPath": "anniversary26/r06/assets/art/moon.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/moon.webp",
+      "originalPath": "anniversary26/r08/assets/art/moon.webp",
       "logicalPath": "assets/moon-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -6412,8 +6412,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/moon-C2EsEk4k.webp",
-      "originalPath": "anniversary26/r06/assets/moon-C2EsEk4k.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/moon-C2EsEk4k.webp",
+      "originalPath": "anniversary26/r08/assets/moon-C2EsEk4k.webp",
       "logicalPath": "assets/moon-c2-es-ek4k.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -6454,12 +6454,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-2f9a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-2f9a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/moon.webp",
-      "originalPath": "anniversary26/r06/assets/moon.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/moon.webp",
+      "originalPath": "anniversary26/r08/assets/moon.webp",
       "logicalPath": "assets/moon.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -6504,8 +6504,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/mt-BC0ekVJC.svg",
-      "originalPath": "anniversary26/r06/assets/mt-BC0ekVJC.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/mt-BC0ekVJC.svg",
+      "originalPath": "anniversary26/r08/assets/mt-BC0ekVJC.svg",
       "logicalPath": "assets/mt-bc0ek-vjc-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6546,8 +6546,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-36c0\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-36c0\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/mt-BC0ekVJC.svg",
@@ -6596,8 +6596,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/mt.svg",
-      "originalPath": "anniversary26/r06/assets/flags/mt.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/mt.svg",
+      "originalPath": "anniversary26/r08/assets/flags/mt.svg",
       "logicalPath": "assets/mt.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6642,8 +6642,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/nl.svg",
-      "originalPath": "anniversary26/r06/assets/flags/nl.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/nl.svg",
+      "originalPath": "anniversary26/r08/assets/flags/nl.svg",
       "logicalPath": "assets/nl.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6688,8 +6688,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/no.svg",
-      "originalPath": "anniversary26/r06/assets/flags/no.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/no.svg",
+      "originalPath": "anniversary26/r08/assets/flags/no.svg",
       "logicalPath": "assets/no.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6826,8 +6826,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/nowkie-scale-CQ4Q3sSy.png",
-      "originalPath": "anniversary26/r06/assets/nowkie-scale-CQ4Q3sSy.png",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/nowkie-scale-CQ4Q3sSy.png",
+      "originalPath": "anniversary26/r08/assets/nowkie-scale-CQ4Q3sSy.png",
       "logicalPath": "assets/nowkie-scale-cq4-q3s-sy.png",
       "kind": "image",
       "mediaType": "image/png",
@@ -6868,12 +6868,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-3f3f6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-3f3f6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/pk.svg",
-      "originalPath": "anniversary26/r06/assets/flags/pk.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/pk.svg",
+      "originalPath": "anniversary26/r08/assets/flags/pk.svg",
       "logicalPath": "assets/pk.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -6918,8 +6918,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/pl.svg",
-      "originalPath": "anniversary26/r06/assets/flags/pl.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/pl.svg",
+      "originalPath": "anniversary26/r08/assets/flags/pl.svg",
       "logicalPath": "assets/pl.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -7010,8 +7010,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-alice.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-alice.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-alice.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-alice.webp",
       "logicalPath": "assets/post-alice-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7056,8 +7056,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-alice-Cp3Egm8U.webp",
-      "originalPath": "anniversary26/r06/assets/post-alice-Cp3Egm8U.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-alice-Cp3Egm8U.webp",
+      "originalPath": "anniversary26/r08/assets/post-alice-Cp3Egm8U.webp",
       "logicalPath": "assets/post-alice-cp3-egm8-u.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7098,12 +7098,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-745a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-745a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-alice-Cv--YdDJ.webp",
-      "originalPath": "anniversary26/r06/assets/post-alice-Cv--YdDJ.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-alice-Cv--YdDJ.webp",
+      "originalPath": "anniversary26/r08/assets/post-alice-Cv--YdDJ.webp",
       "logicalPath": "assets/post-alice-cv-yd-dj.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7144,12 +7144,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-1c3c6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-1c3c6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-alice.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-alice.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-alice.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-alice.webp",
       "logicalPath": "assets/post-alice.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7194,8 +7194,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-android.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-android.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-android.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-android.webp",
       "logicalPath": "assets/post-android-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7240,8 +7240,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-android-CqaNoRpV.webp",
-      "originalPath": "anniversary26/r06/assets/post-android-CqaNoRpV.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-android-CqaNoRpV.webp",
+      "originalPath": "anniversary26/r08/assets/post-android-CqaNoRpV.webp",
       "logicalPath": "assets/post-android-cqa-no-rp-v.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7282,12 +7282,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-625e\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-625e\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-android-CyvHOm_X.webp",
-      "originalPath": "anniversary26/r06/assets/post-android-CyvHOm_X.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-android-CyvHOm_X.webp",
+      "originalPath": "anniversary26/r08/assets/post-android-CyvHOm_X.webp",
       "logicalPath": "assets/post-android-cyv-hom-x.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7328,12 +7328,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-176c2\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-176c2\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-android.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-android.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-android.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-android.webp",
       "logicalPath": "assets/post-android.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7378,8 +7378,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-clans.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-clans.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-clans.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-clans.webp",
       "logicalPath": "assets/post-clans-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7424,8 +7424,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-clans-C93Fc2E6.webp",
-      "originalPath": "anniversary26/r06/assets/post-clans-C93Fc2E6.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-clans-C93Fc2E6.webp",
+      "originalPath": "anniversary26/r08/assets/post-clans-C93Fc2E6.webp",
       "logicalPath": "assets/post-clans-c93-fc2-e6.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7466,12 +7466,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-92a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-92a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-clans-DK_THPVC.webp",
-      "originalPath": "anniversary26/r06/assets/post-clans-DK_THPVC.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-clans-DK_THPVC.webp",
+      "originalPath": "anniversary26/r08/assets/post-clans-DK_THPVC.webp",
       "logicalPath": "assets/post-clans-dk-thpvc.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7512,12 +7512,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-e9c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-e9c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-clans.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-clans.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-clans.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-clans.webp",
       "logicalPath": "assets/post-clans.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7562,8 +7562,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-drawing.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-drawing.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-drawing.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-drawing.webp",
       "logicalPath": "assets/post-drawing-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7608,8 +7608,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-drawing-BvnrneJd.webp",
-      "originalPath": "anniversary26/r06/assets/post-drawing-BvnrneJd.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-drawing-BvnrneJd.webp",
+      "originalPath": "anniversary26/r08/assets/post-drawing-BvnrneJd.webp",
       "logicalPath": "assets/post-drawing-bvnrne-jd.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7650,12 +7650,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-6cea\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-6cea\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-drawing-Cd3kJbuk.webp",
-      "originalPath": "anniversary26/r06/assets/post-drawing-Cd3kJbuk.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-drawing-Cd3kJbuk.webp",
+      "originalPath": "anniversary26/r08/assets/post-drawing-Cd3kJbuk.webp",
       "logicalPath": "assets/post-drawing-cd3k-jbuk.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7696,12 +7696,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-2c64\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-2c64\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-drawing.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-drawing.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-drawing.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-drawing.webp",
       "logicalPath": "assets/post-drawing.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7746,8 +7746,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-first-itd.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-first-itd.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-first-itd.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-first-itd.webp",
       "logicalPath": "assets/post-first-itd-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7792,8 +7792,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-first-itd-DCXano_o.webp",
-      "originalPath": "anniversary26/r06/assets/post-first-itd-DCXano_o.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-first-itd-DCXano_o.webp",
+      "originalPath": "anniversary26/r08/assets/post-first-itd-DCXano_o.webp",
       "logicalPath": "assets/post-first-itd-dcxano-o.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7834,12 +7834,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-13aeb0\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-13aeb0\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-first-itd-yGfcNqyx.webp",
-      "originalPath": "anniversary26/r06/assets/post-first-itd-yGfcNqyx.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-first-itd-yGfcNqyx.webp",
+      "originalPath": "anniversary26/r08/assets/post-first-itd-yGfcNqyx.webp",
       "logicalPath": "assets/post-first-itd-y-gfc-nqyx.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7880,12 +7880,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-64f8\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-64f8\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-first-itd.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-first-itd.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-first-itd.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-first-itd.webp",
       "logicalPath": "assets/post-first-itd.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7930,8 +7930,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-first-meme.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-first-meme.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-first-meme.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-first-meme.webp",
       "logicalPath": "assets/post-first-meme-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -7976,8 +7976,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-first-meme-CdCNo-Go.webp",
-      "originalPath": "anniversary26/r06/assets/post-first-meme-CdCNo-Go.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-first-meme-CdCNo-Go.webp",
+      "originalPath": "anniversary26/r08/assets/post-first-meme-CdCNo-Go.webp",
       "logicalPath": "assets/post-first-meme-cd-cno-go.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8018,12 +8018,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-ddee\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-ddee\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-first-meme-OqCSz020.webp",
-      "originalPath": "anniversary26/r06/assets/post-first-meme-OqCSz020.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-first-meme-OqCSz020.webp",
+      "originalPath": "anniversary26/r08/assets/post-first-meme-OqCSz020.webp",
       "logicalPath": "assets/post-first-meme-oq-csz020.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8064,12 +8064,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-2a744\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-2a744\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-first-meme.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-first-meme.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-first-meme.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-first-meme.webp",
       "logicalPath": "assets/post-first-meme.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8114,8 +8114,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-ios.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-ios.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-ios.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-ios.webp",
       "logicalPath": "assets/post-ios-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8160,8 +8160,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-ios-BioCml1i.webp",
-      "originalPath": "anniversary26/r06/assets/post-ios-BioCml1i.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-ios-BioCml1i.webp",
+      "originalPath": "anniversary26/r08/assets/post-ios-BioCml1i.webp",
       "logicalPath": "assets/post-ios-bio-cml1i.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8202,12 +8202,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-185b4\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-185b4\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-ios-DmGIyOVO.webp",
-      "originalPath": "anniversary26/r06/assets/post-ios-DmGIyOVO.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-ios-DmGIyOVO.webp",
+      "originalPath": "anniversary26/r08/assets/post-ios-DmGIyOVO.webp",
       "logicalPath": "assets/post-ios-dm-giy-ovo.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8248,12 +8248,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-65f8\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-65f8\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-ios.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-ios.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-ios.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-ios.webp",
       "logicalPath": "assets/post-ios.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8298,8 +8298,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-million.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-million.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-million.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-million.webp",
       "logicalPath": "assets/post-million-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8344,8 +8344,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-million-63NB7_w9.webp",
-      "originalPath": "anniversary26/r06/assets/post-million-63NB7_w9.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-million-63NB7_w9.webp",
+      "originalPath": "anniversary26/r08/assets/post-million-63NB7_w9.webp",
       "logicalPath": "assets/post-million-63-nb7-w9.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8386,12 +8386,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-4874\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-4874\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-million-bUX9Lddl.webp",
-      "originalPath": "anniversary26/r06/assets/post-million-bUX9Lddl.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-million-bUX9Lddl.webp",
+      "originalPath": "anniversary26/r08/assets/post-million-bUX9Lddl.webp",
       "logicalPath": "assets/post-million-b-ux9-lddl.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8432,12 +8432,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-12b0\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-12b0\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-million.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-million.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-million.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-million.webp",
       "logicalPath": "assets/post-million.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8482,8 +8482,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/full/post-pixels.webp",
-      "originalPath": "anniversary26/r06/assets/art/full/post-pixels.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/full/post-pixels.webp",
+      "originalPath": "anniversary26/r08/assets/art/full/post-pixels.webp",
       "logicalPath": "assets/post-pixels-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8528,8 +8528,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-pixels-BYXAVy1n.webp",
-      "originalPath": "anniversary26/r06/assets/post-pixels-BYXAVy1n.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-pixels-BYXAVy1n.webp",
+      "originalPath": "anniversary26/r08/assets/post-pixels-BYXAVy1n.webp",
       "logicalPath": "assets/post-pixels-byxavy1n.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8570,12 +8570,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-e5d6a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-e5d6a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/post-pixels-DGxobILJ.webp",
-      "originalPath": "anniversary26/r06/assets/post-pixels-DGxobILJ.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/post-pixels-DGxobILJ.webp",
+      "originalPath": "anniversary26/r08/assets/post-pixels-DGxobILJ.webp",
       "logicalPath": "assets/post-pixels-dgxob-ilj.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8616,12 +8616,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-2d7dc\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-2d7dc\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/post-pixels.webp",
-      "originalPath": "anniversary26/r06/assets/art/post-pixels.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/post-pixels.webp",
+      "originalPath": "anniversary26/r08/assets/art/post-pixels.webp",
       "logicalPath": "assets/post-pixels.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8666,8 +8666,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/pt-Cyfmd8oT.svg",
-      "originalPath": "anniversary26/r06/assets/pt-Cyfmd8oT.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/pt-Cyfmd8oT.svg",
+      "originalPath": "anniversary26/r08/assets/pt-Cyfmd8oT.svg",
       "logicalPath": "assets/pt-cyfmd8o-t-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -8708,8 +8708,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-1f89\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-1f89\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/pt-Cyfmd8oT.svg",
@@ -8758,8 +8758,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/pt.svg",
-      "originalPath": "anniversary26/r06/assets/flags/pt.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/pt.svg",
+      "originalPath": "anniversary26/r08/assets/flags/pt.svg",
       "logicalPath": "assets/pt.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -8804,8 +8804,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/puff.webp",
-      "originalPath": "anniversary26/r06/assets/puff.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/puff.webp",
+      "originalPath": "anniversary26/r08/assets/puff.webp",
       "logicalPath": "assets/puff-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8850,8 +8850,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/puff-CJMvBpZ_.webp",
-      "originalPath": "anniversary26/r06/assets/puff-CJMvBpZ_.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/puff-CJMvBpZ_.webp",
+      "originalPath": "anniversary26/r08/assets/puff-CJMvBpZ_.webp",
       "logicalPath": "assets/puff-cjmv-bp-z.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -8892,12 +8892,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-6798\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-6798\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/puff.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/puff.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/puff.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/puff.webp",
       "logicalPath": "assets/puff.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -9034,8 +9034,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ro.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ro.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ro.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ro.svg",
       "logicalPath": "assets/ro.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -9080,8 +9080,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/rs-BRZsqkwq.svg",
-      "originalPath": "anniversary26/r06/assets/rs-BRZsqkwq.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/rs-BRZsqkwq.svg",
+      "originalPath": "anniversary26/r08/assets/rs-BRZsqkwq.svg",
       "logicalPath": "assets/rs-brzsqkwq-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -9122,8 +9122,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "W/\"6b22e078-2c6d0\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-2c6d0\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/rs-BRZsqkwq.svg",
@@ -9172,8 +9172,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/rs.svg",
-      "originalPath": "anniversary26/r06/assets/flags/rs.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/rs.svg",
+      "originalPath": "anniversary26/r08/assets/flags/rs.svg",
       "logicalPath": "assets/rs.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -9218,8 +9218,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ru.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ru.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ru.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ru.svg",
       "logicalPath": "assets/ru.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -9264,8 +9264,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/se.svg",
-      "originalPath": "anniversary26/r06/assets/flags/se.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/se.svg",
+      "originalPath": "anniversary26/r08/assets/flags/se.svg",
       "logicalPath": "assets/se.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -9310,8 +9310,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/si.svg",
-      "originalPath": "anniversary26/r06/assets/flags/si.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/si.svg",
+      "originalPath": "anniversary26/r08/assets/flags/si.svg",
       "logicalPath": "assets/si.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -9356,8 +9356,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/sk.svg",
-      "originalPath": "anniversary26/r06/assets/flags/sk.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/sk.svg",
+      "originalPath": "anniversary26/r08/assets/flags/sk.svg",
       "logicalPath": "assets/sk.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -11518,8 +11518,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/story-chechik-B-Sv-Uc1.png",
-      "originalPath": "anniversary26/r06/assets/story-chechik-B-Sv-Uc1.png",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/story-chechik-B-Sv-Uc1.png",
+      "originalPath": "anniversary26/r08/assets/story-chechik-B-Sv-Uc1.png",
       "logicalPath": "assets/story-chechik-b-sv-uc1.png",
       "kind": "image",
       "mediaType": "image/png",
@@ -11560,8 +11560,8 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-54da\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-54da\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/messenger/artwork/subscription-required-still.webp",
@@ -11656,8 +11656,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/tj.svg",
-      "originalPath": "anniversary26/r06/assets/flags/tj.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/tj.svg",
+      "originalPath": "anniversary26/r08/assets/flags/tj.svg",
       "logicalPath": "assets/tj.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -11702,8 +11702,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/tm-CnfEN4C0.svg",
-      "originalPath": "anniversary26/r06/assets/tm-CnfEN4C0.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/tm-CnfEN4C0.svg",
+      "originalPath": "anniversary26/r08/assets/tm-CnfEN4C0.svg",
       "logicalPath": "assets/tm-cnf-en4-c0-2.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -11744,8 +11744,8 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "W/\"6b22e078-9699\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-9699\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/tm-CnfEN4C0.svg",
@@ -11794,8 +11794,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/tm.svg",
-      "originalPath": "anniversary26/r06/assets/flags/tm.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/tm.svg",
+      "originalPath": "anniversary26/r08/assets/flags/tm.svg",
       "logicalPath": "assets/tm.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -11840,8 +11840,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/toffee.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/toffee.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/toffee.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/toffee.webp",
       "logicalPath": "assets/toffee-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -11886,8 +11886,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/toffee-DzoBV0gr.webp",
-      "originalPath": "anniversary26/r06/assets/toffee-DzoBV0gr.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/toffee-DzoBV0gr.webp",
+      "originalPath": "anniversary26/r08/assets/toffee-DzoBV0gr.webp",
       "logicalPath": "assets/toffee-dzo-bv0gr.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -11928,12 +11928,12 @@
         "ece16ada",
         "c842d9f3"
       ],
-      "etag": "\"6b22e078-536a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-536a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/toffee.webp",
-      "originalPath": "anniversary26/r06/assets/toffee.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/toffee.webp",
+      "originalPath": "anniversary26/r08/assets/toffee.webp",
       "logicalPath": "assets/toffee.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -11978,8 +11978,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/tr.svg",
-      "originalPath": "anniversary26/r06/assets/flags/tr.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/tr.svg",
+      "originalPath": "anniversary26/r08/assets/flags/tr.svg",
       "logicalPath": "assets/tr.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -12024,8 +12024,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/ua.svg",
-      "originalPath": "anniversary26/r06/assets/flags/ua.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/ua.svg",
+      "originalPath": "anniversary26/r08/assets/flags/ua.svg",
       "logicalPath": "assets/ua.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -12300,8 +12300,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/us.svg",
-      "originalPath": "anniversary26/r06/assets/flags/us.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/us.svg",
+      "originalPath": "anniversary26/r08/assets/flags/us.svg",
       "logicalPath": "assets/us.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -12346,8 +12346,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:03 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/flags/uz.svg",
-      "originalPath": "anniversary26/r06/assets/flags/uz.svg",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/flags/uz.svg",
+      "originalPath": "anniversary26/r08/assets/flags/uz.svg",
       "logicalPath": "assets/uz.svg",
       "kind": "image",
       "mediaType": "image/svg+xml",
@@ -12438,8 +12438,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/web-corner.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/web-corner.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/web-corner.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/web-corner.webp",
       "logicalPath": "assets/web-corner-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12484,8 +12484,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/web-corner-br-B7-5tHSG.webp",
-      "originalPath": "anniversary26/r06/assets/web-corner-br-B7-5tHSG.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/web-corner-br-B7-5tHSG.webp",
+      "originalPath": "anniversary26/r08/assets/web-corner-br-B7-5tHSG.webp",
       "logicalPath": "assets/web-corner-br-b7-5t-hsg.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12526,12 +12526,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-1f02\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-1f02\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/web-corner-br.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/web-corner-br.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/web-corner-br.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/web-corner-br.webp",
       "logicalPath": "assets/web-corner-br.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12576,8 +12576,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/web-corner-DAuUSHIG.webp",
-      "originalPath": "anniversary26/r06/assets/web-corner-DAuUSHIG.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/web-corner-DAuUSHIG.webp",
+      "originalPath": "anniversary26/r08/assets/web-corner-DAuUSHIG.webp",
       "logicalPath": "assets/web-corner-dau-ushig.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12618,12 +12618,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-4c8c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-4c8c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/web-corner.webp",
-      "originalPath": "anniversary26/r06/assets/web-corner.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/web-corner.webp",
+      "originalPath": "anniversary26/r08/assets/web-corner.webp",
       "logicalPath": "assets/web-corner.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12760,8 +12760,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/wolf-fang.webp",
-      "originalPath": "anniversary26/r06/assets/wolf-fang.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/wolf-fang.webp",
+      "originalPath": "anniversary26/r08/assets/wolf-fang.webp",
       "logicalPath": "assets/wolf-fang-2.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12806,8 +12806,8 @@
       "lastModified": "Wed, 16 Dec 2026 18:52:02 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/wolf-fang-CSvFJ2Pl.webp",
-      "originalPath": "anniversary26/r06/assets/wolf-fang-CSvFJ2Pl.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/wolf-fang-CSvFJ2Pl.webp",
+      "originalPath": "anniversary26/r08/assets/wolf-fang-CSvFJ2Pl.webp",
       "logicalPath": "assets/wolf-fang-csv-fj2-pl.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -12848,12 +12848,12 @@
         "b869cd86",
         "ac09f771"
       ],
-      "etag": "\"6b22e078-4582\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "\"6b23db80-4582\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/art/halloween/wolf-fang.webp",
-      "originalPath": "anniversary26/r06/assets/art/halloween/wolf-fang.webp",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/art/halloween/wolf-fang.webp",
+      "originalPath": "anniversary26/r08/assets/art/halloween/wolf-fang.webp",
       "logicalPath": "assets/wolf-fang.webp",
       "kind": "image",
       "mediaType": "image/webp",
@@ -13312,13 +13312,13 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/IconPlay-ZJdFRlF2.js",
-      "originalPath": "anniversary26/r06/assets/IconPlay-ZJdFRlF2.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/IconPlay-CHKWX56m.js",
+      "originalPath": "anniversary26/r08/assets/IconPlay-CHKWX56m.js",
       "logicalPath": "components/icon-play.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 624,
-      "sha256": "38d981b7317912410cee50cdb2b86611d2719aade17c5e3222f1e4a266daad04",
+      "sha256": "bc8f49b0492b02c281311d9c2ad820de426bbafc8acf6dbf3cd9c0c5ac3435eb",
       "shapeHash": "c1e75070ca05afe7384d4c75f5068f72fda73569dda30e84d39fe681d09dcfe5",
       "minhash": [
         "0542974d",
@@ -13354,8 +13354,8 @@
         "0016e2c4",
         "00435a9b"
       ],
-      "etag": "W/\"6b22e078-270\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-270\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/IconStop-366cf9c43300.js",
@@ -13404,13 +13404,13 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/IconTrash-BuNGpI0n.js",
-      "originalPath": "anniversary26/r06/assets/IconTrash-BuNGpI0n.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/IconTrash-Cci2scDy.js",
+      "originalPath": "anniversary26/r08/assets/IconTrash-Cci2scDy.js",
       "logicalPath": "components/icon-trash.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 499,
-      "sha256": "fbec69ce04aa9ba87373f40dc4e81f0ea2c31da8fca48f8eaffab1df2bb8cd33",
+      "sha256": "29850141e3de82a91108ba0bfcc97c99093733c2c2fe2242989151dc0e7729b4",
       "shapeHash": "3ba847ade58f06171662115f57fe1d2ef266e5571d46c4b480d0987082fb4ad5",
       "minhash": [
         "034a863e",
@@ -13446,17 +13446,17 @@
         "0016e2c4",
         "00435a9b"
       ],
-      "etag": "W/\"6b22e078-1f3\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-1f3\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/IconZoomIn-BPN3NDIp.js",
-      "originalPath": "anniversary26/r06/assets/IconZoomIn-BPN3NDIp.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/IconZoomIn-Dc-IBaxc.js",
+      "originalPath": "anniversary26/r08/assets/IconZoomIn-Dc-IBaxc.js",
       "logicalPath": "components/icon-zoom-in.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 415,
-      "sha256": "dc555e120dd2134d2d6b18c66d27778f755ef3acb592f1932812b27742a8ca10",
+      "sha256": "874005dec4d6ee4615167147c49e3a642247e088f47bc74a54274f1be221a3d4",
       "shapeHash": "94834c8f74382a1b38a0888371bda4b0cd2a99d6c98515dff5ecc56bcc1417ec",
       "minhash": [
         "034a863e",
@@ -13492,8 +13492,8 @@
         "0016e2c4",
         "00435a9b"
       ],
-      "etag": "W/\"6b22e078-19f\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-19f\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/index-2960a6ee8bbd.css",
@@ -13634,8 +13634,8 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/layout-6f72d2858c95.css",
-      "originalPath": "anniversary26/r06/layout-6f72d2858c95.css",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/layout-6f72d2858c95.css",
+      "originalPath": "anniversary26/r08/layout-6f72d2858c95.css",
       "logicalPath": "entry.css",
       "kind": "css",
       "mediaType": "text/css",
@@ -13676,18 +13676,18 @@
         "000c7b31",
         "017232a2"
       ],
-      "etag": "W/\"6b22e078-10d2\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-10d2\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/attach.js",
-      "originalPath": "anniversary26/r06/attach.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/attach.js",
+      "originalPath": "anniversary26/r08/attach.js",
       "logicalPath": "entry.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 2198,
-      "sha256": "f4be07b5f2e80dd88bc8770bd4f08b7b18c1bd90b76b41a988d71c054bb40737",
-      "shapeHash": "f4c823e5f51baf486872e13fda8b364ec9370154a57bb9d27d6861da765b9ff9",
+      "sha256": "fb2328a7a2898aac0666255137d0339160553f9e9a6c7966838c12e9dc3fd2d3",
+      "shapeHash": "f8d068e050e3101ce22dc2cb5f735b7977177ab836e6dfc47a1aa0c832675e7b",
       "minhash": [
         "00112731",
         "0023f8a0",
@@ -13704,7 +13704,7 @@
         "0024cc21",
         "0043f923",
         "00864e23",
-        "0030ff7a",
+        "00b8e129",
         "0024e2d0",
         "0028a9ab",
         "0065b275",
@@ -13712,7 +13712,7 @@
         "0014fc5a",
         "00b14792",
         "01b7431e",
-        "0091ac57",
+        "0062e827",
         "000448f6",
         "00dd4c3f",
         "011a4517",
@@ -13722,8 +13722,8 @@
         "0030abec",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e077-896\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-896\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/index-BKsRdKqk.css",
@@ -16486,14 +16486,14 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/anniversary-app-CWr1L0tf.js",
-      "originalPath": "anniversary26/r06/assets/anniversary-app-CWr1L0tf.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/anniversary-app-CLSe7p2n.js",
+      "originalPath": "anniversary26/r08/assets/anniversary-app-CLSe7p2n.js",
       "logicalPath": "shared/anniversary-app.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 70255,
-      "sha256": "fdb5cc763c968723b4c954a6490a2f7f65abb154853b0719d1b1b153bcac6c00",
-      "shapeHash": "078e7bdf9443779485602a24259575e31531cb72d2808a238dc312b0e91e128b",
+      "sha256": "1e7e10ca2fba601d0b0f9e8c1e4b74efac1adc460ae14e1e438b6940b5fdc1aa",
+      "shapeHash": "7f5e7fe3bef7ff728140f9b8dd6df054c6bb16a4c537b9ee5f0e8e85f170ffb9",
       "minhash": [
         "000defa1",
         "0009ac5a",
@@ -16528,17 +16528,17 @@
         "000562af",
         "0003b420"
       ],
-      "etag": "W/\"6b22e077-1126f\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-1126f\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/anniversary-replay-Jmy4fiBg.js",
-      "originalPath": "anniversary26/r06/assets/anniversary-replay-Jmy4fiBg.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/anniversary-replay-ZX3uaUze.js",
+      "originalPath": "anniversary26/r08/assets/anniversary-replay-ZX3uaUze.js",
       "logicalPath": "shared/anniversary-replay.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 269230,
-      "sha256": "25f3c11fdeb6d12c04ce78c36db82451a5f5bff7b210d447535d62bf75fa0943",
+      "sha256": "c482f5366c4955b81a187f289509e2d567cdcf1ab9815ff250428adac1d151bd",
       "shapeHash": "9dc084a59958218e370efe93be9cabd75fc431756b4eb134a2146a538b55082d",
       "minhash": [
         "00028f47",
@@ -16574,18 +16574,18 @@
         "00025e33",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e077-41bae\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-41bae\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/assets-CMUkflAH.js",
-      "originalPath": "anniversary26/r06/assets/assets-CMUkflAH.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/assets-ClVa13qc.js",
+      "originalPath": "anniversary26/r08/assets/assets-ClVa13qc.js",
       "logicalPath": "shared/assets.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 47747,
-      "sha256": "727f4392cfaae8ac5be56bcb31e0d16135669572fb9e90804b5a65f0f3da3430",
-      "shapeHash": "c17f9b95b736bf2f4e89d4b9293a8d20049f8ff5c681374a62a3dab765adb8f8",
+      "sha256": "bbc1b5d0fdfe9e37291c44333af83d8718143fca8ce4f8c6d30315d8c00cccbc",
+      "shapeHash": "5ebab8e0b13b1e558c2b3ac439e13722f46408f1d527fe256d20a97cb8db882f",
       "minhash": [
         "000db78a",
         "0023f8a0",
@@ -16620,17 +16620,17 @@
         "0014a2a3",
         "00061054"
       ],
-      "etag": "W/\"6b22e077-ba83\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-ba83\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-CCYJkd-6.js",
-      "originalPath": "anniversary26/r06/assets/index-CCYJkd-6.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-DnCUH9HH.js",
+      "originalPath": "anniversary26/r08/assets/index-DnCUH9HH.js",
       "logicalPath": "shared/chunk-1d4f571ab6f3.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 39390,
-      "sha256": "93f7b26b189b07a877c49519a64b71a7cf905c03fec19d76bb0b32b32b8ae71e",
+      "sha256": "df7a36e3f147c19fa9b6a5ce849ff830615c49e3168c986c22409f73be69af31",
       "shapeHash": "1d4f571ab6f38cff03cb56131becfbe0de10b426fcd766c4e5c1d5f56bebc7df",
       "minhash": [
         "003c79f5",
@@ -16666,17 +16666,17 @@
         "00025e33",
         "00010c80"
       ],
-      "etag": "W/\"6b22e078-99de\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-99de\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-DQtQY2GI.js",
-      "originalPath": "anniversary26/r06/assets/index-DQtQY2GI.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-OF69huhl.js",
+      "originalPath": "anniversary26/r08/assets/index-OF69huhl.js",
       "logicalPath": "shared/chunk-2ea475c800fe.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 7194,
-      "sha256": "6344ad399236c62dfbf8fa3444e3abbf9b53864fde6ebce9cf2b5a3b9675a1f7",
+      "sha256": "06926374b26abd9214c1aa3d9178792d1c0b0f447a4359fa9665e0de071125d6",
       "shapeHash": "2ea475c800feb77d52a2460c87f4f72b62459beae3b34c09f4a63e0fe6b2206f",
       "minhash": [
         "005bdc76",
@@ -16712,17 +16712,17 @@
         "0016e2c4",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-1c1a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-1c1a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-fISPMfDH.js",
-      "originalPath": "anniversary26/r06/assets/index-fISPMfDH.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-D2fhdCsj.js",
+      "originalPath": "anniversary26/r08/assets/index-D2fhdCsj.js",
       "logicalPath": "shared/chunk-340c4740bdc7.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 819,
-      "sha256": "10e3b277014373d9a7368c40f63b89eed6fb0aa3e250656c7ae523f8fb96f42c",
+      "sha256": "22427221d3c9ddf1ab483adb7a1e03ed547d7d42a08fa4326e177f72edb006dc",
       "shapeHash": "340c4740bdc710f5ee649024c3491e19dff4d802e44e5a290fb5d69217ffc0ce",
       "minhash": [
         "03e6f0d5",
@@ -16758,17 +16758,17 @@
         "0016e2c4",
         "01da832b"
       ],
-      "etag": "W/\"6b22e078-333\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-333\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-d0d-kUul.js",
-      "originalPath": "anniversary26/r06/assets/index-d0d-kUul.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-Bmu4M5Eo.js",
+      "originalPath": "anniversary26/r08/assets/index-Bmu4M5Eo.js",
       "logicalPath": "shared/chunk-3a328ba8129c.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 4581,
-      "sha256": "8069868dab06a692cc673fcb11775a7acebac25f435a1c0d426291613ec19772",
+      "sha256": "686b2159ea2b0e06fbfbbef89e8d07c02a179f0fd65400c3d03482a2bf8c785f",
       "shapeHash": "3a328ba8129c53987b350f5a0515d0def7331161aca907bfe4838de863128c21",
       "minhash": [
         "001ccdb3",
@@ -16804,17 +16804,17 @@
         "0016e2c4",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-11e5\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-11e5\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-B0LJWD91.js",
-      "originalPath": "anniversary26/r06/assets/index-B0LJWD91.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-CmsTf1nC.js",
+      "originalPath": "anniversary26/r08/assets/index-CmsTf1nC.js",
       "logicalPath": "shared/chunk-3d909e8e2e2e.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 11941,
-      "sha256": "c054a53556af0fc63d7a785786a0544a39a04babdc161278bd1a63fe204352af",
+      "sha256": "109b7b431adb8e3e2b04ddbd5a9dd94a01aba63ae72ad65be281196a7540bd8c",
       "shapeHash": "3d909e8e2e2ef2df01b0f215d0a76c281ba495403fc4b27f59d399fc001b48fc",
       "minhash": [
         "006ebf15",
@@ -16850,18 +16850,18 @@
         "000562af",
         "000763eb"
       ],
-      "etag": "W/\"6b22e078-2ea5\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-2ea5\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-Bqr014ju.js",
-      "originalPath": "anniversary26/r06/assets/index-Bqr014ju.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-DNV0LGy_.js",
+      "originalPath": "anniversary26/r08/assets/index-DNV0LGy_.js",
       "logicalPath": "shared/chunk-3f1296ee71cd.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 188199,
-      "sha256": "4cabc0113d146b99d606256aed4207fffff0fd55e2687bdd5b65583e0485d321",
-      "shapeHash": "bfe9006c3079415c10f7e2800464069f4680d05fab4aaabd237adce7b4955544",
+      "sha256": "9a324bbc81b303c854210b67475d83a8a29aec43bd2216b8b35a3a2fd8079a59",
+      "shapeHash": "a1c3301f0b718d7853a38eba96b13e86a03bd3a05ad615bca8ed3574f3c43749",
       "minhash": [
         "0012dcd0",
         "0000350d",
@@ -16896,17 +16896,17 @@
         "0000a50b",
         "00033fe7"
       ],
-      "etag": "W/\"6b22e078-2df27\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-2df27\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-Bxix41xC.js",
-      "originalPath": "anniversary26/r06/assets/index-Bxix41xC.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-9-8ZzO39.js",
+      "originalPath": "anniversary26/r08/assets/index-9-8ZzO39.js",
       "logicalPath": "shared/chunk-9435dacdf82f.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 6656,
-      "sha256": "bcaa59ddc9f22368eab6ab11a5bc535320618ceb05cec14973ed73dcc1d01b1a",
+      "sha256": "dfc7a55fca31ca6a6f889881b4c7ab9ace0225448a504a7eb2c215762c8c2585",
       "shapeHash": "9435dacdf82f75849ba486a192298375186c6d16504e45fbbd82c0d1b34cd070",
       "minhash": [
         "0069d289",
@@ -16942,17 +16942,17 @@
         "0016e2c4",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-1a00\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-1a00\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-Daj4Np0h.js",
-      "originalPath": "anniversary26/r06/assets/index-Daj4Np0h.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-Dde6qswt.js",
+      "originalPath": "anniversary26/r08/assets/index-Dde6qswt.js",
       "logicalPath": "shared/chunk-af1bc92cbcdd.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 338,
-      "sha256": "63d14960f550b8ee8927c96aab5d78a933ad06e64124a578d2df2a862ff91eb5",
+      "sha256": "bf39fae682b2610fc503615bf5d9b812b9d6cc888e4ea380f3ca0e5af4d1b0bb",
       "shapeHash": "af1bc92cbcddf046470a397ca113e80af5900ec3646044b30de8ad6bb6847df6",
       "minhash": [
         "068eebcd",
@@ -16988,17 +16988,17 @@
         "00731ca7",
         "00d9789f"
       ],
-      "etag": "W/\"6b22e078-152\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-152\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-B6wN2nc6.js",
-      "originalPath": "anniversary26/r06/assets/index-B6wN2nc6.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-CgvA9-cc.js",
+      "originalPath": "anniversary26/r08/assets/index-CgvA9-cc.js",
       "logicalPath": "shared/chunk-df7a91360eb5.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 3621,
-      "sha256": "ce75d184c67478e8cf3f358f2c655b34a6ee57f6a9991fd3b14215ff8f2857bf",
+      "sha256": "a65be1cf85e0a6e729497d81bc7736cc2c6591b0b32f8e4cc3c097bb86fd10f7",
       "shapeHash": "df7a91360eb5fd922e974da1b4ccbc80b84bdb31346190193a65819e64f71548",
       "minhash": [
         "001ccdb3",
@@ -17034,17 +17034,17 @@
         "00025e33",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-e25\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-e25\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-C6D656Zu.js",
-      "originalPath": "anniversary26/r06/assets/index-C6D656Zu.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-Dvjp1sfb.js",
+      "originalPath": "anniversary26/r08/assets/index-Dvjp1sfb.js",
       "logicalPath": "shared/chunk-e5e262a240a3.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 4316,
-      "sha256": "e3156b249ff6b0b7c0c7624ffa40f98d2a805a305ae2d8a76f95c2a929680cfc",
+      "sha256": "a4dedbef3f7fb8538a62014df433237fbbf78260655170f9b9f384ba7b3a9612",
       "shapeHash": "e5e262a240a3612e762f0f38634f5ceaf0a5a2ace83a6d3f83aaa3c03e0abb89",
       "minhash": [
         "002d6457",
@@ -17080,17 +17080,17 @@
         "0016e2c4",
         "0041f904"
       ],
-      "etag": "W/\"6b22e078-10dc\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-10dc\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/index-CcLGHvZH.js",
-      "originalPath": "anniversary26/r06/assets/index-CcLGHvZH.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/index-D6DD3G33.js",
+      "originalPath": "anniversary26/r08/assets/index-D6DD3G33.js",
       "logicalPath": "shared/chunk-fa3f325313dc.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 17860,
-      "sha256": "131036348b7656cf5a27fcc8812bd0ba629f9bc0b4b257c8cf41d3daccdbf4a2",
+      "sha256": "7efda7973fa151a7907ce92894d9400f553325005df849e0eb2515db91732d4c",
       "shapeHash": "fa3f325313dc08f193b800e2c810555d3fd83b075757e112ab5ff8e4789fc355",
       "minhash": [
         "0029870d",
@@ -17126,17 +17126,17 @@
         "0016e2c4",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e078-45c4\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db7f-45c4\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/commentsStore-j2vIBNpB.js",
-      "originalPath": "anniversary26/r06/assets/commentsStore-j2vIBNpB.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/commentsStore-B_ON7mKO.js",
+      "originalPath": "anniversary26/r08/assets/commentsStore-B_ON7mKO.js",
       "logicalPath": "shared/comments-store.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 11818,
-      "sha256": "738e2d7fe794abede5ff4cd4ea7af3a1348c6f9bfaf89df65c3c2d1e43eedfe1",
+      "sha256": "7486d2cdd6b332d388f9d61d44a239d62fa0c056483ab0931e7b2e9d6c11cf3c",
       "shapeHash": "e5f4d0df52958ab2601df8ec57b0586b0cc6e06393e6975105d3775643b51472",
       "minhash": [
         "005bc4d6",
@@ -17172,17 +17172,17 @@
         "004257a2",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e077-2e2a\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-2e2a\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/contracts-BR5C6sws.js",
-      "originalPath": "anniversary26/r06/assets/contracts-BR5C6sws.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/contracts-Cz-a2M2m.js",
+      "originalPath": "anniversary26/r08/assets/contracts-Cz-a2M2m.js",
       "logicalPath": "shared/contracts.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 15633,
-      "sha256": "55842a6922cf48814f61e0912cafd72fe8c9843aaacec4a070aa8d0e93472a49",
+      "sha256": "8943138104ca8ef04d3b50127f602261b7d34676511e6bca55087c60e56cd136",
       "shapeHash": "3324a72157432b3dbf585a8e20cf4a1c840e540519d67319794ee51588cb28e5",
       "minhash": [
         "001ffb6a",
@@ -17218,12 +17218,12 @@
         "00049e71",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e077-3d11\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-3d11\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/emoji-data-DrtcpqC0.js",
-      "originalPath": "anniversary26/r06/assets/emoji-data-DrtcpqC0.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/emoji-data-DrtcpqC0.js",
+      "originalPath": "anniversary26/r08/assets/emoji-data-DrtcpqC0.js",
       "logicalPath": "shared/emoji-data-2.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
@@ -17264,8 +17264,8 @@
         "000c7d02",
         "00031591"
       ],
-      "etag": "W/\"6b22e077-1fd31\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-1fd31\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/emoji-data-DrtcpqC0.js",
@@ -17314,8 +17314,8 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/emoji-ru-C3Oi2iH3.js",
-      "originalPath": "anniversary26/r06/assets/emoji-ru-C3Oi2iH3.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/emoji-ru-C3Oi2iH3.js",
+      "originalPath": "anniversary26/r08/assets/emoji-ru-C3Oi2iH3.js",
       "logicalPath": "shared/emoji-ru-2.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
@@ -17356,8 +17356,8 @@
         "000039f8",
         "00000095"
       ],
-      "etag": "W/\"6b22e077-b30b6\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-b30b6\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/emoji-ru-C3Oi2iH3.js",
@@ -17406,13 +17406,13 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:41 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/entry.js",
-      "originalPath": "anniversary26/r06/entry.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/entry.js",
+      "originalPath": "anniversary26/r08/entry.js",
       "logicalPath": "shared/entry.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 78,
-      "sha256": "b7adb2d367cc0fe46d96a38b8470c9a062146014871559a1a20de080ba3f59d5",
+      "sha256": "84a802f6bfb97a1cb648ecb44a24674c4e76293210bb8c63d2a6f87db123ecbf",
       "shapeHash": "907968a2fec40e5ce7f40aae6b378e0b3890aaeba5f33314cb33583e33e83040",
       "minhash": [
         "4355ddc8",
@@ -17448,54 +17448,54 @@
         "276491a0",
         "04d77005"
       ],
-      "etag": "W/\"6b22e077-4e\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-4e\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/Events.module-DnyF5-k3.js",
-      "originalPath": "anniversary26/r06/assets/Events.module-DnyF5-k3.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/Events.module-Czz4G5QH.js",
+      "originalPath": "anniversary26/r08/assets/Events.module-Czz4G5QH.js",
       "logicalPath": "shared/events-module.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 2542,
-      "sha256": "707622e463eafe5b9908a885164e94fa143dd75d6f13a79b3556be23ea96a026",
-      "shapeHash": "3e526b1ba5616e63e6c6f223310b62ec4f6bf753344a252f904f0df429b7c5b1",
+      "sha256": "c84baf304814b6c155279d4b32990833499b0f7951ace70745e4d7a4db7fc855",
+      "shapeHash": "03f0ff43c9e04714a5f8b3de093209c7820f8742b1d1a7c58d5cf83eb2096aa5",
       "minhash": [
         "001503dd",
-        "01293edf",
-        "008b55cd",
-        "000ccef7",
+        "01f93461",
+        "023105db",
+        "0044cc5b",
         "0070cf55",
         "0022f4af",
         "001058a3",
         "00347b0d",
-        "01b37303",
-        "00710099",
+        "002705b0",
+        "00a7307a",
         "000a96c0",
         "0071026f",
-        "0024e2d0",
-        "0182b7e4",
+        "001d4543",
+        "02181383",
         "01270f38",
         "00456344",
         "0098ce76",
-        "004225b1",
-        "00e67127",
-        "000782d6",
+        "002e145f",
+        "006780dc",
+        "00530318",
         "005f5c6e",
-        "03200fca",
+        "00b1794d",
         "02173ae7",
         "008a03e5",
         "00ba498b",
-        "01b1462d",
+        "005950bf",
         "0131dee6",
         "00ae084f",
-        "012ebc95",
-        "010fe123",
-        "01432129",
+        "019759d2",
+        "007e3c23",
+        "0377ceff",
         "002abeb1"
       ],
-      "etag": "W/\"6b22e077-9ee\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-9ee\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/fileBoxMaintenance-660c3aa24690.js",
@@ -17544,13 +17544,13 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/fileBox-Bd6Qp9lc.js",
-      "originalPath": "anniversary26/r06/assets/fileBox-Bd6Qp9lc.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/fileBox-DY8UVP_m.js",
+      "originalPath": "anniversary26/r08/assets/fileBox-DY8UVP_m.js",
       "logicalPath": "shared/file-box.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 2738,
-      "sha256": "0839962917e073a55af71d88375c4c93f3270ab36b1741328e592537712c9b58",
+      "sha256": "41cb2da79ed2d2dff8bc12654d0e1ca37e19b6d57d71179261453b79ee6f782b",
       "shapeHash": "64070d2a8679cb2bcdf1a164396cb5bb7cd5cfa46a63c81c3e0e1cfe37f036bd",
       "minhash": [
         "0069d289",
@@ -17586,8 +17586,8 @@
         "00731ca7",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e077-ab2\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-ab2\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/formatLastSeen-162136018583.js",
@@ -18326,13 +18326,13 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/messengerMediaApi-1WZAGVjx.js",
-      "originalPath": "anniversary26/r06/assets/messengerMediaApi-1WZAGVjx.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/messengerMediaApi-UHXnAgnW.js",
+      "originalPath": "anniversary26/r08/assets/messengerMediaApi-UHXnAgnW.js",
       "logicalPath": "shared/messenger-media-api.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 5729,
-      "sha256": "a263235047cb7295a29016550483851e7a00e245be9ae572b1296f2a4d4c7c62",
+      "sha256": "871c461f32052d9e62ca9181f6432d9003ceda7bd7429c10e06d1718c31647f3",
       "shapeHash": "f18d88dea89b39fff9b8b5d8ab1869d738fb6d3f11506615636d67a45634da56",
       "minhash": [
         "00115396",
@@ -18368,8 +18368,8 @@
         "0051d3f9",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-1661\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-1661\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/messenger-sw.js",
@@ -18464,14 +18464,14 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/PostHeader.module-B3e0dvNa.js",
-      "originalPath": "anniversary26/r06/assets/PostHeader.module-B3e0dvNa.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/PostHeader.module-Bn5XmiJU.js",
+      "originalPath": "anniversary26/r08/assets/PostHeader.module-Bn5XmiJU.js",
       "logicalPath": "shared/post-header-module.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 4402,
-      "sha256": "1cbba62f58a00c236742981c8749525e2cfdbf415a5c2af69245b23b467b9073",
-      "shapeHash": "66b8060aad77989b294b8bf4c9233d2502f8650e24f526b80331711cd3f51ca6",
+      "sha256": "dfd9c281221fe4dac2a0003ab68e2b2dcb1c7d46129eea9024791844ff6f3a34",
+      "shapeHash": "48d9620ab41589fc87210b4e05519c83724265092804e5c578b3b9d26a16c0d2",
       "minhash": [
         "0083a872",
         "00db8c52",
@@ -18506,17 +18506,17 @@
         "0016e2c4",
         "003f4e57"
       ],
-      "etag": "W/\"6b22e078-1132\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-1132\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/PostMediaVideo-DYMGuO3o.js",
-      "originalPath": "anniversary26/r06/assets/PostMediaVideo-DYMGuO3o.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/PostMediaVideo-JYiPrVyq.js",
+      "originalPath": "anniversary26/r08/assets/PostMediaVideo-JYiPrVyq.js",
       "logicalPath": "shared/post-media-video.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 9936,
-      "sha256": "a2c517f6780982f170155a7077d8851051f10846062bf53dc501493723f2a806",
+      "sha256": "4868c6fde46fadbe60fe999d5c7a2c4a438382be80725d01c60b022d1f6a13d3",
       "shapeHash": "071957c6779e3ebbd10376b88aacfcb5589e2172f55d38b18e95d5175170213b",
       "minhash": [
         "00478915",
@@ -18552,17 +18552,17 @@
         "0016e2c4",
         "00134af3"
       ],
-      "etag": "W/\"6b22e078-26d0\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-26d0\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/postsApi-C99F3BiM.js",
-      "originalPath": "anniversary26/r06/assets/postsApi-C99F3BiM.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/postsApi-Bg74kR4X.js",
+      "originalPath": "anniversary26/r08/assets/postsApi-Bg74kR4X.js",
       "logicalPath": "shared/posts-api.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 20257,
-      "sha256": "afcc251eff25d781fc3ef8761474a6ade7152408e12340d17b9b48bfc7de9bfa",
+      "sha256": "c9438bdcb4f699b736416d3ce1dea8d6c3beb99f6b687cbffb09ed55105d9a16",
       "shapeHash": "a032c17f545cdebfaebc8543af0068750845534251e5651b1a4adaba8a6504cb",
       "minhash": [
         "0007aaea",
@@ -18598,17 +18598,17 @@
         "0012933d",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e078-4f21\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-4f21\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/postsStore-BYduYC05.js",
-      "originalPath": "anniversary26/r06/assets/postsStore-BYduYC05.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/postsStore-mhK29Klu.js",
+      "originalPath": "anniversary26/r08/assets/postsStore-mhK29Klu.js",
       "logicalPath": "shared/posts-store.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 49740,
-      "sha256": "659d086911985497b8830804d2f88a61899d3f17d7a716e89914853a720663f3",
+      "sha256": "bdd42f42760ad44cfbd386560435db299c9c05d78a400a98815e27182181e36d",
       "shapeHash": "42829b4fd60f96b7d37e1de7e48e1922a1a8d0184cdbdf7e5b53d9e2b9451563",
       "minhash": [
         "001f97da",
@@ -18644,18 +18644,18 @@
         "0012394d",
         "000db0e6"
       ],
-      "etag": "W/\"6b22e078-c24c\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-c24c\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/RecapStory-DXvwPTbx.js",
-      "originalPath": "anniversary26/r06/assets/RecapStory-DXvwPTbx.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/RecapStory-JdtDGBbj.js",
+      "originalPath": "anniversary26/r08/assets/RecapStory-JdtDGBbj.js",
       "logicalPath": "shared/recap-story.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 178507,
-      "sha256": "0b1d92003b06114037bc1a73af67e9974811525f922dbe025c4eb0945ec65030",
-      "shapeHash": "6ec6e69384b77dd267c3b09de492a1497173a798d9784b5322bf89c6a1737202",
+      "sha256": "9746214818be13bdc51c11ad2ba93a513214894b10a2b69f4d9845670c2749f1",
+      "shapeHash": "dff73d37fd859e12a28036a4a7f02b64f07323814554d79f6360744abba582b4",
       "minhash": [
         "00078d6c",
         "00039e46",
@@ -18690,8 +18690,8 @@
         "00025e33",
         "00065d3b"
       ],
-      "etag": "W/\"6b22e078-2b94b\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-2b94b\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/route-Cjwe7Hnk.css",
@@ -18832,13 +18832,13 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/store-EjrbB1wn.js",
-      "originalPath": "anniversary26/r06/assets/store-EjrbB1wn.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/store-DUaJSDQ3.js",
+      "originalPath": "anniversary26/r08/assets/store-DUaJSDQ3.js",
       "logicalPath": "shared/store.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 12931,
-      "sha256": "ff47c2dec226a4f65d67b0fe0810f3dec89b1017328e555873e4d28c28e9c3dc",
+      "sha256": "d44dfc2d8344b170cb94c6d0c86ede608ddd6bfa958e9dccfe80aef45823da47",
       "shapeHash": "32f99dfe373954144e75fc5fdbff5f2484a4cdb83d838e03cf0b24fa511f4bf4",
       "minhash": [
         "001f97da",
@@ -18874,17 +18874,17 @@
         "000562af",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e078-3283\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-3283\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/subscriptionApi-BhSj96YA.js",
-      "originalPath": "anniversary26/r06/assets/subscriptionApi-BhSj96YA.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/subscriptionApi-D_ox2SxJ.js",
+      "originalPath": "anniversary26/r08/assets/subscriptionApi-D_ox2SxJ.js",
       "logicalPath": "shared/subscription-api.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 14969,
-      "sha256": "30c0ecfa3352915589dc80cbb2b7af324ecce0a23db98d9876fc546d2b00057a",
+      "sha256": "90fc8656812b310401856102959ffa2b01c5a28c2add2187bb56578836405008",
       "shapeHash": "9053f3e23b52de7c468bb2eecfd67d4c13b9fe76368942b5f47a4dac35fb860b",
       "minhash": [
         "004a7767",
@@ -18920,17 +18920,17 @@
         "00157069",
         "0013957d"
       ],
-      "etag": "W/\"6b22e078-3a79\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-3a79\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/tourUI-WcvGTZVr.js",
-      "originalPath": "anniversary26/r06/assets/tourUI-WcvGTZVr.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/tourUI-DYdQTTkt.js",
+      "originalPath": "anniversary26/r08/assets/tourUI-DYdQTTkt.js",
       "logicalPath": "shared/tour-ui.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 13204,
-      "sha256": "a16f599e81dd26df897e36b2f068da8fedbfdf71076ab61393cf0ab8cdb5a4eb",
+      "sha256": "b5f80c493daf0cc805f7b603593af91e38e3f3f9a4575afea423865b974d6a4c",
       "shapeHash": "d6118c39d96de0a4363781e00d77e77e653e3414395e0cb6eb3cd8781e44fb86",
       "minhash": [
         "002d1647",
@@ -18966,8 +18966,8 @@
         "0007d2d6",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e078-3394\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-3394\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/usePurchaseDialog-DGdxU82L.css",
@@ -19062,13 +19062,13 @@
       "lastModified": "Mon, 07 Dec 2026 14:08:52 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/VoiceInput-Brj5SCdb.js",
-      "originalPath": "anniversary26/r06/assets/VoiceInput-Brj5SCdb.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/VoiceInput-CqCGa8aT.js",
+      "originalPath": "anniversary26/r08/assets/VoiceInput-CqCGa8aT.js",
       "logicalPath": "shared/voice-input.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 11450,
-      "sha256": "37f1e09a143abba87885c9e8e4fe1a4594395f90c0e07d934ea02811bc559b6e",
+      "sha256": "96cd49972d80b9304d0e9740fe57dda9b12b47bf6833da090c57d8337cfa26b0",
       "shapeHash": "abc7ef5d1989933836cb3f237f2e6092fc1c47c8160d57de119cd7ffb7057eae",
       "minhash": [
         "001ccdb3",
@@ -19104,8 +19104,8 @@
         "0016e2c4",
         "000562af"
       ],
-      "etag": "W/\"6b22e078-2cba\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-2cba\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/voiceLevels.worklet-Be0iRQGO.js",
@@ -19154,13 +19154,13 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/werewolf-B-bziZ6C.js",
-      "originalPath": "anniversary26/r06/assets/werewolf-B-bziZ6C.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/werewolf-B6pRjUM0.js",
+      "originalPath": "anniversary26/r08/assets/werewolf-B6pRjUM0.js",
       "logicalPath": "shared/werewolf.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 15583,
-      "sha256": "6ab73bc14fc43b06e87a75c9385024a1ce1ad943fcd308b5c36474221e4dae71",
+      "sha256": "4a27dcf2e62f661b65f4adb89a31884c520a99ccddc7e570c94eb183539e8be4",
       "shapeHash": "84a980d42b6202df307d03d00a77596a1ea78e404e3d902f8c1fb3495248052a",
       "minhash": [
         "001ccdb3",
@@ -19196,8 +19196,8 @@
         "0014a2a3",
         "000b47d9"
       ],
-      "etag": "W/\"6b22e078-3cdf\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-3cdf\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/worker-B6m_-KGh.js",
@@ -19246,13 +19246,13 @@
       "lastModified": "Thu, 19 Nov 2026 10:50:42 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/YearRecapDialog-MsykfTF7.js",
-      "originalPath": "anniversary26/r06/assets/YearRecapDialog-MsykfTF7.js",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/YearRecapDialog-DhqpRPms.js",
+      "originalPath": "anniversary26/r08/assets/YearRecapDialog-DhqpRPms.js",
       "logicalPath": "shared/year-recap-dialog.js",
       "kind": "javascript",
       "mediaType": "application/javascript",
       "bytes": 2007,
-      "sha256": "381c15ac137c2ca01d29e6eb3d4c84260d8836a151b4592f22c3b59dfe1adea7",
+      "sha256": "ae8149760ceb945c36d10c6f14be188d11122efb5551d615035f90dd39ee1eaf",
       "shapeHash": "8810bcef4782385cf5e4a1a3543ae8e8eeb6a4041f9c78629f585a7ad0a1ba9d",
       "minhash": [
         "00163b7c",
@@ -19288,8 +19288,8 @@
         "0016e2c4",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-7d7\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-7d7\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/",
@@ -19298,8 +19298,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 4287,
-      "sha256": "5ba514f27336da0f98faa33baac18b2a5a89a8d2d362c5741b89b1e6a5536a81",
-      "shapeHash": "378a597491c4e187444bc67f700aaeb0d44ef628854f0846685860836fdc178f",
+      "sha256": "875ee87b2efa0b3f333d1de8b48585dc40412f3878402459591a4c5d097bfeb7",
+      "shapeHash": "5a4e226a8834b00afef4470295f2fab23349ccc3b43c91b1af96a02e6779a9eb",
       "minhash": [
         "00454266",
         "003a2e79",
@@ -19307,7 +19307,7 @@
         "018e4ddc",
         "004910d7",
         "02540500",
-        "00600f46",
+        "0071bf2d",
         "007dbfef",
         "002e7c51",
         "002c1bc0",
@@ -19334,17 +19334,17 @@
         "0030abec",
         "0024e2d0"
       ],
-      "etag": "W/\"6b22e078-10bf\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:20 GMT"
+      "etag": "W/\"6b23db80-10bf\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r06/assets/anniversary-app-BUmbGKdR.css",
-      "originalPath": "anniversary26/r06/assets/anniversary-app-BUmbGKdR.css",
+      "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/anniversary-app-D6Ou4yOQ.css",
+      "originalPath": "anniversary26/r08/assets/anniversary-app-D6Ou4yOQ.css",
       "logicalPath": "styles/anniversary-app.css",
       "kind": "css",
       "mediaType": "text/css",
       "bytes": 4810,
-      "sha256": "10e46e849b47016275c5fee01e09188b12f576541bc0142a1de7ee20621dae52",
+      "sha256": "6fb23268a6c35d8ef7ad70c2d8de6c13bfa5799825c293e41edcbc4a39c59656",
       "shapeHash": "e350cd12a960c195ddbd58ff3a7d36b8a846620e0411dea49f95cd73a9520227",
       "minhash": [
         "0012f87c",
@@ -19380,8 +19380,8 @@
         "00ce17fe",
         "00e2e780"
       ],
-      "etag": "W/\"6b22e077-12ca\"",
-      "lastModified": "Wed, 16 Dec 2026 19:03:19 GMT"
+      "etag": "W/\"6b23db7f-12ca\"",
+      "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/index-BWknHfqq.css",

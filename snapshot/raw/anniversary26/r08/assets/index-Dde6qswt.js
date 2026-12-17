@@ -1,0 +1,1 @@
+import{b as r}from"./anniversary-app-CLSe7p2n.js";const e={TERMS:"/terms",PRIVACY:"/privacy"},a="yr26_Zwa2XvHL",n={privacy:a};function s(){return r("p",{className:n.privacy,children:r("a",{href:e.PRIVACY,target:"_blank",rel:"noopener noreferrer",children:"Политика конфиденциальности"})})}export{s as P,e as R};
