@@ -2379,6 +2379,10 @@ h6 {
   display: inline-block;
   vertical-align: -0.08em;
 }
+.c_userName.c_lg.c_badgesMatchName .c_badges:has(> svg) {
+  vertical-align: -0.125em;
+  vertical-align: calc(0.5cap - 0.5em);
+}
 .c_userName.c_lg .c_text {
   white-space: normal;
   overflow-wrap: anywhere;

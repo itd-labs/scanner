@@ -8,7 +8,7 @@
   },
   "target": "https://xn--d1ah4a.com/",
   "documentUrl": "https://xn--d1ah4a.com/",
-  "buildFingerprint": "ff37191ceb90de8415d1698af1121af95afcd9cd3dc076e622e9a27e10f2de7b",
+  "buildFingerprint": "24d1f4b9f8c2c176f39eb4f3e596b47a12d2ffad24c0c62f9696b758182ef379",
   "entrypoints": [
     "entry.js",
     "entry-2.js",
@@ -13496,14 +13496,14 @@
       "lastModified": "Thu, 17 Dec 2026 12:54:23 GMT"
     },
     {
-      "sourceUrl": "https://xn--d1ah4a.com/assets/index-2960a6ee8bbd.css",
-      "originalPath": "assets/index-2960a6ee8bbd.css",
+      "sourceUrl": "https://xn--d1ah4a.com/assets/index-82bf62c58cc2db86.css",
+      "originalPath": "assets/index-82bf62c58cc2db86.css",
       "logicalPath": "entry-2.css",
       "kind": "css",
       "mediaType": "text/css",
-      "bytes": 158806,
-      "sha256": "e0a312d65e7638e17a2b18fac6c106875ed22fd950222f8ef4f6e14a9688ea44",
-      "shapeHash": "4c620fa1fee43d826e4b0394d4b506492f42072710523a9014a60c944a6f9f7c",
+      "bytes": 158895,
+      "sha256": "82bf62c58cc2db86b00b101201ece82cb4351efe2c9ff18a11d75eee76bc6b78",
+      "shapeHash": "fdb4b41e04557ad204b5982fa5882f01a161f1ecb4accfe52596c5cd3775c884",
       "minhash": [
         "000d633d",
         "0003081b",
@@ -13538,8 +13538,8 @@
         "003c1d00",
         "001dbbdf"
       ],
-      "etag": "W/\"6b0f7a9a-26c56\"",
-      "lastModified": "Wed, 02 Dec 2026 01:55:38 GMT"
+      "etag": "W/\"6b26c9ff-26caf\"",
+      "lastModified": "Sat, 19 Dec 2026 18:16:31 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/checkpoint-observe-bac39bb0cd40.js",
@@ -13586,6 +13586,52 @@
       ],
       "etag": "W/\"6b02ffe0-ab2\"",
       "lastModified": "Sun, 22 Nov 2026 14:44:48 GMT"
+    },
+    {
+      "sourceUrl": "https://xn--d1ah4a.com/assets/index-2960a6ee8bbd.css",
+      "originalPath": "assets/index-2960a6ee8bbd.css",
+      "logicalPath": "entry-3.css",
+      "kind": "css",
+      "mediaType": "text/css",
+      "bytes": 158806,
+      "sha256": "e0a312d65e7638e17a2b18fac6c106875ed22fd950222f8ef4f6e14a9688ea44",
+      "shapeHash": "4c620fa1fee43d826e4b0394d4b506492f42072710523a9014a60c944a6f9f7c",
+      "minhash": [
+        "000d633d",
+        "0003081b",
+        "0057dbe7",
+        "0028110e",
+        "0022623a",
+        "00093c85",
+        "000151c4",
+        "00156d01",
+        "00024e01",
+        "00057a6f",
+        "000151c4",
+        "000cdd63",
+        "000245bc",
+        "000de2a5",
+        "000aa28c",
+        "00042db6",
+        "00333548",
+        "000e458e",
+        "000c4c3b",
+        "002ffccf",
+        "0013353d",
+        "001e895f",
+        "0015b637",
+        "0043174c",
+        "0008589e",
+        "001e895f",
+        "003884df",
+        "000c6bf4",
+        "005b6810",
+        "00237ddb",
+        "003c1d00",
+        "001dbbdf"
+      ],
+      "etag": "W/\"6b0f7a9a-26c56\"",
+      "lastModified": "Wed, 02 Dec 2026 01:55:38 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/assets/index-06f72833408b.js",
@@ -19297,9 +19343,9 @@
       "logicalPath": "site/index.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 4287,
-      "sha256": "875ee87b2efa0b3f333d1de8b48585dc40412f3878402459591a4c5d097bfeb7",
-      "shapeHash": "5a4e226a8834b00afef4470295f2fab23349ccc3b43c91b1af96a02e6779a9eb",
+      "bytes": 4291,
+      "sha256": "5518964b90e21605343548b6d1f248d93a4c5180c47f78878ace12f35b2d378b",
+      "shapeHash": "0c580739e1e8d5e31b86fb24f754b663e9d2baa55bc27bb3c309c730ff692dcd",
       "minhash": [
         "00454266",
         "003a2e79",
@@ -19314,7 +19360,7 @@
         "002cf521",
         "002411c3",
         "0024e2d0",
-        "0007a83b",
+        "000cd4ba",
         "00b5a405",
         "0133aa35",
         "001a5645",
@@ -19334,8 +19380,8 @@
         "0030abec",
         "0024e2d0"
       ],
-      "etag": "W/\"6b23db80-10bf\"",
-      "lastModified": "Thu, 17 Dec 2026 12:54:24 GMT"
+      "etag": "W/\"6b26ca17-10c3\"",
+      "lastModified": "Sat, 19 Dec 2026 18:16:55 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/anniversary-app-D6Ou4yOQ.css",

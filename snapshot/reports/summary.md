@@ -1,8 +1,8 @@
 # ITD frontend snapshot
 
-- Build fingerprint: `ff37191ceb90de8415d1698af1121af95afcd9cd3dc076e622e9a27e10f2de7b`
-- Resources: 424
-- Downloaded bytes: 31429703
+- Build fingerprint: `24d1f4b9f8c2c176f39eb4f3e596b47a12d2ffad24c0c62f9696b758182ef379`
+- Resources: 425
+- Downloaded bytes: 31588602
 - Sentry releases: none
 
 ## Routes

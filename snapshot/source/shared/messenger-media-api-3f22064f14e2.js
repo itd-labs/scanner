@@ -1,7 +1,7 @@
-const local_44cdeb79 = (
+const local_9ef97c4b = (
   arg,
-  arg_2 = local_44cdeb79,
-  arg_3 = arg_2.f || (arg_2.f = ["../entry-3.js", "../entry-2.css"]),
+  arg_2 = local_9ef97c4b,
+  arg_3 = arg_2.f || (arg_2.f = ["../entry-3.js", "../entry-3.css"]),
 ) => arg.map((arg) => arg_3[arg]);
 import {
   symbol_142 as imported,
@@ -345,7 +345,7 @@ export async function fn_e13ecee5(arg, arg_2) {
   });
   imported_2(
     () => import("../entry-3.js").then((arg) => arg.dV),
-    local_44cdeb79([0, 1]),
+    local_9ef97c4b([0, 1]),
   )
     .then(async ({ seedFileBox: arg }) => {
       if (await fn_e445020f(arg, local_2, local_12.sizeCipher)) {
