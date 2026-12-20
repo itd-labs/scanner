@@ -1,0 +1,25 @@
+name: Scan side projects
+
+on:
+  schedule:
+    - cron: "47 3,9,15,21 * * *"
+      timezone: "Europe/Moscow"
+  workflow_dispatch:
+    inputs:
+      site:
+        description: Site ID (empty for all enabled side projects)
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    uses: ./.github/workflows/scan-sites.yml
+    secrets:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    with:
+      side_projects: true
+      site: ${{ inputs.site || '' }}

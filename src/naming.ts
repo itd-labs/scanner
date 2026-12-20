@@ -34,8 +34,17 @@ export function assignLogicalNames(
 
   const logicalByUrl = new Map<string, string>();
   const usedPaths = new Set<string>();
-  const html = graph.resources.get(graph.documentUrl);
-  if (html) assign(html.url, "site/index.html");
+  for (const resource of graph.resources.values()) {
+    if (resource.kind !== "html") continue;
+    const path = resource.originalPath;
+    const name = path.endsWith(".html") ? path : `${path}.html`;
+    assign(
+      resource.url,
+      resource.requestedUrl === graph.target
+        ? "site/index.html"
+        : `site/${name}`,
+    );
+  }
 
   graph.entryScripts.forEach((url, index) => {
     assign(url, index === 0 ? "entry.js" : `entry-${index + 1}.js`);

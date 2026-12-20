@@ -3,5 +3,7 @@ dist/
 coverage/
 sources/
 snapshot/raw/
+snapshot-*/
+.tmp/
 test/fixtures/reference/
 package-lock.json

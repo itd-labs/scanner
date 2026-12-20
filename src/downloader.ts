@@ -5,6 +5,7 @@ import { sha256 } from "./hash.js";
 import { safeMirrorPath } from "./path-utils.js";
 import type {
   DownloadedResource,
+  PageSource,
   ResourceGraph,
   ResourceKind,
   ScannerConfig,
@@ -29,6 +30,7 @@ const REDIRECT_CODES = new Set([301, 302, 303, 307, 308]);
 
 export async function downloadSite(
   config: ScannerConfig,
+  source?: PageSource,
 ): Promise<ResourceGraph> {
   await init;
   const target = new URL(config.target);
@@ -39,11 +41,20 @@ export async function downloadSite(
   const entryStyles: string[] = [];
   const queued = new Set<string>();
   const missingOptional = new Set<string>();
-  const queue: QueuedUrl[] = [
-    { url: target.href, expectedKind: "html", required: true },
-  ];
+  const pageLabels = new Map<string, string[]>();
+  const queue: QueuedUrl[] = [];
+  function addPage(path: string) {
+    const url = new URL(path, target);
+    if (url.origin !== allowedOrigin)
+      throw new Error(`Invalid page origin: ${url.href}`);
+    queue.push({ url: url.href, expectedKind: "html", required: !source });
+  }
   let totalBytes = 0;
-  let documentUrl = target.href;
+  const catalog = source ? new URL(source.catalogPath, target).href : undefined;
+  if (catalog)
+    queue.push({ url: catalog, expectedKind: "json", required: true });
+  for (const path of config.pages ?? (source ? [] : [target.href]))
+    addPage(path);
 
   while (queue.length > 0) {
     const item = queue.shift();
@@ -75,10 +86,11 @@ export async function downloadSite(
     } catch (error) {
       if (
         !item.required &&
-        error instanceof HttpStatusError &&
-        error.status === 404
+        ((error instanceof HttpStatusError && error.status === 404) ||
+          (item.expectedKind === "html" &&
+            error instanceof ExternalRedirectError))
       ) {
-        queued.delete(normalizedUrl);
+        if (item.expectedKind !== "html") queued.delete(normalizedUrl);
         missingOptional.add(normalizedUrl);
         continue;
       }
@@ -107,6 +119,12 @@ export async function downloadSite(
     const text = TEXT_KINDS.has(kind)
       ? decodeUtf8(bytes, response.url)
       : undefined;
+    if (source && normalizedUrl === catalog) {
+      const paths = source.readPages(text ?? "");
+      if (!paths.length) throw new Error("Empty page catalog");
+      for (const path of paths) addPage(path);
+      continue;
+    }
     const etag = response.headers.get("etag");
     const lastModified = response.headers.get("last-modified");
     const resource: DownloadedResource = {
@@ -126,11 +144,15 @@ export async function downloadSite(
     resources.set(resource.url, resource);
 
     if (kind === "html" && text !== undefined) {
-      documentUrl = resource.url;
       const htmlAssets = discoverHtmlAssets(text, resource.url);
+      if (source)
+        pageLabels.set(
+          normalizedUrl,
+          source.labels(normalizedUrl, htmlAssets.scripts),
+        );
       if (htmlAssets.scripts.length === 0) {
         throw new Error(
-          `No external scripts found in HTML; refusing to snapshot a challenge page`,
+          `No external scripts found in HTML; refusing to snapshot a challenge page: ${resource.url}`,
         );
       }
       const scripts = new Set(htmlAssets.scripts);
@@ -156,6 +178,10 @@ export async function downloadSite(
           entryStyles.push(normalizeUrl(style));
       }
     } else if (kind === "javascript" && text !== undefined) {
+      if (source) {
+        for (const path of source.pagesFromScript(new URL(resource.url), text))
+          addPage(path);
+      }
       for (const candidate of discoverJavaScriptAssets(text, resource.url)) {
         enqueue(
           candidate.url,
@@ -174,9 +200,20 @@ export async function downloadSite(
     }
   }
 
+  const document = [...resources.values()].find(
+    (resource) => resource.kind === "html",
+  );
+  if (!document) throw new Error("No HTML pages downloaded");
   return {
+    ...(source
+      ? {
+          pageLabels: Object.fromEntries(
+            [...pageLabels].sort(([a], [b]) => a.localeCompare(b, "en")),
+          ),
+        }
+      : {}),
     target: target.href,
-    documentUrl,
+    documentUrl: document.url,
     resources,
     urlAliases,
     entryScripts: resolveFinalUrls(entryScripts),
@@ -194,6 +231,7 @@ export async function downloadSite(
     if (resolved.origin !== allowedOrigin) return;
     if (resolved.protocol !== "https:") return;
     const href = normalizeUrl(resolved.href);
+    if (source && !source.includeAsset(resolved)) return;
     if (missingOptional.has(href) && !required) return;
     if (!queued.has(href)) {
       const inferredKind = expectedKind ?? kindFromPathname(resolved.pathname);
@@ -244,7 +282,9 @@ async function fetchFollowingSafeRedirects(
   let current = new URL(initialUrl);
   for (let redirect = 0; redirect <= 5; redirect += 1) {
     if (current.origin !== allowedOrigin || current.protocol !== "https:") {
-      throw new Error(`Blocked cross-origin redirect: ${current.href}`);
+      throw new ExternalRedirectError(
+        `Blocked cross-origin redirect: ${current.href}`,
+      );
     }
     const response = await fetch(current, {
       redirect: "manual",
@@ -270,6 +310,8 @@ async function fetchFollowingSafeRedirects(
   }
   throw new Error(`Too many redirects for ${initialUrl}`);
 }
+
+class ExternalRedirectError extends Error {}
 
 class RetryableHttpError extends Error {
   constructor(

@@ -1,5 +1,26 @@
 {
-  "target": "https://xn--d1ah4a.com/",
+  "sites": {
+    "itd": {
+      "name": "ИТД",
+      "target": "https://xn--d1ah4a.com/",
+      "enabled": true
+    },
+    "yatz": {
+      "name": "YATZ",
+      "target": "https://yatz.ru/",
+      "enabled": true
+    },
+    "netwitch": {
+      "name": "Netwitch",
+      "target": "https://www.netwitch.tv/",
+      "enabled": true
+    },
+    "neyoutube": {
+      "name": "NeYouTube",
+      "target": "https://neyoutube.com/",
+      "enabled": true
+    }
+  },
   "output": "snapshot",
   "requestTimeoutMs": 30000,
   "retries": 3,

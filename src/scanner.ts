@@ -1,10 +1,13 @@
+import { parse, serialize } from "parse5";
 import { format } from "prettier";
 
 import { analyzeJavaScript, createSummaryMarkdown } from "./analyzer.js";
 import { normalizeCss } from "./css-normalizer.js";
 import { decompileJavaScript, mapConcurrent } from "./decompiler.js";
 import { downloadSite } from "./downloader.js";
-import { buildFingerprint } from "./hash.js";
+import { buildFingerprint, sha256 } from "./hash.js";
+import { pageReport } from "./page-report.js";
+import { projects } from "./projects/index.js";
 import {
   buildExportMaps,
   collectCssClassNames,
@@ -30,8 +33,15 @@ export async function scanSite(
 ): Promise<ScanResult> {
   const output = options.output ?? config.output;
   const previous = await readPreviousManifest(output);
-  const graph = await downloadSite(config);
-  const fingerprint = buildFingerprint(graph.resources.values());
+  if (previous && previous.target !== new URL(config.target).href) {
+    throw new Error(`Snapshot in ${output} belongs to ${previous.target}`);
+  }
+  const project = projects.get(options.site ?? "itd");
+  const graph = await downloadSite(config, project?.pageSource?.());
+  const build = buildFingerprint(graph.resources.values());
+  const fingerprint = graph.pageLabels
+    ? sha256(build + JSON.stringify(graph.pageLabels))
+    : build;
   const resources = assignLogicalNames(graph, previous);
 
   if (options.mirror) await writeMirror(resources, options.mirror);
@@ -137,6 +147,7 @@ export async function scanSite(
       source,
     })),
     previousAnalysis,
+    project?.isContent,
   );
   const manifest: SnapshotManifest = {
     schemaVersion: 2,
@@ -147,6 +158,7 @@ export async function scanSite(
       wakaruLevel: "minimal",
     },
     target: graph.target,
+    ...(graph.pageLabels ? { pageLabels: graph.pageLabels } : {}),
     documentUrl: graph.documentUrl,
     buildFingerprint: fingerprint,
     entrypoints: [...graph.entryScripts, ...graph.entryStyles]
@@ -167,7 +179,12 @@ export async function scanSite(
     })),
     analysis,
   };
+  const pages = graph.pageLabels
+    ? pageReport(graph.pageLabels, previous?.pageLabels)
+    : undefined;
   const summary = createSummaryMarkdown(analysis, previousAnalysis, {
+    name: config.name,
+    ...(pages ? { pageChanges: pages.changes } : {}),
     fingerprint,
     resources: resources.length,
     bytes: resources.reduce(
@@ -181,6 +198,7 @@ export async function scanSite(
     canonicalSources,
     manifest,
     summary,
+    ...(pages ? { pageList: pages.list } : {}),
   });
   return {
     changed: true,
@@ -223,5 +241,18 @@ async function normalizeHtml(
   )) {
     normalized = normalized.replaceAll(candidate, replacement);
   }
-  return format(normalized, { parser: "html", endOfLine: "lf" });
+  const options = { parser: "html", endOfLine: "lf" } as const;
+  try {
+    return await format(normalized, options);
+  } catch (error) {
+    if (!(error instanceof SyntaxError)) throw error;
+    // Recover browser-valid HTML with implied closing tags before formatting.
+    const repaired = serialize(parse(normalized));
+    try {
+      return await format(repaired, options);
+    } catch (retryError) {
+      if (!(retryError instanceof SyntaxError)) throw retryError;
+      return repaired;
+    }
+  }
 }

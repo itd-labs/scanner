@@ -8,6 +8,7 @@ sources/
 
 # Generated locally. GitHub Actions commits this directory to the snapshots branch.
 snapshot/
+snapshot-*/
 .snapshot-branch/
 
 # IDE and OS files

@@ -1,0 +1,156 @@
+name: Scan configured sites
+
+on:
+  workflow_call:
+    inputs:
+      side_projects:
+        type: boolean
+        default: false
+      site:
+        type: string
+        default: ""
+    secrets:
+      TELEGRAM_TOKEN:
+        required: false
+      TELEGRAM_CHAT_ID:
+        required: false
+
+jobs:
+  plan:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    outputs:
+      sites: ${{ steps.plan.outputs.sites }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22.20.0"
+      - id: plan
+        env:
+          SIDE_PROJECTS: ${{ inputs.side_projects }}
+          SITE: ${{ inputs.site }}
+        run: |
+          node --input-type=module >> "$GITHUB_OUTPUT" <<'JS'
+          import { planScans } from "./src/config.ts";
+          const sites = await planScans(process.env.SIDE_PROJECTS === "true", process.env.SITE);
+          console.log("sites=" + JSON.stringify(sites));
+          JS
+
+  scan:
+    needs: plan
+    if: needs.plan.outputs.sites != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.sites) }}
+    concurrency:
+      group: scan-${{ matrix.branch }}
+      cancel-in-progress: false
+    env:
+      SITE: ${{ matrix.id }}
+      SITE_NAME: ${{ matrix.name }}
+      BRANCH: ${{ matrix.branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out scanner
+        uses: actions/checkout@v7
+        with:
+          path: scanner
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22.20.0"
+          cache: npm
+          cache-dependency-path: scanner/package-lock.json
+
+      - name: Install locked dependencies
+        working-directory: scanner
+        run: npm ci
+
+      - name: Build and test scanner
+        working-directory: scanner
+        run: |
+          npm run build
+          npm test
+
+      - name: Prepare snapshots worktree
+        shell: bash
+        run: |
+          if git -C scanner ls-remote --exit-code --heads origin "refs/heads/$BRANCH"; then
+            git -C scanner fetch --no-tags --depth=1 origin "refs/heads/$BRANCH"
+            git -C scanner worktree add --detach ../snapshot-state FETCH_HEAD
+          else
+            status=$?
+            if [[ "$status" != 2 ]]; then exit "$status"; fi
+            git -C scanner worktree add --detach --no-checkout ../snapshot-state
+            git -C snapshot-state switch --orphan "$BRANCH"
+          fi
+          cp scanner/.gitattributes snapshot-state/.gitattributes
+          if [[ -f snapshot-state/snapshot/manifest.json ]]; then
+            cp snapshot-state/snapshot/manifest.json scanner/previous-manifest.json
+          fi
+
+      - name: Scan site
+        working-directory: scanner
+        run: >-
+          node dist/cli.js scan
+          --site "$SITE"
+          --output ../snapshot-state/snapshot
+
+      - name: Push snapshot when changed
+        id: snapshot
+        shell: bash
+        working-directory: snapshot-state
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "The deployed build is unchanged."
+            # A rerun can finish publishing the snapshot pushed by its earlier attempt.
+            if [[ "$(git log -1 --format='%(trailers:key=Snapshot-Run,valueonly)')" != "$GITHUB_RUN_ID" ]]; then
+              exit 0
+            fi
+          else
+            fingerprint="$(node -p "require('./snapshot/manifest.json').buildFingerprint.slice(0, 12)")"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "snapshot: ${fingerprint}" --trailer "Snapshot-Run: $GITHUB_RUN_ID"
+            git push origin "HEAD:refs/heads/$BRANCH"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Publish snapshot release
+        if: matrix.id == 'itd' && steps.snapshot.outputs.commit != ''
+        shell: bash
+        working-directory: snapshot-state
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SNAPSHOT_COMMIT: ${{ steps.snapshot.outputs.commit }}
+        run: |
+          timestamp="$(git show -s --format=%ct "$SNAPSHOT_COMMIT")"
+          stamp="$(date -u -d "@$timestamp" '+%Y%m%dT%H%M%SZ')"
+          title="$(date -u -d "@$timestamp" '+%Y-%m-%d %H:%M:%S UTC')"
+          tag="snapshot-${stamp}-${SNAPSHOT_COMMIT:0:12}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            exit 0
+          fi
+          git push origin "$SNAPSHOT_COMMIT:refs/tags/$tag"
+          gh release create "$tag" --verify-tag \
+            --title "Snapshot $title" --notes-file snapshot/reports/summary.md
+
+      - name: Notify Telegram
+        if: always() && steps.snapshot.outputs.pushed == 'true'
+        continue-on-error: true
+        working-directory: scanner
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SNAPSHOT_COMMIT: ${{ steps.snapshot.outputs.commit }}
+        run: node dist/telegram.js

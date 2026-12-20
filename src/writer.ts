@@ -44,6 +44,7 @@ export async function writeSnapshot(options: {
   canonicalSources: ReadonlyMap<string, string>;
   manifest: SnapshotManifest;
   summary: string;
+  pageList?: string;
 }): Promise<void> {
   const target = assertSafeDirectory(options.output);
   const stage = `${target}.stage-${process.pid}`;
@@ -71,6 +72,12 @@ export async function writeSnapshot(options: {
       options.summary,
       "utf8",
     );
+    if (options.pageList)
+      await writeFile(
+        join(stage, "reports", "pages.md"),
+        options.pageList,
+        "utf8",
+      );
     await writeFile(
       join(stage, "reports", "analysis.json"),
       stableJson(options.manifest.analysis),

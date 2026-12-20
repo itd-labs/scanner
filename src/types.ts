@@ -2,7 +2,9 @@ export type ResourceKind =
   "html" | "javascript" | "css" | "json" | "image" | "font" | "other";
 
 export interface ScannerConfig {
+  name: string;
   target: string;
+  pages?: string[];
   output: string;
   requestTimeoutMs: number;
   retries: number;
@@ -26,7 +28,16 @@ export interface DownloadedResource {
   discoveredFrom?: string;
 }
 
+export interface PageSource {
+  catalogPath: string;
+  readPages(text: string): string[];
+  pagesFromScript(url: URL, text: string): string[];
+  includeAsset(url: URL): boolean;
+  labels(url: string, scripts: string[]): string[];
+}
+
 export interface ResourceGraph {
+  pageLabels?: Record<string, string[]>;
   target: string;
   documentUrl: string;
   resources: Map<string, DownloadedResource>;
@@ -72,6 +83,7 @@ export interface RouteDefinition {
 }
 
 export interface SnapshotManifest {
+  pageLabels?: Record<string, string[]>;
   schemaVersion: 2;
   generator: {
     name: "itd-scanner";
@@ -92,6 +104,7 @@ export interface LogicalResource extends DownloadedResource, ResourceSignature {
 }
 
 export interface ScanOptions {
+  site?: string;
   configPath: string;
   output?: string;
   mirror?: string;

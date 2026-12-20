@@ -3,6 +3,7 @@ import type { Binding, NodePath } from "@babel/traverse";
 import * as t from "@babel/types";
 
 import { parseJavaScript } from "./js-normalizer.js";
+import { collectInterfaceText } from "./interface-text.js";
 import type { AnalysisReport, RouteDefinition } from "./types.js";
 
 export type JavaScriptAnalysisSource = string | { id: string; source: string };
@@ -10,6 +11,7 @@ export type JavaScriptAnalysisSource = string | { id: string; source: string };
 export function analyzeJavaScript(
   sources: Iterable<JavaScriptAnalysisSource>,
   previous?: AnalysisReport,
+  isContent?: (path: NodePath) => boolean,
 ): AnalysisReport {
   const routeTables: DiscoveredRouteTable[] = [];
   const endpoints = new Set<string>();
@@ -38,6 +40,10 @@ export function analyzeJavaScript(
     traverse(ast, {
       StringLiteral(path) {
         classifyString(path.node.value);
+        collectInterfaceText(path, userVisibleStrings, isContent);
+      },
+      TemplateLiteral(path) {
+        collectInterfaceText(path, userVisibleStrings, isContent);
       },
       TemplateElement(path) {
         classifyString(path.node.value.cooked ?? path.node.value.raw);
@@ -124,13 +130,6 @@ export function analyzeJavaScript(
     if (/^wss?:\/\//iu.test(clean)) webSockets.add(clean);
     if (isAbsoluteEndpoint(clean) || /^\/(?:api|v\d+)(?:\/|$)/iu.test(clean))
       endpoints.add(clean);
-    if (
-      clean.length >= 3 &&
-      /(?:[А-Яа-яЁё]{2}|[A-Za-z]{2}\s+[A-Za-z]{2})/u.test(clean) &&
-      !/^(?:https?:|wss?:|data:|[.#][A-Za-z0-9_-]+$)/iu.test(clean)
-    ) {
-      userVisibleStrings.add(clean);
-    }
   }
 }
 
@@ -778,10 +777,16 @@ function sorted(values: Set<string>): string[] {
 export function createSummaryMarkdown(
   current: AnalysisReport,
   previous: AnalysisReport | undefined,
-  metadata: { fingerprint: string; resources: number; bytes: number },
+  metadata: {
+    name?: string;
+    pageChanges?: string;
+    fingerprint: string;
+    resources: number;
+    bytes: number;
+  },
 ): string {
   const sections: string[] = [
-    "# ITD frontend snapshot",
+    `# ${metadata.name ?? "ITD"} frontend snapshot`,
     "",
     `- Build fingerprint: \`${metadata.fingerprint}\``,
     `- Resources: ${metadata.resources}`,
@@ -790,6 +795,7 @@ export function createSummaryMarkdown(
     "",
   ];
 
+  if (metadata.pageChanges) sections.push(metadata.pageChanges.trimEnd(), "");
   appendRouteSection(current.routeDefinitions, previous?.routeDefinitions);
   appendSection("HTTP endpoints", current.endpoints, previous?.endpoints);
   appendSection(

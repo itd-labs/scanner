@@ -1,9 +1,12 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { downloadSite } from "../src/downloader.js";
+import { projects } from "../src/projects/index.js";
+import { pageReport } from "../src/page-report.js";
 import type { ScannerConfig } from "../src/types.js";
 
 const CONFIG: ScannerConfig = {
+  name: "Test",
   target: "https://example.test/",
   output: "snapshot",
   requestTimeoutMs: 1_000,
@@ -17,6 +20,62 @@ const CONFIG: ScannerConfig = {
 afterEach(() => vi.unstubAllGlobals());
 
 describe("downloadSite", () => {
+  it("finds Netwitch channels, ignores external redirects and reports event changes", async () => {
+    const target = "https://www.netwitch.tv/";
+    const requests: string[] = [];
+    vi.stubGlobal("fetch", async (input: URL) => {
+      const url = input.href;
+      requests.push(url);
+      if (url === target + "_ne/live/twitch")
+        return response(
+          url,
+          JSON.stringify({
+            channels: { first: { own: true }, other: {}, outside: {} },
+          }),
+          "application/json",
+        );
+      if (url === target + "outside")
+        return response(url, "redirect", "text/html", 302, {
+          location: "https://www.twitch.tv/outside",
+        });
+      if (input.pathname === "/events/was-here/event.js")
+        return response(
+          url,
+          'const pages=[{site:"twitch",handle:"first"},{handle:"offline",site:"twitch"},{site:"youtube",handle:"unrelated"}]',
+          "text/javascript",
+        );
+      if (input.pathname.endsWith(".js"))
+        return response(url, "export const a=1;", "text/javascript");
+      return response(
+        url,
+        '<script src="/events/was-here/event.js?v=1"></script>' +
+          (url.endsWith("other")
+            ? '<script src="/events/joke/event.js?v=1"></script>'
+            : ""),
+        "text/html",
+      );
+    });
+    const graph = await downloadSite(
+      { ...CONFIG, target },
+      projects.get("netwitch")?.pageSource?.(),
+    );
+    expect(requests).toHaveLength(7);
+    expect(graph.pageLabels).toEqual({
+      [target + "first"]: ["own", "was-here"],
+      [target + "other"]: ["joke", "was-here"],
+      [target + "offline"]: ["was-here"],
+    });
+    const pages = graph.pageLabels!;
+    const report = pageReport(pages);
+    expect(report.changes).toContain("first · +own");
+    expect(report.changes).toContain("other · +joke");
+    expect(report.list).not.toContain("was-here");
+    expect(pageReport(pages, pages).changes).toBe("");
+    expect(
+      pageReport(pages, { ...pages, [target + "first"]: ["was-here"] }).changes,
+    ).toContain("first · +own");
+  });
+
   it("rejects HTML returned for a JavaScript entrypoint", async () => {
     vi.stubGlobal(
       "fetch",
