@@ -38191,12 +38191,12 @@ const local_e33dcd68 = "./assets/chalk-icon-mga-qzg0s.svg";
 const local_398a5564 = "./assets/curtain-gathered-c9r-yf7-b.png";
 const local_fd956db6 = "./assets/curtain-spread-bnrn2v1-v.png";
 const local_cb8e47e0 = "./assets/curtains-icon-dkt-wc-cfp.svg";
-const local_5f12817f = "/assets/cushion_fart-CMDuTici.mp3";
-const local_b77dcc48 = "/assets/glass_break-dVY7K4gp.wav";
+const local_1c4f0e38 = "./assets/cushion-fart-cmdu-tici.mp3";
+const local_fc6bd09a = "./assets/glass-break-d-vy7-k4gp.wav";
 const local_bb6685ee = "./assets/icon-37-wraw5-p7-h.svg";
 const local_bce1881b = "./assets/icon2-44-dv1-bi-ws-o.svg";
 const symbol_131 = "./assets/iconsh-dy-kt-hi-qx.svg";
-const local_c9ff2959 = "/assets/school_bell-D__r0mih.mp3";
+const local_b42a13bb = "./assets/school-bell-d-r0mih.mp3";
 const local_40db0406 = "./assets/sticker-5plus-doj-fw-l6-q.png";
 const local_28f0cde2 = "./assets/sticker-apple-5-nw-afl-fs.png";
 const local_111858b3 = "./assets/sticker-bow-9c7-en-tly.png";
@@ -38251,12 +38251,12 @@ const local_6a1a837d = {
   "./assets/curtain_gathered.png": local_398a5564,
   "./assets/curtain_spread.png": local_fd956db6,
   "./assets/curtains_icon.svg": local_cb8e47e0,
-  "./assets/cushion_fart.mp3": local_5f12817f,
-  "./assets/glass_break.wav": local_b77dcc48,
+  "./assets/cushion_fart.mp3": local_1c4f0e38,
+  "./assets/glass_break.wav": local_fc6bd09a,
   "./assets/icon-37.svg": local_bb6685ee,
   "./assets/icon2-44.svg": local_bce1881b,
   "./assets/iconsh.svg": symbol_131,
-  "./assets/school_bell.mp3": local_c9ff2959,
+  "./assets/school_bell.mp3": local_b42a13bb,
   "./assets/sticker_5plus.png": local_40db0406,
   "./assets/sticker_apple.png": local_28f0cde2,
   "./assets/sticker_bow.png": local_111858b3,
@@ -38439,7 +38439,7 @@ function fn_77905351(arg, arg_2 = true) {
       },
     });
     if (arg.sound && local_2.settings?.soundEnabled !== false) {
-      fn_02166569();
+      fn_fefbec65();
     }
   }
 }
@@ -38566,7 +38566,7 @@ const local_f3aeb635 = fn_1b0cebb4({
         lastSseToast: local_4,
       }));
       if (arg_2.sound) {
-        fn_02166569();
+        fn_fefbec65();
       }
     }
   },
@@ -38864,9 +38864,9 @@ function fn_de743490(arg, arg_2, arg_3) {
   }
   return "Новое уведомление";
 }
-function fn_02166569() {
+function fn_fefbec65() {
   try {
-    const local = new Audio("/assets/notification.ogg");
+    const local = new Audio("./assets/notification.ogg");
     local.volume = 0.5;
     local.play().catch(() => {});
   } catch {}
@@ -59265,9 +59265,9 @@ function fn_c5f7b9d1(arg) {
   }
   return null;
 }
-function fn_02166569_2() {
+function fn_fefbec65_2() {
   try {
-    const local = new Audio("/assets/notification.ogg");
+    const local = new Audio("./assets/notification.ogg");
     local.volume = 0.5;
     local.play().catch(() => {});
   } catch {}
@@ -59588,7 +59588,7 @@ function fn_3279adef({
           () => symbol_001(`/chats/${local.chatId}`),
         );
         if (local_4.soundEnabled) {
-          fn_02166569_2();
+          fn_fefbec65_2();
         }
       })().catch(() => {});
     });

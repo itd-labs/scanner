@@ -3888,7 +3888,7 @@ function fn_2f6b3bda(arg) {
   }, [arg]);
   return arg && local;
 }
-const local_2648c73b = "/anniversary26/r08/assets/recap-sounds-D2VeJHd3.mp3";
+const local_7d33ccc8 = "../assets/recap-sounds-d2-ve-jhd3.mp3";
 const local_f06debfc_5 = 2.42;
 function fn_d0c3d0c5() {
   let local;
@@ -3994,7 +3994,7 @@ function fn_d0c3d0c5() {
         }
         const local_2 = new AbortController();
         local_3 = local_2;
-        fetch(local_2648c73b, {
+        fetch(local_7d33ccc8, {
           signal: local_2.signal,
           credentials: "omit",
         })

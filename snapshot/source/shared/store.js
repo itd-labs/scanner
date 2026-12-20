@@ -492,7 +492,7 @@ function fn_77905351(arg, arg_2 = true) {
       },
     });
     if (arg.sound && local_2.settings?.soundEnabled !== false) {
-      fn_02166569();
+      fn_76d7a0d7();
     }
   }
 }
@@ -615,7 +615,7 @@ const local_fe98e7bd = fn_62f40fb7({
         lastSseToast: local_4,
       }));
       if (arg_2.sound) {
-        fn_02166569();
+        fn_76d7a0d7();
       }
     }
   },
@@ -910,9 +910,9 @@ function fn_de743490(arg, arg_2, arg_3) {
   }
   return "Новое уведомление";
 }
-function fn_02166569() {
+function fn_76d7a0d7() {
   try {
-    const local = new Audio("/assets/notification.ogg");
+    const local = new Audio("../assets/notification.ogg");
     local.volume = 0.5;
     local.play().catch(() => {});
   } catch {}
