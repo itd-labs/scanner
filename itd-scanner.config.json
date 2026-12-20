@@ -18,7 +18,10 @@
     "neyoutube": {
       "name": "NeYouTube",
       "target": "https://neyoutube.com/",
-      "enabled": true
+      "enabled": true,
+      "maxResources": 2500,
+      "maxResourceBytes": 100000000,
+      "maxTotalBytes": 300000000
     }
   },
   "output": "snapshot",

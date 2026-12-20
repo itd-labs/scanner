@@ -14,6 +14,9 @@ vi.mock("node:fs/promises", () => ({
           name: "Summer Fest",
           target: "https://event.test/",
           enabled: true,
+          maxResources: 20,
+          maxResourceBytes: 200,
+          maxTotalBytes: 2000,
         },
         archived: { name: "Old", target: "https://old.test/", enabled: false },
       },
@@ -41,9 +44,16 @@ describe("site selection", () => {
     ]);
     expect(await planScans(true, "archived")).toEqual([]);
     await expect(planScans(true, "itd")).rejects.toThrow("Unknown site");
-    expect((await loadConfig("config")).output).toBe("snapshot");
+    expect(await loadConfig("config")).toMatchObject({
+      output: "snapshot",
+      maxResources: 1,
+      maxTotalBytes: 100,
+    });
     expect(await loadConfig("config", "event")).toMatchObject({
       output: "snapshot-event",
+      maxResources: 20,
+      maxResourceBytes: 200,
+      maxTotalBytes: 2000,
       name: "Summer Fest",
       target: "https://event.test/",
     });

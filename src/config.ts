@@ -52,6 +52,9 @@ function getSite(sites: Record<string, unknown>, id: string) {
     name: site.name.trim(),
     target: site.target,
     pages: site.pages,
+    maxResources: site.maxResources,
+    maxResourceBytes: site.maxResourceBytes,
+    maxTotalBytes: site.maxTotalBytes,
     enabled: site.enabled,
   };
 }
@@ -101,6 +104,9 @@ export async function loadConfig(
     ...shared,
     name: site.name,
     target: site.target,
+    maxResources: site.maxResources ?? shared.maxResources,
+    maxResourceBytes: site.maxResourceBytes ?? shared.maxResourceBytes,
+    maxTotalBytes: site.maxTotalBytes ?? shared.maxTotalBytes,
   };
   for (const key of REQUIRED_STRING_KEYS) {
     if (typeof record[key] !== "string" || record[key].length === 0) {

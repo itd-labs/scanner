@@ -1,5 +1,13 @@
 export type ResourceKind =
-  "html" | "javascript" | "css" | "json" | "image" | "font" | "other";
+  | "html"
+  | "javascript"
+  | "css"
+  | "json"
+  | "image"
+  | "video"
+  | "audio"
+  | "font"
+  | "other";
 
 export interface ScannerConfig {
   name: string;
@@ -29,9 +37,12 @@ export interface DownloadedResource {
 }
 
 export interface PageSource {
-  catalogPath: string;
-  readPages(text: string): string[];
+  catalog?: {
+    path: string;
+    readPages(text: string): string[];
+  };
   pagesFromScript(url: URL, text: string): string[];
+  thumbnailTag?: string;
   includeAsset(url: URL): boolean;
   labels(url: string, scripts: string[]): string[];
 }

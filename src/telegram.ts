@@ -57,7 +57,7 @@ export function formatMessage(
       previous ? "Что изменилось на страницах" : "Страницы с особыми метками",
       entries.map(({ url, detail }) => {
         const page = new URL(url);
-        const label = page.pathname.slice(1) || page.hostname;
+        const label = page.pathname.slice(1) + page.search || page.hostname;
         const name =
           page.origin === site.origin && url.length <= 180
             ? link(url, label)
@@ -124,6 +124,8 @@ export function formatMessage(
         css: "стили",
         javascript: "скрипты",
         image: "изображения",
+        video: "видео",
+        audio: "звуки",
         font: "шрифты",
         json: "данные JSON",
         other: "прочие файлы",

@@ -62,7 +62,13 @@ export function safeMirrorPath(url: URL): string {
     segments.push("index.html");
   if (url.search) {
     const last = segments.at(-1) ?? "resource";
-    segments[segments.length - 1] = `${last}.query-${shaQuery(url.search)}`;
+    const suffix = `.query-${shaQuery(url.search)}`;
+    const media = last.match(
+      /\.(?:mp4|webm|mov|m4v|mp3|wav|ogg|m4a|opus|aac|flac)$/i,
+    );
+    segments[segments.length - 1] = media
+      ? last.slice(0, media.index) + suffix + media[0]
+      : last + suffix;
   }
   return segments.join("/");
 }

@@ -47,13 +47,19 @@ export async function downloadSite(
     const url = new URL(path, target);
     if (url.origin !== allowedOrigin)
       throw new Error(`Invalid page origin: ${url.href}`);
-    queue.push({ url: url.href, expectedKind: "html", required: !source });
+    queue.push({
+      url: url.href,
+      expectedKind: "html",
+      required: !source || url.href === target.href,
+    });
   }
   let totalBytes = 0;
-  const catalog = source ? new URL(source.catalogPath, target).href : undefined;
+  const catalog = source?.catalog
+    ? new URL(source.catalog.path, target).href
+    : undefined;
   if (catalog)
     queue.push({ url: catalog, expectedKind: "json", required: true });
-  for (const path of config.pages ?? (source ? [] : [target.href]))
+  for (const path of config.pages ?? (catalog ? [] : [target.href]))
     addPage(path);
 
   while (queue.length > 0) {
@@ -119,8 +125,8 @@ export async function downloadSite(
     const text = TEXT_KINDS.has(kind)
       ? decodeUtf8(bytes, response.url)
       : undefined;
-    if (source && normalizedUrl === catalog) {
-      const paths = source.readPages(text ?? "");
+    if (source?.catalog && normalizedUrl === catalog) {
+      const paths = source.catalog.readPages(text ?? "");
       if (!paths.length) throw new Error("Empty page catalog");
       for (const path of paths) addPage(path);
       continue;
@@ -144,7 +150,11 @@ export async function downloadSite(
     resources.set(resource.url, resource);
 
     if (kind === "html" && text !== undefined) {
-      const htmlAssets = discoverHtmlAssets(text, resource.url);
+      const htmlAssets = discoverHtmlAssets(
+        text,
+        resource.url,
+        source?.thumbnailTag,
+      );
       if (source)
         pageLabels.set(
           normalizedUrl,
@@ -357,16 +367,12 @@ function detectKind(
   if (mediaType === "text/css") return "css";
   if (mediaType === "application/json") return "json";
   if (mediaType.startsWith("image/")) return "image";
+  if (mediaType.startsWith("video/")) return "video";
+  if (mediaType.startsWith("audio/")) return "audio";
   if (mediaType.startsWith("font/") || mediaType.includes("woff"))
     return "font";
 
-  const pathname = new URL(url).pathname.toLowerCase();
-  if (/\.(?:m?js)$/u.test(pathname)) return "javascript";
-  if (pathname.endsWith(".css")) return "css";
-  if (pathname.endsWith(".json")) return "json";
-  if (/\.(?:png|jpe?g|gif|svg|webp|avif|ico)$/u.test(pathname)) return "image";
-  if (/\.(?:woff2?|ttf|otf)$/u.test(pathname)) return "font";
-  return expected ?? "other";
+  return kindFromPathname(new URL(url).pathname) ?? expected ?? "other";
 }
 
 function kindFromPathname(pathname: string): ResourceKind | undefined {
@@ -375,6 +381,8 @@ function kindFromPathname(pathname: string): ResourceKind | undefined {
   if (lower.endsWith(".css")) return "css";
   if (lower.endsWith(".json")) return "json";
   if (/\.(?:png|jpe?g|gif|svg|webp|avif|ico)$/u.test(lower)) return "image";
+  if (/\.(?:mp4|webm|mov|m4v)$/u.test(lower)) return "video";
+  if (/\.(?:mp3|wav|ogg|m4a|opus|aac|flac)$/u.test(lower)) return "audio";
   if (/\.(?:woff2?|ttf|otf)$/u.test(lower)) return "font";
   return undefined;
 }
@@ -386,7 +394,9 @@ function validateResponse(
   bytes: Uint8Array,
   url: string,
 ): void {
-  if (bytes.byteLength === 0) throw new Error(`Empty response: ${url}`);
+  // An event can link a valid stylesheet with no rules.
+  if (bytes.byteLength === 0 && mediaType !== "text/css")
+    throw new Error(`Empty response: ${url}`);
   if (expectedKind && kind !== expectedKind) {
     throw new Error(
       `Expected ${expectedKind} but received ${kind}${mediaType ? ` (${mediaType})` : ""}: ${url}`,
@@ -405,6 +415,7 @@ function decodeUtf8(bytes: Uint8Array, url: string): string {
 function discoverHtmlAssets(
   html: string,
   baseUrl: string,
+  thumbnailTag?: string,
 ): {
   all: string[];
   scripts: string[];
@@ -418,7 +429,7 @@ function discoverHtmlAssets(
   visit(root);
   return { all: [...all], scripts: [...scripts], styles: [...styles] };
 
-  function visit(node: HtmlNode): void {
+  function visit(node: HtmlNode, thumbnail = false): void {
     const attrs = Object.fromEntries(
       (node.attrs ?? []).map(({ name, value }) => [name, value]),
     );
@@ -439,12 +450,18 @@ function discoverHtmlAssets(
         if (relations.has("stylesheet")) styles.add(url);
       }
     } else if (
-      (node.tagName === "img" || node.tagName === "source") &&
+      (node.tagName === "video" ||
+        node.tagName === "audio" ||
+        (!thumbnail &&
+          (node.tagName === "img" || node.tagName === "source"))) &&
       attrs.src
     ) {
       all.add(new URL(attrs.src, baseUrl).href);
     }
-    for (const child of node.childNodes ?? []) visit(child);
+    const insideThumbnail =
+      thumbnail ||
+      (thumbnailTag !== undefined && node.tagName === thumbnailTag);
+    for (const child of node.childNodes ?? []) visit(child, insideThumbnail);
   }
 }
 
@@ -467,10 +484,11 @@ function discoverJavaScriptAssets(
   const viteDependencies = new Set(extractViteDependencyFiles(source));
   const origin = new URL("/", baseUrl).href;
   const quotedAsset =
-    /["']((?:\.\/|\/)?(?:assets\/)?[^"']+\.(?:m?js|css|json|svg|png|jpe?g|webp|avif|woff2?|ttf|otf)(?:\?[^"']*)?)["']/giu;
+    /["']((?:\.\/|\/)?(?:assets\/)?[^"']+\.(?:m?js|css|json|svg|png|jpe?g|webp|avif|woff2?|ttf|otf|mp4|webm|mov|m4v|mp3|wav|ogg|m4a|opus|aac|flac)(?:\?[^"']*)?)["']/giu;
   for (const match of source.matchAll(quotedAsset)) {
     const specifier = match[1];
-    if (!specifier) continue;
+    // File input accept lists can also end in a media extension.
+    if (!specifier || /(?:^|,)\s*\.[\w]+\s*,/.test(specifier)) continue;
     try {
       // Vite emits root-based preload paths without a leading slash.
       const resolveFrom =

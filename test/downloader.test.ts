@@ -20,6 +20,108 @@ const CONFIG: ScannerConfig = {
 afterEach(() => vi.unstubAllGlobals());
 
 describe("downloadSite", () => {
+  it("archives event media and skips only video thumbnails on NeYouTube", async () => {
+    const target = CONFIG.target;
+    vi.stubGlobal("fetch", async (input: URL) => {
+      const url = input.href;
+      if (url === target)
+        return response(
+          url,
+          `
+        <script src="/app.js"></script>
+        <yt-thumbnail-view-model><div><img src="/_ne/assets/poster.jpg"></div></yt-thumbnail-view-model>
+        <img src="/_ne/api/live/youtube/vi/abc/cover.jpg">
+        <img src="/_ne/assets/avatar.jpg">
+        <video src="/background.webm"></video>
+        <audio src="/intro.ogg"></audio>
+      `,
+          "text/html",
+        );
+      if (input.pathname === "/app.js")
+        return response(
+          url,
+          'const accept=".mp4,.webm,.mov", clip="/events/demo/episode.mp4?v=123", effect="/effect.mov", sound="/chime.mp3?v=45";',
+          "text/javascript",
+        );
+      if (input.pathname.endsWith(".jpg"))
+        return response(url, "image", "image/jpeg");
+      if (input.pathname.endsWith(".ogg"))
+        return response(url, "sound", "audio/ogg");
+      if (input.pathname.endsWith(".mp3"))
+        return response(url, "sound", "application/octet-stream");
+      return response(url, "video", "video/mp4");
+    });
+    const graph = await downloadSite(
+      CONFIG,
+      projects.get("neyoutube")?.pageSource?.(),
+    );
+    const files = [...graph.resources.values()];
+    expect(
+      files.filter((r) => r.kind === "image").map((r) => r.originalPath),
+    ).toEqual(["_ne/assets/avatar.jpg"]);
+    expect(
+      files.filter((r) => r.kind === "audio").map((r) => r.originalPath),
+    ).toEqual(["intro.ogg", expect.stringMatching(/^chime\.query-\w+\.mp3$/)]);
+    expect(
+      files.filter((r) => r.kind === "video").map((r) => r.originalPath),
+    ).toEqual([
+      "background.webm",
+      expect.stringMatching(/^events\/demo\/episode\.query-\w+\.mp4$/),
+      "effect.mov",
+    ]);
+  });
+
+  it("follows only listed NeYouTube events from the home page and shares assets", async () => {
+    const target = "https://example.test/";
+    const requests: string[] = [];
+    vi.stubGlobal("fetch", async (input: URL) => {
+      requests.push(input.pathname + input.search);
+      if (input.pathname === "/events/was-here/event.js")
+        return response(
+          input.href,
+          `
+        const pages = [
+          {site:"youtube",handle:"home"},
+          {site:"youtube",handle:"Test.Channel",tab:"videos"},
+          {site:"youtube",video:"123456789ab"},
+          {site:"youtube",video:"123456789ab"},
+          {site:"youtube",handle:"../bad"},
+          {site:"twitch",handle:"other"}
+        ];
+        const trending="/feed/trending";
+      `,
+          "text/javascript",
+        );
+      if (input.pathname.endsWith(".css"))
+        return response(input.href, "", "text/css");
+      if (input.pathname.endsWith(".jpg"))
+        return response(input.href, "cover", "image/jpeg");
+      if (input.pathname.endsWith(".woff2"))
+        return response(input.href, "font", "font/woff2");
+      return response(
+        input.href,
+        '<script src="/events/was-here/event.js?v=1"></script><link rel="stylesheet" href="/events/demo/event.css"><img src="/_ne/assets/cover.jpg"><link rel="preload" href="/_ne/assets/font.woff2">',
+        "text/html",
+      );
+    });
+    const graph = await downloadSite(
+      { ...CONFIG, target },
+      projects.get("neyoutube")?.pageSource?.(),
+    );
+    expect(requests).toEqual([
+      "/",
+      "/events/was-here/event.js?v=1",
+      "/events/demo/event.css",
+      "/_ne/assets/cover.jpg",
+      "/_ne/assets/font.woff2",
+      "/@Test.Channel/videos",
+      "/feed/trending",
+      "/watch?v=123456789ab",
+    ]);
+    expect(graph.documentUrl).toBe(target);
+    expect(Object.keys(graph.pageLabels!)).toHaveLength(4);
+  });
+
   it("finds Netwitch channels, ignores external redirects and reports event changes", async () => {
     const target = "https://www.netwitch.tv/";
     const requests: string[] = [];

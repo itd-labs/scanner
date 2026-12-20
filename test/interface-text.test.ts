@@ -38,8 +38,18 @@ it("only filters embedded video content for the selected project", () => {
     window.neFresh = { "videos": { clip: {
       title: "Заголовок ролика", by: ["Автор видео"], views: { text:"150 просмотров" },
       description: \`Описание видео \${id}\`, url: "/api/video"
-    } }, title: "Главная страница" };
-    const ui = { videos: { title: "Мои видео" } };
+    } },
+      "watch": {
+        exact: "154 571 просмотр • 2 апр. 2026 г.",
+        likes: { label: 'поставить отметку "Нравится" (это видео понравилось 179 464 пользователям)' }
+      },
+      trailer: { title: "ЗАЧЕМ НАМ НОВЫЙ ЦИФРОВОЙ ЦИРК?!", views: "18 609 просмотров" },
+      header: { subscribers: { text: "650 тыс. подписчиков" }, count: { text: "457 видео" } },
+      places: { "Лучшие ролики": {} },
+      title: "Главная страница"
+    };
+    const clips = [{title: "Название из подборки", seconds: 1421, "views": "104 тыс."}];
+    const ui = [{ videos: { title: "Мои видео" }, watch: { label: "Смотреть позже" } }];
   `,
   ];
   const report = analyzeJavaScript(
@@ -47,7 +57,11 @@ it("only filters embedded video content for the selected project", () => {
     undefined,
     projects.get("neyoutube")?.isContent,
   );
-  expect(report.userVisibleStrings).toEqual(["Главная страница", "Мои видео"]);
+  expect(report.userVisibleStrings).toEqual([
+    "Главная страница",
+    "Мои видео",
+    "Смотреть позже",
+  ]);
   expect(report.endpoints).toContain("/api/video");
   expect(
     analyzeJavaScript(source, undefined, projects.get("itd")?.isContent)
