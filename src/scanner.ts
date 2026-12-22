@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+
 import { parse, serialize } from "parse5";
 import { format } from "prettier";
 
@@ -17,6 +20,7 @@ import { assignLogicalNames } from "./naming.js";
 import { relativeImport } from "./path-utils.js";
 import type {
   LogicalResource,
+  ResourceGraph,
   ScanOptions,
   ScanResult,
   ScannerConfig,
@@ -27,6 +31,42 @@ import { readPreviousManifest, writeMirror, writeSnapshot } from "./writer.js";
 const VERSION = "0.1.0";
 const NORMALIZATION_VERSION = 4;
 
+async function onlyDynamicChanges(
+  graph: ResourceGraph,
+  previous: SnapshotManifest,
+  output: string,
+  site: string,
+) {
+  const project = projects.get(site);
+  if (
+    !project ||
+    previous.resources.length !== graph.resources.size ||
+    JSON.stringify(previous.pageLabels) !== JSON.stringify(graph.pageLabels)
+  )
+    return false;
+  for (const old of previous.resources) {
+    const resource = graph.resources.get(old.sourceUrl);
+    if (!resource || resource.kind !== old.kind) return false;
+    if (resource.sha256 === old.sha256) continue;
+    if (resource.text === undefined) return false;
+    const current = project.comparisonText(resource, resource.text);
+    if (current === undefined) return false;
+    const before = await readFile(
+      join(output, "raw", resource.originalPath),
+      "utf8",
+    ).catch((error: NodeJS.ErrnoException) => {
+      if (error.code === "ENOENT") return undefined;
+      throw error;
+    });
+    if (
+      before === undefined ||
+      project.comparisonText(resource, before) !== current
+    )
+      return false;
+  }
+  return true;
+}
+
 export async function scanSite(
   config: ScannerConfig,
   options: ScanOptions,
@@ -36,28 +76,31 @@ export async function scanSite(
   if (previous && previous.target !== new URL(config.target).href) {
     throw new Error(`Snapshot in ${output} belongs to ${previous.target}`);
   }
-  const project = projects.get(options.site ?? "itd");
+  const site = options.site ?? "itd";
+  const project = projects.get(site);
   const graph = await downloadSite(config, project?.pageSource?.());
   const build = buildFingerprint(graph.resources.values());
   const fingerprint = graph.pageLabels
     ? sha256(build + JSON.stringify(graph.pageLabels))
     : build;
-  const resources = assignLogicalNames(graph, previous);
-
-  if (options.mirror) await writeMirror(resources, options.mirror);
+  if (options.mirror)
+    await writeMirror(graph.resources.values(), options.mirror);
   if (
-    previous?.buildFingerprint === fingerprint &&
+    previous &&
     previous.generator.normalizationVersion === NORMALIZATION_VERSION &&
-    previous.generator.version === VERSION
+    previous.generator.version === VERSION &&
+    (previous.buildFingerprint === fingerprint ||
+      (await onlyDynamicChanges(graph, previous, output, site)))
   ) {
     return {
       changed: false,
-      fingerprint,
-      resourceCount: resources.length,
+      fingerprint: previous.buildFingerprint,
+      resourceCount: graph.resources.size,
       output,
     };
   }
 
+  const resources = assignLogicalNames(graph, previous);
   const javascriptResources = resources.filter(
     (resource): resource is LogicalResource & { text: string } =>
       resource.kind === "javascript" && resource.text !== undefined,

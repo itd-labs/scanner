@@ -24,6 +24,88 @@ afterEach(async () => {
 });
 
 describe("scanSite", () => {
+  it("ignores Netwitch counters but archives the original page when styles change", async () => {
+    let count = 1;
+    let style = "";
+    let own = false;
+    const html = () => `<style>${style}</style><script src="/app.js"></script>
+      <p>${count}&nbsp;00${count} ${count === 1 ? "фолловер" : "фолловера"}</p>
+      <span aria-hidden="true">${count}</span><p>${count} ${count === 1 ? "зритель" : "зрителя"}</p>
+      <p data-a-target="player-seekbar-duration" data-a-value="${count}">00:00:0${count}</p>`;
+    vi.stubGlobal("fetch", async (url: URL) => {
+      const [body, type] =
+        url.pathname === "/app.js"
+          ? ["export const value = 1;", "text/javascript"]
+          : url.pathname === "/channel"
+            ? [html(), "text/html"]
+            : [
+                JSON.stringify({ channels: { channel: { own } } }),
+                "application/json",
+              ];
+      const result = new Response(body, { headers: { "content-type": type } });
+      Object.defineProperty(result, "url", { value: url.href });
+      return result;
+    });
+    const scan = () =>
+      scanSite(CONFIG, {
+        configPath: "unused.json",
+        site: "netwitch",
+        useWakaru: false,
+      });
+    const original = html();
+    const first = await scan();
+    count = 2;
+    expect(await scan()).toMatchObject({
+      changed: false,
+      fingerprint: first.fingerprint,
+    });
+    const raw = join(OUTPUT, "raw/channel");
+    expect(await readFile(raw, "utf8")).toBe(original);
+    style = ".persistent-player{visibility:hidden}";
+    expect((await scan()).changed).toBe(true);
+    expect(await readFile(raw, "utf8")).toBe(html());
+    own = true;
+    expect((await scan()).changed).toBe(true);
+  });
+
+  it("tracks NeYouTube home and reviews independently of the feed", async () => {
+    let views = 1;
+    let code = "";
+    const files: Record<string, string> = {
+      "/": '<script src="/_ne/api/live/youtube/home?js"></script><script src="/events/was-here/event.js"></script>',
+      "/events/was-here/event.js": 'const reviews = "/feed/trending";',
+      "/feed/trending": '<script src="/events/reviews/event.js"></script>',
+      "/events/reviews/event.js": 'const label = "Рецензии";',
+    };
+    vi.stubGlobal("fetch", async (url: URL) => {
+      const html = url.pathname === "/" || url.pathname === "/feed/trending";
+      const result = new Response(
+        files[url.pathname] ??
+          `window.neFresh={"page":"home","videos":{"clip":{"views":${views}}}};${code}`,
+        { headers: { "content-type": html ? "text/html" : "text/javascript" } },
+      );
+      Object.defineProperty(result, "url", { value: url.href });
+      return result;
+    });
+    const scan = () =>
+      scanSite(CONFIG, {
+        configPath: "unused.json",
+        site: "neyoutube",
+        useWakaru: false,
+      });
+    expect((await scan()).changed).toBe(true);
+    views++;
+    expect((await scan()).changed).toBe(false);
+    files["/"] += "<nav>Главная</nav>";
+    expect((await scan()).changed).toBe(true);
+    files["/feed/trending"] += "<h1>Рецензии</h1>";
+    expect((await scan()).changed).toBe(true);
+    files["/events/reviews/event.js"] += "showReviews();";
+    expect((await scan()).changed).toBe(true);
+    code = "window.render();";
+    expect((await scan()).changed).toBe(true);
+  });
+
   it("shares assets across configured pages without requesting the root", async () => {
     const requests: string[] = [];
     vi.stubGlobal("fetch", async (input: string | URL) => {

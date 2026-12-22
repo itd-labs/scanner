@@ -2,7 +2,11 @@ import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 
 import { assertSafeDirectory } from "./path-utils.js";
-import type { LogicalResource, SnapshotManifest } from "./types.js";
+import type {
+  DownloadedResource,
+  LogicalResource,
+  SnapshotManifest,
+} from "./types.js";
 
 export async function readPreviousManifest(
   output: string,
@@ -18,7 +22,7 @@ export async function readPreviousManifest(
 }
 
 export async function writeMirror(
-  resources: Iterable<LogicalResource>,
+  resources: Iterable<DownloadedResource>,
   directory: string,
 ): Promise<void> {
   const target = assertSafeDirectory(directory);

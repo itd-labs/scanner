@@ -22,6 +22,21 @@ const contentFields = new Set([
   "places",
 ]);
 
+export function stableFeed(text: string): string | undefined {
+  const json = text
+    .trim()
+    .match(/^window\.neFresh\s*=\s*(\{[\s\S]*\});?$/)?.[1];
+  if (!json) return;
+  try {
+    const data = JSON.parse(json);
+    for (const field of contentFields) delete data[field];
+    return JSON.stringify(data);
+  } catch {
+    // Only ignore pure data assignments, never additional script logic.
+    return undefined;
+  }
+}
+
 export function isVideoData(path: NodePath): boolean {
   if (path.isObjectExpression() && path.parentPath.isArrayExpression()) {
     const fields = new Set<string>();
