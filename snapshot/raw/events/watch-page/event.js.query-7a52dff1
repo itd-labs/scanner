@@ -1,0 +1,1 @@
+var t=location.hostname.includes("twitch")||location.hostname==="localhost"?"twitch":"youtube";document.documentElement.dataset.neSite=t;

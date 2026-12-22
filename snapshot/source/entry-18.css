@@ -1,0 +1,376 @@
+.ne-watch-stage > video.ne-not-here-source {
+  opacity: 0;
+}
+
+.ne-not-here-screen,
+.ne-not-here-waves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#simplebox-placeholder.ne-not-here-typed {
+  color: var(--yt-spec-text-primary, #f1f1f1);
+}
+
+.ne-not-here-full {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Before the canvas takes over, the layered clip shows its upper half: the picture, without the cut-out under it. */
+.ne-watch-stage > video.ne-not-here-layered {
+  object-fit: cover;
+  object-position: top;
+}
+
+.ne-not-here-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.15em;
+  /* Takes no room, or the letters before it would stand apart from what follows. */
+  margin: 0 -1px;
+  vertical-align: text-bottom;
+  background: currentColor;
+  animation: keyframe_1 1s steps(1) infinite;
+}
+
+.ne-not-here-caret[hidden] {
+  display: none;
+}
+
+/* Over the search input, which cannot hold an element. */
+form > .ne-not-here-caret {
+  position: absolute;
+  translate: 0 -50%;
+  color: var(--yt-spec-text-primary, #f1f1f1);
+  pointer-events: none;
+}
+
+@keyframes keyframe_1 {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* The player's "up next" card lies under the stage in the copy; over the last frame it needs its dimmed backing. */
+#movie_player[data-ne-watch] .ytp-autonav-endscreen-countdown-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgb(0 0 0 / 0.72);
+}
+
+/* A phone's player has no room for the picture: the title and the buttons stay. */
+@media (max-width: 700px) {
+  #movie_player[data-ne-watch] .ytp-autonav-endscreen-countdown-overlay {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    padding-bottom: 60px;
+  }
+
+  #movie_player[data-ne-watch] .ytp-autonav-endscreen-countdown-container {
+    height: auto;
+  }
+
+  #movie_player[data-ne-watch]
+    :is(
+      .ytp-autonav-endscreen-link-container,
+      .ytp-autonav-endscreen-video-info
+    ) {
+    margin-top: 0;
+  }
+
+  #movie_player[data-ne-watch] .ytp-autonav-endscreen-upnext-thumbnail,
+  #movie_player[data-ne-watch] .ytp-autonav-endscreen-topbar-container {
+    display: none;
+  }
+}
+
+/* One frame cut into the picture, over the canvas. */
+.ne-not-here-splice {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.ne-not-here-splice[hidden] {
+  display: none;
+}
+
+/* A count rolling like a counter: one row shows, the others wait above and below it. */
+.ne-not-here-roll {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  overflow-x: visible;
+  overflow-y: clip;
+  white-space: nowrap;
+}
+
+.ne-not-here-roll > span {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Where the row is narrower than the count, it ends in an ellipsis as YouTube's own does. */
+.ne-not-here-roll > span > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* The phone layout drops the bell button it never shows; once he has subscribed the visitor, it is the button. */
+@media (max-width: 600px) {
+  ytd-watch-metadata
+    ytd-subscribe-button-renderer[subscribed]
+    #notification-preference-button:not([invisible]) {
+    display: block !important;
+  }
+}
+
+/* A phone opens the search across the whole masthead, the way its search button does. */
+@media (max-width: 600px) {
+  ytd-masthead yt-searchbox.ne-not-here-searching {
+    display: flex !important;
+    position: fixed;
+    inset: 0 0 auto;
+    box-sizing: border-box;
+    width: 100vw;
+    height: 56px;
+    margin: 0;
+    padding: 8px 12px;
+    align-items: center;
+    z-index: 1;
+    background: var(--yt-spec-base-background, #0f0f0f);
+  }
+
+  ytd-masthead:has(yt-searchbox.ne-not-here-searching) :is(#start, #end) {
+    visibility: hidden;
+  }
+
+  yt-searchbox.ne-not-here-searching .ytSearchboxComponentInputWrapper {
+    flex: 1;
+    min-width: 0;
+  }
+
+  yt-searchbox.ne-not-here-searching .ytSearchboxComponentInputBox {
+    margin-left: 0;
+  }
+
+  yt-searchbox.ne-not-here-searching .ytSearchboxComponentSuggestionsContainer {
+    top: 52px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+    min-width: 0 !important;
+  }
+}
+
+/* Chrome's toolbar in its dark theme, as it comes down over the top of the page. */
+.ne-not-here-chrome {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2100;
+  display: flex;
+  width: 100vw;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+  height: 46px;
+  padding: 6px 8px;
+  background: #3c3c3c;
+  /* What shows above it while its spring overshoots is still the toolbar. */
+  box-shadow: 0 -60px 0 #3c3c3c;
+  color: #c7c7c7;
+  font:
+    400 14px / 20px system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  pointer-events: none;
+  user-select: none;
+}
+
+.ne-not-here-chrome[hidden] {
+  display: none;
+}
+
+.ne-not-here-chrome svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.ne-chrome-button,
+.ne-chrome-info,
+.ne-chrome-star {
+  display: grid;
+  flex: none;
+  place-items: center;
+}
+
+.ne-chrome-button {
+  width: 34px;
+  height: 34px;
+}
+
+.ne-chrome-off {
+  opacity: 0.38;
+}
+
+.ne-chrome-omnibox {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-width: 0;
+  height: 34px;
+  margin: 0 4px 0 6px;
+  border-radius: 17px;
+  background: #282828;
+}
+
+.ne-chrome-info,
+.ne-chrome-star {
+  width: 28px;
+  height: 28px;
+}
+
+.ne-chrome-info {
+  margin-left: 3px;
+}
+
+.ne-chrome-info svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ne-chrome-star {
+  margin-right: 3px;
+}
+
+.ne-chrome-address {
+  flex: 1;
+  min-width: 0;
+  margin-left: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  /* An address longer than the box fades out at its end, as Chrome's does. */
+  mask-image: linear-gradient(to left, transparent, #000 24px);
+}
+
+.ne-chrome-host {
+  color: #e3e3e3;
+}
+
+.ne-chrome-path {
+  color: #a8a8a8;
+}
+
+.ne-chrome-tabs {
+  display: none;
+}
+
+/* Chrome on a phone: a taller bar, the address in a wide pill, the tab count and the menu beside it. */
+.ne-chrome-phone {
+  height: 56px;
+  padding: 0 4px 0 8px;
+  background: #1f1f1f;
+  box-shadow: 0 -60px 0 #1f1f1f;
+  font:
+    400 16px / 22px Roboto,
+    system-ui,
+    sans-serif;
+}
+
+.ne-chrome-phone .ne-chrome-desktop,
+.ne-chrome-phone .ne-chrome-star {
+  display: none;
+}
+
+.ne-chrome-phone .ne-chrome-omnibox {
+  height: 44px;
+  margin: 0;
+  border-radius: 22px;
+  background: #303030;
+}
+
+.ne-chrome-phone .ne-chrome-info {
+  margin-left: 8px;
+}
+
+.ne-chrome-phone .ne-chrome-info svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ne-chrome-phone .ne-chrome-button {
+  width: 44px;
+  height: 48px;
+}
+
+.ne-chrome-phone .ne-chrome-tabs {
+  display: grid;
+  flex: none;
+  place-items: center;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  margin: 0 10px 0 14px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  font:
+    700 12px / 1 Roboto,
+    system-ui,
+    sans-serif;
+}
+
+/* The player as one of two: over its copy, which comes out from behind it. Both keep the round corners their frame gave. */
+.ne-not-here-halved,
+.ne-not-here-twin {
+  border-radius: 12px;
+}
+
+.ne-not-here-halved {
+  z-index: 1 !important;
+}
+
+.ne-not-here-twin {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+/* Between and around the two players the page shows, not the player's black. */
+.ne-not-here-bare,
+.ne-not-here-bare
+  :is(
+    #player-container-outer,
+    #player-container-inner,
+    #player-container,
+    ytd-player,
+    #container
+  ) {
+  background: transparent !important;
+}
+
+.ne-not-here-pit .ytp-autonav-endscreen-countdown-overlay {
+  pointer-events: none !important;
+}
+
+ytd-reel-shelf-renderer {
+  display: none !important;
+}

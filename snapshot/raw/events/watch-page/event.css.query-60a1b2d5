@@ -1,0 +1,362 @@
+/* YouTube sizes the watch page from scripts; these rules do it for any window. The captured 1440 layout stays as it is. */
+#movie_player .ytp-chrome-bottom {
+  width: auto !important;
+  right: 12px;
+}
+
+#movie_player .ytp-chapter-hover-container {
+  width: 100% !important;
+}
+
+#movie_player .ytp-left-controls {
+  flex: 1 1 auto;
+}
+
+.ne-watch-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  background: #000;
+}
+
+.ne-watch-stage > video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#movie_player[data-ne-watch] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#movie_player[data-ne-watch] :is(.ytp-cued-thumbnail-overlay, .ytp-gradient-bottom, .html5-video-container) {
+  display: none;
+}
+
+#movie_player[data-ne-watch] .ytp-chrome-bottom {
+  opacity: 1;
+  transition: opacity 250ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+#movie_player[data-ne-watch] .ytp-chrome-bottom::before {
+  content: "";
+  position: absolute;
+  inset: -48px -12px 0;
+  z-index: -1;
+  border-radius: 0 0 12px 12px;
+  background: linear-gradient(transparent, rgb(0 0 0 / 0.6));
+  pointer-events: none;
+}
+
+#movie_player[data-ne-watch][data-ne-idle] {
+  cursor: none;
+}
+
+#movie_player[data-ne-watch][data-ne-idle] .ytp-chrome-bottom {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#movie_player[data-ne-watch] .ytp-progress-bar-container {
+  cursor: pointer;
+  touch-action: none;
+}
+
+#movie_player[data-ne-watch] .ytp-play-progress {
+  background-size: 100% !important;
+}
+
+#movie_player[data-ne-watch] .ytp-scrubber-container {
+  opacity: 0;
+  transition: opacity 120ms ease-out;
+}
+
+#movie_player[data-ne-watch] .ytp-progress-bar-container:is(:hover, [data-ne-drag]) .ytp-scrubber-container {
+  opacity: 1;
+}
+
+#movie_player[data-ne-watch] .ytp-scrubber-button.ytp-hide-scrubber-button {
+  display: block;
+  transform: none;
+}
+
+#movie_player[data-ne-watch] .ytp-volume-panel {
+  transition: width 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+#movie_player[data-ne-watch] .ytp-volume-area {
+  transition: padding 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+#movie_player[data-ne-watch] .ytp-volume-area:is(:hover, [data-ne-drag]) {
+  padding-right: 16px;
+}
+
+#movie_player[data-ne-watch] .ytp-volume-area:is(:hover, [data-ne-drag]) .ytp-volume-panel {
+  width: 52px;
+}
+
+#movie_player[data-ne-watch] .ytp-time-duration,
+#movie_player[data-ne-watch] .ytp-time-current {
+  font-variant-numeric: tabular-nums;
+}
+
+#movie_player:fullscreen {
+  width: 100vw !important;
+  height: 100dvh !important;
+  border-radius: 0;
+}
+
+.ne-watch-bezel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin: -26px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.5);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ne-watch-unmute {
+  position: absolute;
+  z-index: 70;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px 0 10px;
+  border: 0;
+  border-radius: 20px;
+  background: rgb(0 0 0 / 0.6);
+  color: #fff;
+  font: 500 14px/20px Roboto, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.ne-watch-unmute[hidden] {
+  display: none;
+}
+
+.ne-watch-close {
+  position: absolute;
+  z-index: 70;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: rgb(0 0 0 / 0.6);
+  cursor: pointer;
+  transition: opacity 250ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.ne-watch-close:hover {
+  background: rgb(40 40 40 / 0.8);
+}
+
+.ne-watch-close:active {
+  scale: 0.94;
+}
+
+#movie_player[data-ne-watch][data-ne-idle] .ne-watch-close {
+  opacity: 0;
+}
+
+.ne-watch-unmute:active {
+  scale: 0.97;
+}
+
+@media (min-width: 1015px) {
+  ytd-watch-flexy #primary.ytd-watch-flexy {
+    flex: 1 1 0;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+
+  ytd-watch-flexy #secondary.ytd-watch-flexy {
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    width: calc(27.5% + 16px) !important;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+}
+
+@media (max-width: 1439px) {
+  ytd-watch-flexy #columns.ytd-watch-flexy {
+    min-width: 0 !important;
+  }
+
+  ytd-watch-flexy #primary.ytd-watch-flexy {
+    flex: 1 1 0;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+
+  ytd-watch-flexy :is(#player, #player-container-outer).ytd-watch-flexy {
+    min-width: 0 !important;
+    max-width: none !important;
+    height: auto;
+  }
+}
+
+@media (max-width: 1014px) {
+  ytd-watch-flexy #columns.ytd-watch-flexy {
+    display: block;
+  }
+
+  ytd-watch-flexy #secondary.ytd-watch-flexy {
+    padding: 0 16px;
+  }
+
+  #related .ytLockupViewModelContentImage {
+    width: 168px !important;
+    flex: none;
+  }
+}
+
+/* Every wide window keeps the proportion of the video; the captured height only suits 1440. */
+@media not all and (width: 1440px) {
+  ytd-watch-flexy #player-container-inner.ytd-watch-flexy {
+    padding-top: 56.25% !important;
+  }
+}
+
+@media (max-width: 600px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  ytd-masthead #country-code,
+  ytd-masthead #guide-button,
+  ytd-masthead ytd-topbar-menu-button-renderer {
+    display: none !important;
+  }
+
+  ytd-masthead #container.ytd-masthead {
+    padding: 0 12px;
+  }
+
+  #masthead-container.ytd-app,
+  ytd-app {
+    --ytd-masthead-height: 48px;
+    --ytd-toolbar-height: 48px;
+  }
+
+  ytd-watch-flexy #primary.ytd-watch-flexy {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  ytd-watch-flexy #player.ytd-watch-flexy,
+  ytd-watch-flexy #player #movie_player,
+  ytd-watch-flexy #player :is(#ytd-player, #container.ytd-player) {
+    border-radius: 0 !important;
+  }
+
+  ytd-watch-flexy #player.ytd-watch-flexy {
+    position: sticky;
+    z-index: 100;
+    top: var(--ytd-masthead-height);
+  }
+
+  ytd-watch-flexy #below.ytd-watch-flexy {
+    padding: 0 12px;
+  }
+
+  ytd-watch-metadata #top-row.ytd-watch-metadata {
+    margin-top: 4px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  ytd-watch-metadata :is(#owner, #actions, #actions-inner, #menu).ytd-watch-metadata {
+    min-width: 0;
+    max-width: none;
+  }
+
+  ytd-watch-metadata #owner.ytd-watch-metadata {
+    justify-content: space-between;
+    margin: 0;
+  }
+
+  ytd-watch-metadata #actions.ytd-watch-metadata {
+    justify-content: flex-start;
+    margin: 12px -12px 0;
+    padding: 0 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  ytd-watch-metadata :is(#description, #description-inner, #bottom-row).ytd-watch-metadata,
+  ytd-watch-metadata {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  ytd-watch-metadata #menu ytd-menu-renderer.ytd-watch-metadata {
+    padding-inline: 0;
+    justify-content: flex-start !important;
+    margin: 0;
+    max-width: 100%;
+  }
+
+  ytd-watch-flexy yt-horizontal-list-renderer :is(#left-arrow, #right-arrow),
+  ytd-watch-metadata #notification-preference-button {
+    display: none !important;
+  }
+
+  #movie_player .ytp-chapter-container,
+  #movie_player .ytp-fullerscreen-edu-button,
+  #movie_player .ytp-right-controls-left,
+  #movie_player .ytp-size-button,
+  #movie_player .ytp-volume-panel {
+    display: none !important;
+  }
+
+  ytd-watch-flexy #secondary.ytd-watch-flexy {
+    padding: 0 12px;
+  }
+
+  #related .ytLockupViewModelContentImage {
+    width: 160px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #movie_player[data-ne-watch] :is(.ytp-chrome-bottom, .ytp-volume-panel) {
+    transition: none;
+  }
+}
+
+/* The glow around the player is drawn by scripts, so in the copy it is only an empty layer wider than the window. */
+ytd-watch-flexy #cinematics-container,
+#movie_player[data-ne-watch] .ytp-heat-map-container {
+  display: none;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+/* YouTube's own script shows the header's backing on scroll; here nobody does. */
+ytd-masthead #background.ytd-masthead {
+  opacity: 1 !important;
+}

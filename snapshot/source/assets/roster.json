@@ -1,0 +1,1992 @@
+[
+  {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "site": "youtube",
+    "handle": "MrBeast",
+    "aliases": [
+      "мрбист",
+      "мистер бист",
+      "бист",
+      "мистербист"
+    ],
+    "character": "giant",
+    "subs": 529000000,
+    "channel": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+    "verified": true
+  },
+  {
+    "id": "a4",
+    "name": "A4",
+    "site": "youtube",
+    "handle": "A4a4a4a4",
+    "aliases": [
+      "а4",
+      "а четыре",
+      "влад а4",
+      "бумага",
+      "влад бумага"
+    ],
+    "character": "giant",
+    "subs": 93000000,
+    "channel": "UC2tsySbe9TNrI-xh2lximHA",
+    "verified": true
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "site": "youtube",
+    "handle": "YouTube",
+    "aliases": [
+      "ютуб",
+      "ютьюб",
+      "ютубчик"
+    ],
+    "character": "giant",
+    "subs": 46800000,
+    "channel": "UCBR8-60-B28hp2BmDPdntcQ",
+    "verified": true
+  },
+  {
+    "id": "glentyoutube",
+    "name": "ГЛЕНТ",
+    "site": "youtube",
+    "handle": "GLENTYOUTUBE",
+    "aliases": [
+      "глент"
+    ],
+    "character": "ram",
+    "subs": 25100000,
+    "channel": "UCBYvr4SqfGQd5fTmOXVQ4Zw",
+    "verified": true
+  },
+  {
+    "id": "slivkishow",
+    "name": "SlivkiShow",
+    "site": "youtube",
+    "handle": "SlivkiShow",
+    "aliases": [
+      "сливки",
+      "сливки шоу"
+    ],
+    "character": "calm",
+    "subs": 21700000,
+    "channel": "UCU_yU4xGT9hrVFo6euH8LLw",
+    "verified": true
+  },
+  {
+    "id": "pognalishow",
+    "name": "Дима Масленников",
+    "site": "youtube",
+    "handle": "pognalishow",
+    "aliases": [
+      "масленников",
+      "дима масленников",
+      "погнали шоу",
+      "крабсбургер"
+    ],
+    "character": "sneaky",
+    "subs": 20000000,
+    "channel": "UCwipTluVS2mjuhPtx2WU7eQ",
+    "verified": true
+  },
+  {
+    "id": "mrmarmok",
+    "name": "Marmok",
+    "site": "youtube",
+    "handle": "MrMarmok",
+    "aliases": [
+      "мармок"
+    ],
+    "character": "thrower",
+    "subs": 19500000,
+    "channel": "UCf31Gf5nCU8J6eUlr7QSU0w",
+    "verified": true
+  },
+  {
+    "id": "thebrianmaps",
+    "name": "TheBrianMaps",
+    "site": "youtube",
+    "handle": "TheBrianMaps",
+    "aliases": [
+      "брайн",
+      "брайан мапс",
+      "брайан",
+      "брайнмапс"
+    ],
+    "character": "ram",
+    "subs": 18400000,
+    "channel": "UCyJrhZm9KXrzRub3-wD2zWg",
+    "verified": true
+  },
+  {
+    "id": "compot",
+    "name": "Компот",
+    "site": "youtube",
+    "handle": "Compot",
+    "aliases": [
+      "компот"
+    ],
+    "character": "thrower",
+    "subs": 17600000,
+    "channel": "UC0cWWruNMb95iCBEOzPnjRA",
+    "verified": true
+  },
+  {
+    "id": "kuplinovplay",
+    "name": "Kuplinov ► Play",
+    "site": "youtube",
+    "handle": "kuplinovplay",
+    "aliases": [
+      "куплинов",
+      "куплинов плей",
+      "куплинов плэй"
+    ],
+    "character": "coward",
+    "subs": 17400000,
+    "channel": "UCdKuE7a2QZeHPhDntXVZ91w",
+    "verified": true
+  },
+  {
+    "id": "edisonpts",
+    "name": "EdisonPts",
+    "site": "youtube",
+    "handle": "EdisonPts",
+    "aliases": [
+      "эдисон",
+      "эдисон птс"
+    ],
+    "character": "ram",
+    "subs": 17300000,
+    "channel": "UCrpt82vHWIWZSHtNQxncPrg",
+    "verified": true
+  },
+  {
+    "id": "eeoneguy",
+    "name": "aewee",
+    "site": "youtube",
+    "handle": "EeOneGuy",
+    "aliases": [
+      "ивангай",
+      "авии",
+      "иван гай"
+    ],
+    "character": "coward",
+    "subs": 16400000,
+    "channel": "UCrFiA0hztL9e8zTi_qBuW4w",
+    "verified": true
+  },
+  {
+    "id": "vikishow",
+    "name": "Viki Show",
+    "site": "youtube",
+    "handle": "VikiShow",
+    "aliases": [
+      "вики шоу",
+      "вики"
+    ],
+    "character": "calm",
+    "subs": 13400000,
+    "channel": "UCnm_vYgguleXm0FL4F2vejg",
+    "verified": true
+  },
+  {
+    "id": "litvin-misha-11",
+    "name": "ЛИТВИН",
+    "site": "youtube",
+    "handle": "Litvin_Misha_11",
+    "aliases": [
+      "литвин",
+      "миша литвин"
+    ],
+    "character": "ram",
+    "subs": 13100000,
+    "channel": "UCy6p8krDY33mDRMt19YrlXg",
+    "verified": true
+  },
+  {
+    "id": "egorik-shkred",
+    "name": "ЕГОР ШКРЕД",
+    "site": "youtube",
+    "handle": "EGORIK.SHKRED",
+    "aliases": [
+      "егорик",
+      "егор шкред",
+      "шкред",
+      "егор"
+    ],
+    "character": "ram",
+    "subs": 13000000,
+    "channel": "UCUHQKxU-_DWsrwBxlKWgsew",
+    "verified": true
+  },
+  {
+    "id": "fixeye",
+    "name": "FixEye",
+    "site": "youtube",
+    "handle": "FixEye",
+    "aliases": [
+      "фиксай",
+      "фикс ай"
+    ],
+    "character": "sneaky",
+    "subs": 11900000,
+    "channel": "UCCiGUQiWcz3lKev49TX8-Ew",
+    "verified": true
+  },
+  {
+    "id": "vanzai",
+    "name": "vanzai",
+    "site": "youtube",
+    "handle": "vanzai",
+    "aliases": [
+      "ванзай"
+    ],
+    "character": "calm",
+    "subs": 11500000,
+    "channel": "UCw9L4gmA0nAsg6rlxBncByg",
+    "verified": true
+  },
+  {
+    "id": "windy31letsgoodplays",
+    "name": "windy31",
+    "site": "youtube",
+    "handle": "windy31LetsGoodPlays",
+    "aliases": [
+      "винди",
+      "винди31"
+    ],
+    "character": "calm",
+    "subs": 11500000,
+    "channel": "UCZUrS0zDszsXI_5ir_tI3cg",
+    "verified": true
+  },
+  {
+    "id": "wylsacom",
+    "name": "Wylsacom",
+    "site": "youtube",
+    "handle": "Wylsacom",
+    "aliases": [
+      "вилсаком",
+      "вилса",
+      "валентин"
+    ],
+    "character": "calm",
+    "subs": 11500000,
+    "channel": "UCt7sv-NKh44rHAEb-qCCxvA",
+    "verified": true
+  },
+  {
+    "id": "mrlololoshka",
+    "name": "MrLololoshka",
+    "site": "youtube",
+    "handle": "MrLololoshka",
+    "aliases": [
+      "лололошка",
+      "лолошка",
+      "лоло",
+      "роман фильченков"
+    ],
+    "character": "coward",
+    "subs": 11400000,
+    "channel": "UCAvrIl6ltV8MdJo3mV4Nl4Q",
+    "verified": true
+  },
+  {
+    "id": "adamthomasmoran",
+    "name": "AdamThomasMoran",
+    "site": "youtube",
+    "handle": "adamthomasmoran",
+    "aliases": [
+      "плюс сто пятьсот",
+      "+100500",
+      "100500",
+      "макс голополосов"
+    ],
+    "character": "thrower",
+    "subs": 10600000,
+    "channel": "UC-27_Szq7BtHDoC0R2U0zxA",
+    "verified": true
+  },
+  {
+    "id": "dakplayhd",
+    "name": "DakPlay",
+    "site": "youtube",
+    "handle": "DakplayHD",
+    "aliases": [
+      "дакплей",
+      "дак плей"
+    ],
+    "character": "sneaky",
+    "subs": 8900000,
+    "channel": "UCGu-ydjHNguhpnPZXBFRBgw",
+    "verified": true
+  },
+  {
+    "id": "domer-official",
+    "name": "Domer Grief",
+    "site": "youtube",
+    "handle": "domer.official",
+    "aliases": [
+      "домер",
+      "домер гриф"
+    ],
+    "character": "thrower",
+    "subs": 8780000,
+    "channel": "UCb5oqCZ4AfmfXbgHsfei0tQ",
+    "verified": true
+  },
+  {
+    "id": "dankar",
+    "name": "Данкар",
+    "site": "youtube",
+    "handle": "DANKAR",
+    "aliases": [
+      "данкар",
+      "дк",
+      "данек",
+      "даник"
+    ],
+    "character": "calm",
+    "subs": 8290000,
+    "channel": "UCcvSMLuj0OcAASPsTyVlzBA",
+    "verified": true
+  },
+  {
+    "id": "sndk",
+    "name": "sndk",
+    "site": "youtube",
+    "handle": "sndk",
+    "aliases": [
+      "сындук",
+      "сыендук",
+      "сндк"
+    ],
+    "character": "sneaky",
+    "subs": 8110000,
+    "channel": "UC-b89a0Fw6pNoP-g-_qLeiw",
+    "verified": true
+  },
+  {
+    "id": "toplesofficial",
+    "name": "ТОПЛЕС",
+    "site": "youtube",
+    "handle": "toplesofficial",
+    "aliases": [
+      "топлес",
+      "топлесс"
+    ],
+    "character": "calm",
+    "subs": 7770000,
+    "channel": "UC2Ru64PHqW4FxoP0xhQRvJg",
+    "verified": true
+  },
+  {
+    "id": "exileshow",
+    "name": "ExileShow",
+    "site": "youtube",
+    "handle": "ExileShow",
+    "aliases": [
+      "эксайл",
+      "эксайл шоу",
+      "экзайл"
+    ],
+    "character": "thrower",
+    "subs": 6690000,
+    "channel": "UC6JRrn_7Qe1CZBcQDMieadw",
+    "verified": true
+  },
+  {
+    "id": "zakatoon",
+    "name": "ZAKATOON",
+    "site": "youtube",
+    "handle": "ZAKATOON",
+    "aliases": [
+      "закатун"
+    ],
+    "character": "thrower",
+    "subs": 6610000,
+    "channel": "UCNVy3JfDYZ8jgsipemTMiGA",
+    "verified": true
+  },
+  {
+    "id": "utopiashow",
+    "name": "Utopia Show",
+    "site": "youtube",
+    "handle": "UtopiaShow",
+    "aliases": [
+      "утопия",
+      "утопия шоу",
+      "утопиа шоу"
+    ],
+    "character": "sneaky",
+    "subs": 6370000,
+    "channel": "UC8M5YVWQan_3Elm-URehz9w",
+    "verified": true
+  },
+  {
+    "id": "meels-play",
+    "name": "Милс PLAY",
+    "site": "youtube",
+    "handle": "meels_play",
+    "aliases": [
+      "милс",
+      "милс плей"
+    ],
+    "character": "calm",
+    "subs": 6270000,
+    "channel": "UCBIfuwYslGljdRGWSELdaUw",
+    "verified": true
+  },
+  {
+    "id": "oblomoffood",
+    "name": "oblomoff",
+    "site": "youtube",
+    "handle": "oblomoffood",
+    "aliases": [
+      "обломов",
+      "обломофф",
+      "олег обломов"
+    ],
+    "character": "giant",
+    "subs": 6050000,
+    "channel": "UC5hcH25pD-rgIlQvzErgE7A",
+    "verified": true
+  },
+  {
+    "id": "thebadcomedian",
+    "name": "BadComedian",
+    "site": "youtube",
+    "handle": "TheBadComedian",
+    "aliases": [
+      "бэдкомедиан",
+      "бэд комедиан",
+      "бедкомедиан",
+      "баженов"
+    ],
+    "character": "ram",
+    "subs": 6020000,
+    "channel": "UC6cqazSR6CnVMClY0bJI0Lg",
+    "verified": true
+  },
+  {
+    "id": "academeg",
+    "name": "AcademeG",
+    "site": "youtube",
+    "handle": "AcademeG",
+    "aliases": [
+      "академик",
+      "академег"
+    ],
+    "character": "calm",
+    "subs": 5830000,
+    "channel": "UC0lT9K8Wfuc1KPqm6YjRf1A"
+  },
+  {
+    "id": "dubrovskiy-syndicate",
+    "name": "Жекич Дубровский",
+    "site": "youtube",
+    "handle": "dubrovskiy-syndicate",
+    "aliases": [
+      "жекич",
+      "дубровский",
+      "жекич дубровский"
+    ],
+    "character": "ram",
+    "subs": 5770000,
+    "channel": "UC9XJvt8OT-9_8QHDBdqocaw",
+    "verified": true
+  },
+  {
+    "id": "valeraghosther",
+    "name": "Valera Ghosther",
+    "site": "youtube",
+    "handle": "ValeraGhosther",
+    "aliases": [
+      "валера",
+      "валера гостер",
+      "гостер"
+    ],
+    "character": "sneaky",
+    "subs": 5730000,
+    "channel": "UCRRXjDR3Fl_mQGuNw86w98A",
+    "verified": true
+  },
+  {
+    "id": "dobryak",
+    "name": "Dobryak",
+    "site": "youtube",
+    "handle": "Dobryak",
+    "aliases": [
+      "добряк"
+    ],
+    "character": "calm",
+    "subs": 5510000,
+    "channel": "UCIQ1PyEVzV2sc4CXHKH2cSg",
+    "verified": true
+  },
+  {
+    "id": "fitnessstoliarov",
+    "name": "Алексей Столяров",
+    "site": "youtube",
+    "handle": "fitnessstoliarov",
+    "aliases": [
+      "столяров",
+      "алексей столяров"
+    ],
+    "character": "thrower",
+    "subs": 5310000,
+    "channel": "UCJsOVd61dzow401WI1hR-kg",
+    "verified": true
+  },
+  {
+    "id": "warpath031",
+    "name": "TheWarpath",
+    "site": "youtube",
+    "handle": "warpath031",
+    "aliases": [
+      "варпач",
+      "варпас",
+      "варпатч"
+    ],
+    "character": "ram",
+    "subs": 4440000,
+    "channel": "UCR8qqzjkpbCdY4yx8axvHYA",
+    "verified": true
+  },
+  {
+    "id": "akstar",
+    "name": "AkStar",
+    "site": "youtube",
+    "handle": "AkStar",
+    "aliases": [
+      "акстар",
+      "ак стар"
+    ],
+    "character": "ram",
+    "subs": 4320000,
+    "channel": "UC5aNdQmTYqlSxJHS9Ld0pBw",
+    "verified": true
+  },
+  {
+    "id": "dzharakhov",
+    "name": "ДЖАРАХОВ",
+    "site": "youtube",
+    "handle": "dzharakhov",
+    "aliases": [
+      "джарахов",
+      "эльдар",
+      "эльдар джарахов"
+    ],
+    "character": "thrower",
+    "subs": 3990000,
+    "channel": "UCjDwvpIhyfBGz4bbH8bcvUg",
+    "verified": true
+  },
+  {
+    "id": "x2ded",
+    "name": "X2DED",
+    "site": "youtube",
+    "handle": "X2DED",
+    "aliases": [
+      "икс два дед",
+      "дед",
+      "х2дед"
+    ],
+    "character": "thrower",
+    "subs": 3930000,
+    "channel": "UCLNrn6a4Co8D6H7jRZtNPcA",
+    "verified": true
+  },
+  {
+    "id": "karrambaby",
+    "name": "karrambaby",
+    "site": "youtube",
+    "handle": "karrambaby",
+    "aliases": [
+      "карамбейби",
+      "карамбэйби"
+    ],
+    "character": "coward",
+    "subs": 3760000,
+    "channel": "UCGrzKEXqpIX-SCStZs77o-A",
+    "verified": true
+  },
+  {
+    "id": "twodrots",
+    "name": "2DROTS",
+    "site": "youtube",
+    "handle": "twodrots",
+    "aliases": [
+      "два дротса",
+      "дротс",
+      "2дротс",
+      "два дрота"
+    ],
+    "character": "ram",
+    "subs": 3650000,
+    "channel": "UCOIRN19VunfPaW7ZfmOKeoQ",
+    "verified": true
+  },
+  {
+    "id": "22mirby",
+    "name": "Мирби",
+    "site": "youtube",
+    "handle": "22mirby",
+    "aliases": [
+      "мирби"
+    ],
+    "character": "coward",
+    "subs": 3620000,
+    "channel": "UCkkTyNJPZ3tKbEVFY5IEOJg",
+    "verified": true
+  },
+  {
+    "id": "superstason",
+    "name": "Супер Стас",
+    "site": "youtube",
+    "handle": "superstason",
+    "aliases": [
+      "супер стас",
+      "стас",
+      "суперстас"
+    ],
+    "character": "ram",
+    "subs": 3560000,
+    "channel": "UCK0iilUPnz6LXDF6EJpzGbA",
+    "verified": true
+  },
+  {
+    "id": "unikrol",
+    "name": "Юни",
+    "site": "youtube",
+    "handle": "unikrol",
+    "aliases": [
+      "юни",
+      "кролик"
+    ],
+    "character": "coward",
+    "subs": 3420000,
+    "channel": "UCO4hWU1s0caDEscdVV0my-A",
+    "verified": true
+  },
+  {
+    "id": "qwbt",
+    "name": "Qewbite",
+    "site": "youtube",
+    "handle": "QWBT",
+    "aliases": [
+      "кьюбайт",
+      "кубайт"
+    ],
+    "character": "sneaky",
+    "subs": 3280000,
+    "channel": "UCBss5McqBPfUKk5OZES0WFA",
+    "verified": true
+  },
+  {
+    "id": "kingdm",
+    "name": "King Dm",
+    "site": "youtube",
+    "handle": "kingdm",
+    "aliases": [
+      "кинг дм",
+      "кингдм"
+    ],
+    "character": "sneaky",
+    "subs": 3090000,
+    "channel": "UCr1_S1awwC-GRsnHnr1-BCw",
+    "verified": true
+  },
+  {
+    "id": "goldenburst",
+    "name": "GoldenBurst",
+    "site": "youtube",
+    "handle": "GoldenBurst",
+    "aliases": [
+      "голден бёрст",
+      "голденбурст",
+      "голден"
+    ],
+    "character": "calm",
+    "subs": 3040000,
+    "channel": "UCZC7x1xvAQYvMQezKViOiCA",
+    "verified": true
+  },
+  {
+    "id": "germanelclassico",
+    "name": "German El Classico",
+    "site": "youtube",
+    "handle": "GermanElClassico",
+    "aliases": [
+      "герман",
+      "амкал",
+      "эль классико"
+    ],
+    "character": "ram",
+    "subs": 2750000,
+    "channel": "UCOJRJqAaearydfTvGKriCPQ",
+    "verified": true
+  },
+  {
+    "id": "55x55",
+    "name": "55x55",
+    "site": "youtube",
+    "handle": "55x55",
+    "aliases": [
+      "пятьдесят пять",
+      "55 на 55",
+      "55х55"
+    ],
+    "character": "thrower",
+    "subs": 2740000,
+    "channel": "UCBnKMiYzbE9opd0Mtg9B7Dg",
+    "verified": true
+  },
+  {
+    "id": "paradeevich",
+    "name": "парадеевич",
+    "site": "youtube",
+    "handle": "paradeevich",
+    "aliases": [
+      "парадеевич",
+      "дима парадеевич"
+    ],
+    "character": "sneaky",
+    "subs": 2740000,
+    "channel": "UC8G2LhxAOI7n_lVQDUM6FVg"
+  },
+  {
+    "id": "unoniceguy",
+    "name": "Найс",
+    "site": "youtube",
+    "handle": "unoniceguy",
+    "aliases": [
+      "найс"
+    ],
+    "character": "calm",
+    "subs": 2720000,
+    "channel": "UC8oyGrNFM1tHLux1gyDw9zg",
+    "verified": true
+  },
+  {
+    "id": "geoshow",
+    "name": "GEO",
+    "site": "youtube",
+    "handle": "GEOSHOW",
+    "aliases": [
+      "гео"
+    ],
+    "character": "calm",
+    "subs": 2660000,
+    "channel": "UCyjf5CxCNEc9ALYlalBiKDQ",
+    "verified": true
+  },
+  {
+    "id": "1mms",
+    "name": "Имморталиус",
+    "site": "youtube",
+    "handle": "1mms",
+    "aliases": [
+      "имморталиус",
+      "иммортал"
+    ],
+    "character": "ram",
+    "subs": 2440000,
+    "channel": "UCsqvKSUCfliOIG4QMjdg8pA",
+    "verified": true
+  },
+  {
+    "id": "marmazh",
+    "name": "МАРМАЖ",
+    "site": "youtube",
+    "handle": "marmazh",
+    "aliases": [
+      "мармаж"
+    ],
+    "character": "coward",
+    "subs": 2370000,
+    "channel": "UCX7j9gyhEwbRCZogvit5R5Q",
+    "verified": true
+  },
+  {
+    "id": "litvinovfit",
+    "name": "LITVINOV FIT",
+    "site": "youtube",
+    "handle": "LITVINOVFIT",
+    "aliases": [
+      "литвинов",
+      "литвинов фит"
+    ],
+    "character": "ram",
+    "subs": 2330000,
+    "channel": "UCqSX1yJPNfhEyeOA49Ezguw",
+    "verified": true
+  },
+  {
+    "id": "thestintgames",
+    "name": "Стинт",
+    "site": "youtube",
+    "handle": "TheStintGames",
+    "aliases": [
+      "стинт",
+      "стинтик"
+    ],
+    "character": "ram",
+    "subs": 2320000,
+    "channel": "UCXMTSawP2E1YcQGmMIw9WoQ",
+    "verified": true
+  },
+  {
+    "id": "maxmakesvideo",
+    "name": "Макс Брандт",
+    "site": "youtube",
+    "handle": "maxmakesvideo",
+    "aliases": [
+      "макс брандт",
+      "брандт"
+    ],
+    "character": "calm",
+    "subs": 2300000,
+    "channel": "UCxF6ylvxiQV5m-7Rawr3W7g",
+    "verified": true
+  },
+  {
+    "id": "thebox-2062",
+    "name": "Thebox",
+    "site": "youtube",
+    "handle": "thebox-2062",
+    "aliases": [
+      "зебокс",
+      "тебокс"
+    ],
+    "character": "calm",
+    "subs": 2220000,
+    "channel": "UCrcweont1enc0tC0glD5l1w",
+    "verified": true
+  },
+  {
+    "id": "amway921wot",
+    "name": "Amway921",
+    "site": "youtube",
+    "handle": "Amway921WOT",
+    "aliases": [
+      "амвэй",
+      "амвей",
+      "амвей921"
+    ],
+    "character": "ram",
+    "subs": 2020000,
+    "channel": "UCLZIN4aTXYm92c1ENyN8KmA",
+    "verified": true
+  },
+  {
+    "id": "lizzka",
+    "name": "лиззка",
+    "site": "youtube",
+    "handle": "lizzka",
+    "aliases": [
+      "лизка",
+      "лиззка"
+    ],
+    "character": "coward",
+    "subs": 2010000,
+    "channel": "UC3XGNDKlaOvXRSMY9cGt6ig",
+    "verified": true
+  },
+  {
+    "id": "soderlingoc",
+    "name": "Soderling",
+    "site": "youtube",
+    "handle": "SoderlingOC",
+    "aliases": [
+      "содерлинг"
+    ],
+    "character": "sneaky",
+    "subs": 2000000,
+    "channel": "UCYV8EwdZIIBagEZD11QtPwQ",
+    "verified": true
+  },
+  {
+    "id": "staspognali",
+    "name": "Погнали!",
+    "site": "youtube",
+    "handle": "staspognali",
+    "aliases": [
+      "погнали",
+      "стас погнали"
+    ],
+    "character": "calm",
+    "subs": 1940000,
+    "channel": "UClqc_ZRyx7vYf_zfBFXQ4Lw",
+    "verified": true
+  },
+  {
+    "id": "nazzychannel",
+    "name": "Nazzy",
+    "site": "youtube",
+    "handle": "NazzyChannel",
+    "aliases": [
+      "наззи"
+    ],
+    "character": "coward",
+    "subs": 1930000,
+    "channel": "UCQ2L7O1KDK7ze75dSe1C-yg",
+    "verified": true
+  },
+  {
+    "id": "azazinkreet",
+    "name": "Azazin Kreet",
+    "site": "youtube",
+    "handle": "AzazinKreet",
+    "aliases": [
+      "азазин",
+      "азазин крит"
+    ],
+    "character": "coward",
+    "subs": 1910000,
+    "channel": "UChQtxlW250ea-BImn9cjSJQ",
+    "verified": true
+  },
+  {
+    "id": "kotokrabs",
+    "name": "Cut The Crap",
+    "site": "youtube",
+    "handle": "kotokrabs",
+    "aliases": [
+      "кат зе крап",
+      "котокрабс"
+    ],
+    "character": "calm",
+    "subs": 1880000,
+    "channel": "UCIupfj3rki6dfjQqFKbXzMA",
+    "verified": true
+  },
+  {
+    "id": "kinokos",
+    "name": "KINOKOS",
+    "site": "youtube",
+    "handle": "KINOKOS",
+    "aliases": [
+      "кинокос"
+    ],
+    "character": "thrower",
+    "subs": 1870000,
+    "channel": "UCj2QqbeCUZ82JMk492iGUQg",
+    "verified": true
+  },
+  {
+    "id": "artpo17",
+    "name": "АртПо",
+    "site": "youtube",
+    "handle": "artpo17",
+    "aliases": [
+      "артпо"
+    ],
+    "character": "ram",
+    "subs": 1800000,
+    "channel": "UCd0AgWKPUXyCUJ8DLs6xSAw",
+    "verified": true
+  },
+  {
+    "id": "parradixplay",
+    "name": "Parradix",
+    "site": "youtube",
+    "handle": "ParradixPlay",
+    "aliases": [
+      "паррадикс",
+      "парадикс"
+    ],
+    "character": "sneaky",
+    "subs": 1750000,
+    "channel": "UCSBL8ohURyEzTjJvZq2x_AA",
+    "verified": true
+  },
+  {
+    "id": "bmchn",
+    "name": "BIOMACHINE",
+    "site": "youtube",
+    "handle": "bmchn",
+    "aliases": [
+      "биомашина",
+      "биомашин"
+    ],
+    "character": "ram",
+    "subs": 1730000,
+    "channel": "UCBSzxH1oKCe0YLurnpMJGQA",
+    "verified": true
+  },
+  {
+    "id": "kirillsarychev",
+    "name": "KIRILL SARYCHEV",
+    "site": "youtube",
+    "handle": "KIRILLSARYCHEV",
+    "aliases": [
+      "сарычев",
+      "кирилл сарычев"
+    ],
+    "character": "giant",
+    "subs": 1710000,
+    "channel": "UCvJSD-tzFTsXThxwN3-X2-g",
+    "verified": true
+  },
+  {
+    "id": "mclao",
+    "name": "MC LAO",
+    "site": "youtube",
+    "handle": "MCLAO",
+    "aliases": [
+      "мс лао",
+      "эмси лао"
+    ],
+    "character": "thrower",
+    "subs": 1710000,
+    "channel": "UCx7Y6vzM8dTD-2VkP9M-DUQ",
+    "verified": true
+  },
+  {
+    "id": "romancev768",
+    "name": "Romancev768",
+    "site": "youtube",
+    "handle": "romancev768",
+    "aliases": [
+      "романцев",
+      "романцев768"
+    ],
+    "character": "calm",
+    "subs": 1690000,
+    "channel": "UCXNUrJGI6-5hv6xcncrQq8g",
+    "verified": true
+  },
+  {
+    "id": "bulkindrive",
+    "name": "Bulkin Drive",
+    "site": "youtube",
+    "handle": "BulkinDrive",
+    "aliases": [
+      "булкин",
+      "булкин драйв"
+    ],
+    "character": "ram",
+    "subs": 1670000,
+    "channel": "UC4Nux1jbudhSm3OTnJ4gocg",
+    "verified": true
+  },
+  {
+    "id": "chuckreview",
+    "name": "Chuck Review",
+    "site": "youtube",
+    "handle": "Chuckreview",
+    "aliases": [
+      "чак",
+      "чак ревью"
+    ],
+    "character": "calm",
+    "subs": 1560000,
+    "channel": "UCoAEj6XaIzqxQ5C5OUIGcZA",
+    "verified": true
+  },
+  {
+    "id": "buldjat",
+    "name": "БУЛДЖАТь",
+    "site": "youtube",
+    "handle": "buldjat",
+    "aliases": [
+      "булджать",
+      "булджат"
+    ],
+    "character": "thrower",
+    "subs": 1530000,
+    "channel": "UCOxQWb-OuyCSZadzWqrKTCQ",
+    "verified": true
+  },
+  {
+    "id": "dalbek",
+    "name": "Dalbek",
+    "site": "youtube",
+    "handle": "Dalbek",
+    "aliases": [
+      "далбек",
+      "дальбек"
+    ],
+    "character": "sneaky",
+    "subs": 1530000,
+    "channel": "UCWtKj_hAkSwMSNxHonsYWDw",
+    "verified": true
+  },
+  {
+    "id": "happywolf",
+    "name": "Happy Wolf",
+    "site": "youtube",
+    "handle": "HappyWolf",
+    "aliases": [
+      "хэппи вулф",
+      "хеппи вульф",
+      "волк"
+    ],
+    "character": "sneaky",
+    "subs": 1500000,
+    "channel": "UCRH0ReHZQs0d50jh9VRh0CA",
+    "verified": true
+  },
+  {
+    "id": "albertt",
+    "name": "Альберт",
+    "site": "youtube",
+    "handle": "albertt",
+    "aliases": [
+      "альберт"
+    ],
+    "character": "calm",
+    "subs": 1460000,
+    "channel": "UCowTmz2yAdCa-nPZARyR83Q",
+    "verified": true
+  },
+  {
+    "id": "grillkov",
+    "name": "Грильков",
+    "site": "youtube",
+    "handle": "Grillkov",
+    "aliases": [
+      "грильков"
+    ],
+    "character": "giant",
+    "subs": 1450000,
+    "channel": "UCRQBxgGh4Rg3zduFEEd50nA",
+    "verified": true
+  },
+  {
+    "id": "reyz1chan",
+    "name": "ReyZi_Chan",
+    "site": "youtube",
+    "handle": "ReyZ1Chan",
+    "aliases": [
+      "рейзи",
+      "рейзи чан"
+    ],
+    "character": "coward",
+    "subs": 1420000,
+    "channel": "UCjNwJnl4b3KcQjCMah7Anxg",
+    "verified": true
+  },
+  {
+    "id": "smetanatv",
+    "name": "Сметана ТВ",
+    "site": "youtube",
+    "handle": "SmetanaTV",
+    "aliases": [
+      "сметана",
+      "сметана тв"
+    ],
+    "character": "thrower",
+    "subs": 1420000,
+    "channel": "UCqRwbeXjkNd2f5ExFJXAZxQ"
+  },
+  {
+    "id": "zavozin",
+    "name": "ZAVOZIN",
+    "site": "youtube",
+    "handle": "ZAVOZIN",
+    "aliases": [
+      "завозин"
+    ],
+    "character": "sneaky",
+    "subs": 1380000,
+    "channel": "UCTJNpTjhm98J3gPhlZUnMdA",
+    "verified": true
+  },
+  {
+    "id": "nowkie",
+    "name": "nowkie",
+    "site": "youtube",
+    "handle": "nowkie",
+    "aliases": [
+      "ноуки",
+      "новки"
+    ],
+    "character": "thrower",
+    "subs": 1370000,
+    "channel": "UCe3gjJcCcC1Gc60ucWX_43g",
+    "verified": true
+  },
+  {
+    "id": "scione",
+    "name": "SciOne",
+    "site": "youtube",
+    "handle": "SciOne",
+    "aliases": [
+      "сайван",
+      "сай уан"
+    ],
+    "character": "calm",
+    "subs": 1370000,
+    "channel": "UCSaVoRErW4kqKsDqExs2MXA",
+    "verified": true
+  },
+  {
+    "id": "terlk",
+    "name": "TerlKabot channel",
+    "site": "youtube",
+    "handle": "TerlK",
+    "aliases": [
+      "терлкабот",
+      "терл"
+    ],
+    "character": "sneaky",
+    "subs": 1360000,
+    "channel": "UCZnxD9WE_p6YgrjK6EKNvOg",
+    "verified": true
+  },
+  {
+    "id": "ruslanyouguy",
+    "name": "Ruslan U",
+    "site": "youtube",
+    "handle": "ruslanyouguy",
+    "aliases": [
+      "руслан",
+      "руслан ю"
+    ],
+    "character": "calm",
+    "subs": 1350000,
+    "channel": "UCluvEOV12BFag7oe86WKYUw",
+    "verified": true
+  },
+  {
+    "id": "cosmosprosto",
+    "name": "Космос Просто",
+    "site": "youtube",
+    "handle": "cosmosprosto",
+    "aliases": [
+      "космос просто",
+      "космос"
+    ],
+    "character": "calm",
+    "subs": 1130000,
+    "channel": "UCEBfCZwWKn4JzCKojL75B-Q",
+    "verified": true
+  },
+  {
+    "id": "eveliinushka",
+    "name": "Evelinushka",
+    "site": "youtube",
+    "handle": "Eveliinushka",
+    "aliases": [
+      "эвелинушка",
+      "эвелина"
+    ],
+    "character": "coward",
+    "subs": 1070000,
+    "channel": "UCgOkfjHzgwyT3xr1P9BPZbg",
+    "verified": true
+  },
+  {
+    "id": "notaspoiler",
+    "name": "НеСпойлер",
+    "site": "youtube",
+    "handle": "notaspoiler",
+    "aliases": [
+      "неспойлер",
+      "не спойлер"
+    ],
+    "character": "sneaky",
+    "subs": 1070000,
+    "channel": "UCBIcWL0XCHkpCzdyDLaDILA",
+    "verified": true
+  },
+  {
+    "id": "nerdface",
+    "name": "ЧБУ",
+    "site": "youtube",
+    "handle": "Nerdface",
+    "aliases": [
+      "чбу",
+      "грамович"
+    ],
+    "character": "calm",
+    "subs": 1040000,
+    "channel": "UCeV6mvmLCcWULUN9kkH6-CA"
+  },
+  {
+    "id": "fispeckt",
+    "name": "FISPECKT",
+    "site": "youtube",
+    "handle": "FISPECKT",
+    "aliases": [
+      "фиспект",
+      "фиспеккт"
+    ],
+    "character": "sneaky",
+    "subs": 996000,
+    "channel": "UCte_f4q6KbaibiXzJ7JwV-g",
+    "verified": true
+  },
+  {
+    "id": "leafxupx",
+    "name": "leafxup",
+    "site": "youtube",
+    "handle": "leafxupx",
+    "aliases": [
+      "лифхап",
+      "лифап"
+    ],
+    "character": "coward",
+    "subs": 906000,
+    "channel": "UCramoDJbAHDGfQ_vqqy5RdQ",
+    "verified": true
+  },
+  {
+    "id": "bettervoice",
+    "name": "Better Voice",
+    "site": "youtube",
+    "handle": "BetterVoice",
+    "aliases": [
+      "беттер войс"
+    ],
+    "character": "calm",
+    "subs": 839000,
+    "channel": "UCq3PlGB0_e6jTc9Jr2Al7LQ",
+    "verified": true
+  },
+  {
+    "id": "sugarsvyat",
+    "name": "Самый сахар",
+    "site": "youtube",
+    "handle": "sugarsvyat",
+    "aliases": [
+      "самый сахар",
+      "сахар"
+    ],
+    "character": "giant",
+    "subs": 785000,
+    "channel": "UCN04AE2yY26Rw-912kgQftA",
+    "verified": true
+  },
+  {
+    "id": "pwgood",
+    "name": "PWGood / Пугод",
+    "site": "youtube",
+    "handle": "pwgood",
+    "aliases": [
+      "пугод"
+    ],
+    "character": "sneaky",
+    "subs": 632000,
+    "channel": "UCXqrXalDkM7i44u1RY68nUA",
+    "verified": true
+  },
+  {
+    "id": "sanatash",
+    "name": "SANATASH",
+    "site": "youtube",
+    "handle": "Санаташ",
+    "aliases": [
+      "санаташ"
+    ],
+    "character": "thrower",
+    "subs": 591000,
+    "channel": "UCGSylhu8usECuEZAk14BCJQ",
+    "verified": true
+  },
+  {
+    "id": "egortarnakin",
+    "name": "Егор Тарнакин",
+    "site": "youtube",
+    "handle": "egortarnakin",
+    "aliases": [
+      "тарнакин",
+      "егор тарнакин"
+    ],
+    "character": "calm",
+    "subs": 589000,
+    "channel": "UCBzBc18Y9hYHryZBK6XfX_Q",
+    "verified": true
+  },
+  {
+    "id": "leshakomarov",
+    "name": "леша комаров",
+    "site": "youtube",
+    "handle": "leshakomarov",
+    "aliases": [
+      "леша комаров",
+      "комаров",
+      "лёша комаров"
+    ],
+    "character": "coward",
+    "subs": 562000,
+    "channel": "UCzDvdx91XraWfIxvZ6gHwew"
+  },
+  {
+    "id": "nikethehuman",
+    "name": "Хумас",
+    "site": "youtube",
+    "handle": "NikeTheHuman",
+    "aliases": [
+      "хумас"
+    ],
+    "character": "sneaky",
+    "subs": 506000,
+    "channel": "UCdga1n7C6EJfoS0lYxDpeoA",
+    "verified": true
+  },
+  {
+    "id": "pavelparmon",
+    "name": "Пармон",
+    "site": "youtube",
+    "handle": "pavelparmon",
+    "aliases": [
+      "пармон",
+      "паша пармон"
+    ],
+    "character": "thrower",
+    "subs": 490000,
+    "channel": "UC-dtPSEsiKXERU8MXH_J41g",
+    "verified": true
+  },
+  {
+    "id": "zhuban",
+    "name": "ANOIR",
+    "site": "youtube",
+    "handle": "ZHUBAN",
+    "aliases": [
+      "ануар",
+      "жубан"
+    ],
+    "character": "sneaky",
+    "subs": 485000,
+    "channel": "UCu_xBLDLb_DRMdGW8lGgQWw",
+    "verified": true
+  },
+  {
+    "id": "alumenator",
+    "name": "AlumenatoR",
+    "site": "youtube",
+    "handle": "Alumenator",
+    "aliases": [
+      "алюменатор",
+      "алюминатор"
+    ],
+    "character": "calm",
+    "subs": 472000,
+    "channel": "UCC-qCeRby7Li9eK_kSY7lNw",
+    "verified": true
+  },
+  {
+    "id": "garik-mkrtchyan",
+    "name": "Pooshka Cooking",
+    "site": "youtube",
+    "handle": "Garik_Mkrtchyan",
+    "aliases": [
+      "пушка кукинг",
+      "гарик"
+    ],
+    "character": "giant",
+    "subs": 396000,
+    "channel": "UCnzE4WHI7hQumiw0OPNNBXw",
+    "verified": true
+  },
+  {
+    "id": "shineoffofficial2",
+    "name": "Шайнов",
+    "site": "youtube",
+    "handle": "shineoffofficial2",
+    "aliases": [
+      "шайнов",
+      "шайноф"
+    ],
+    "character": "coward",
+    "subs": 386000,
+    "channel": "UCp3UWpnsl_7In6htO0ofimQ",
+    "verified": true
+  },
+  {
+    "id": "whoisscrow",
+    "name": "Crow",
+    "site": "youtube",
+    "handle": "whoisscrow",
+    "aliases": [
+      "кроу",
+      "ворона"
+    ],
+    "character": "sneaky",
+    "subs": 333000,
+    "channel": "UCSKUZGHCXnUCPISAijo0IVA",
+    "verified": true
+  },
+  {
+    "id": "w666ng",
+    "name": "ванг",
+    "site": "youtube",
+    "handle": "w666ng",
+    "aliases": [
+      "ванг"
+    ],
+    "character": "sneaky",
+    "subs": 165000,
+    "channel": "UCt3RVHAKvrOXqEpjiSQ3GWw"
+  },
+  {
+    "id": "frizya",
+    "name": "Фризя",
+    "site": "youtube",
+    "handle": "Фризяяя",
+    "aliases": [
+      "фризя"
+    ],
+    "character": "coward",
+    "subs": 164000,
+    "channel": "UC3OiRy5YNceaG77vVrfYpqQ",
+    "verified": true
+  },
+  {
+    "id": "plohoyparen11",
+    "name": "PLOHOY PAREN",
+    "site": "youtube",
+    "handle": "plohoyparen11",
+    "aliases": [
+      "плохой парень",
+      "плохойпарень"
+    ],
+    "character": "thrower",
+    "subs": 103000,
+    "channel": "UCqkFun_vTCchdrFysSeU84Q",
+    "verified": true
+  },
+  {
+    "id": "aydarchee",
+    "name": "айдарчик",
+    "site": "youtube",
+    "handle": "aydarchee",
+    "aliases": [
+      "айдар",
+      "айдарчик"
+    ],
+    "character": "coward",
+    "subs": 92100,
+    "channel": "UCgxHJOKP6H2EgvTGyBnQcSA"
+  },
+  {
+    "id": "shtozatim",
+    "name": "Што за Тим",
+    "site": "youtube",
+    "handle": "shtozatim",
+    "aliases": [
+      "што за тим",
+      "штозатим",
+      "что за тим"
+    ],
+    "character": "coward",
+    "subs": 79900,
+    "channel": "UC2_ple4WT0E2WieWmN37Vvw"
+  },
+  {
+    "id": "dkincc",
+    "name": "dkincc",
+    "site": "twitch",
+    "handle": "dkincc",
+    "aliases": [
+      "кашин",
+      "даня кашин",
+      "данила кашин",
+      "дк инк"
+    ],
+    "character": "thrower",
+    "subs": 866197
+  },
+  {
+    "id": "drakeoffc",
+    "name": "drakeoffc",
+    "site": "twitch",
+    "handle": "drakeoffc",
+    "aliases": [
+      "дрейк",
+      "дрэйк"
+    ],
+    "character": "ram",
+    "subs": 1580849
+  },
+  {
+    "id": "buster",
+    "name": "buster",
+    "site": "twitch",
+    "handle": "buster",
+    "aliases": [
+      "бустер"
+    ],
+    "character": "giant",
+    "subs": 5380173
+  },
+  {
+    "id": "deepins02",
+    "name": "deepins02",
+    "site": "twitch",
+    "handle": "deepins02",
+    "aliases": [
+      "деепинс",
+      "дипинс",
+      "дипинс02"
+    ],
+    "character": "coward",
+    "subs": 3299973
+  },
+  {
+    "id": "5opka",
+    "name": "5opka",
+    "site": "twitch",
+    "handle": "5opka",
+    "aliases": [
+      "пятёрка",
+      "пятерка",
+      "пятёрочка"
+    ],
+    "character": "calm",
+    "subs": 1072264
+  },
+  {
+    "id": "bratishkinoff",
+    "name": "bratishkinOFF",
+    "site": "twitch",
+    "handle": "bratishkinoff",
+    "aliases": [
+      "братишкин",
+      "братик",
+      "вова братишкин"
+    ],
+    "character": "ram",
+    "subs": 3839755
+  },
+  {
+    "id": "evelone2004",
+    "name": "evelone2004",
+    "site": "twitch",
+    "handle": "evelone2004",
+    "aliases": [
+      "эвелон",
+      "эвелоне"
+    ],
+    "character": "sneaky",
+    "subs": 2636018
+  },
+  {
+    "id": "zubarefff",
+    "name": "zubarefff",
+    "site": "twitch",
+    "handle": "zubarefff",
+    "aliases": [
+      "зубарев",
+      "зубарефф"
+    ],
+    "character": "coward",
+    "subs": 2656308
+  },
+  {
+    "id": "t2x2",
+    "name": "T2x2",
+    "site": "twitch",
+    "handle": "t2x2",
+    "aliases": [
+      "тэ два икс два",
+      "т2х2"
+    ],
+    "character": "ram",
+    "subs": 2443805
+  },
+  {
+    "id": "nix",
+    "name": "Nix",
+    "site": "twitch",
+    "handle": "nix",
+    "aliases": [
+      "никс"
+    ],
+    "character": "calm",
+    "subs": 1301006
+  },
+  {
+    "id": "melharucos",
+    "name": "melharucos",
+    "site": "twitch",
+    "handle": "melharucos",
+    "aliases": [
+      "мелхаруко",
+      "мелхару",
+      "мелхарукос"
+    ],
+    "character": "sneaky",
+    "subs": 477234
+  },
+  {
+    "id": "rxnexus",
+    "name": "rxnexus",
+    "site": "twitch",
+    "handle": "rxnexus",
+    "aliases": [
+      "нексус"
+    ],
+    "character": "sneaky",
+    "subs": 237996
+  },
+  {
+    "id": "mazellovvv",
+    "name": "mazellovvv",
+    "site": "twitch",
+    "handle": "mazellovvv",
+    "aliases": [
+      "мазеллов",
+      "мазелов"
+    ],
+    "character": "ram",
+    "subs": 2130222
+  },
+  {
+    "id": "strogo",
+    "name": "StRoGo",
+    "site": "twitch",
+    "handle": "strogo",
+    "aliases": [
+      "строго"
+    ],
+    "character": "calm",
+    "subs": 2300000
+  },
+  {
+    "id": "bysl4m",
+    "name": "bySL4M",
+    "site": "twitch",
+    "handle": "bysl4m",
+    "aliases": [
+      "слэм",
+      "слам",
+      "байслэм"
+    ],
+    "character": "thrower",
+    "subs": 567158
+  },
+  {
+    "id": "koreshzy",
+    "name": "koreshzy",
+    "site": "twitch",
+    "handle": "koreshzy",
+    "aliases": [
+      "кореш"
+    ],
+    "character": "ram",
+    "subs": 2400958
+  },
+  {
+    "id": "sasavot",
+    "name": "sasavot",
+    "site": "twitch",
+    "handle": "sasavot",
+    "aliases": [
+      "сасавот"
+    ],
+    "character": "coward",
+    "subs": 1900000
+  },
+  {
+    "id": "gensyxa",
+    "name": "GENSYXA",
+    "site": "twitch",
+    "handle": "gensyxa",
+    "aliases": [
+      "генсуха",
+      "генсюха"
+    ],
+    "character": "coward",
+    "subs": 2021096
+  },
+  {
+    "id": "stray228",
+    "name": "Stray228",
+    "site": "twitch",
+    "handle": "stray228",
+    "aliases": [
+      "стрей",
+      "стрэй"
+    ],
+    "character": "thrower",
+    "subs": 1800435
+  },
+  {
+    "id": "silvername",
+    "name": "SilverName",
+    "site": "twitch",
+    "handle": "silvername",
+    "aliases": [
+      "сильвер",
+      "сильвернейм"
+    ],
+    "character": "calm",
+    "subs": 939584
+  },
+  {
+    "id": "ilame",
+    "name": "iLame",
+    "site": "twitch",
+    "handle": "ilame",
+    "aliases": [
+      "айлейм"
+    ],
+    "character": "sneaky",
+    "subs": 447623
+  },
+  {
+    "id": "recrent",
+    "name": "Recrent",
+    "site": "twitch",
+    "handle": "recrent",
+    "aliases": [
+      "рекрент",
+      "рекрэнт"
+    ],
+    "character": "calm",
+    "subs": 2035017
+  },
+  {
+    "id": "olyashaa",
+    "name": "olyashaa",
+    "site": "twitch",
+    "handle": "olyashaa",
+    "aliases": [
+      "оляша",
+      "олеша"
+    ],
+    "character": "coward",
+    "subs": 717330
+  },
+  {
+    "id": "dmitry-lixxx",
+    "name": "Dmitry_Lixxx",
+    "site": "twitch",
+    "handle": "dmitry_lixxx",
+    "aliases": [
+      "лих",
+      "дмитрий лих",
+      "дима лих"
+    ],
+    "character": "ram",
+    "subs": 1936044
+  },
+  {
+    "id": "pch3lk1n",
+    "name": "PCH3LK1N",
+    "site": "twitch",
+    "handle": "pch3lk1n",
+    "aliases": [
+      "пчёлкин",
+      "пчелкин"
+    ],
+    "character": "thrower",
+    "subs": 583308
+  },
+  {
+    "id": "quickhuntik",
+    "name": "QUICKHUNTIK",
+    "site": "twitch",
+    "handle": "quickhuntik",
+    "aliases": [
+      "квикхантик",
+      "хантик"
+    ],
+    "character": "sneaky",
+    "subs": 395163
+  },
+  {
+    "id": "skywhywalker",
+    "name": "skywhywalker",
+    "site": "twitch",
+    "handle": "skywhywalker",
+    "aliases": [
+      "скайвайвокер",
+      "скай"
+    ],
+    "character": "sneaky",
+    "subs": 1436402
+  },
+  {
+    "id": "welovegames",
+    "name": "WELOVEGAMES",
+    "site": "twitch",
+    "handle": "welovegames",
+    "aliases": [
+      "велавгеймс",
+      "влг"
+    ],
+    "character": "calm",
+    "subs": 554819
+  },
+  {
+    "id": "des0ut",
+    "name": "des0ut",
+    "site": "twitch",
+    "handle": "des0ut",
+    "aliases": [
+      "десаут"
+    ],
+    "character": "sneaky",
+    "subs": 645200
+  },
+  {
+    "id": "steel",
+    "name": "steel",
+    "site": "twitch",
+    "handle": "steel",
+    "aliases": [
+      "стил"
+    ],
+    "character": "ram",
+    "subs": 851296
+  },
+  {
+    "id": "karavay46",
+    "name": "karavay46",
+    "site": "twitch",
+    "handle": "karavay46",
+    "aliases": [
+      "каравай"
+    ],
+    "character": "giant",
+    "subs": 635734
+  },
+  {
+    "id": "blackufa",
+    "name": "BlackUFA",
+    "site": "twitch",
+    "handle": "blackufa",
+    "aliases": [
+      "блэкуфа",
+      "блекуфа"
+    ],
+    "character": "calm",
+    "subs": 415025
+  },
+  {
+    "id": "usachev",
+    "name": "Руслан Усачев",
+    "site": "youtube",
+    "handle": "usachevshow",
+    "aliases": [
+      "усачев",
+      "усачёв",
+      "руслан усачев"
+    ],
+    "character": "calm",
+    "subs": 2810000,
+    "channel": "UCDaIW2zPRWhzQ9Hj7a0QP1w",
+    "verified": true
+  },
+  {
+    "id": "pushnoy",
+    "name": "Александр Пушной",
+    "site": "youtube",
+    "handle": "PushnoyRU",
+    "aliases": [
+      "пушной",
+      "саша пушной"
+    ],
+    "character": "thrower",
+    "subs": 2210000,
+    "channel": "UCHH3KHUqDJX_CoRbqLy1zNg",
+    "verified": true
+  }
+]

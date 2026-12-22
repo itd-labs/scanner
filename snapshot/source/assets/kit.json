@@ -1,0 +1,96 @@
+{
+  "bpm": 140,
+  "click": "rim.mp3",
+  "pads": [
+    {
+      "file": "kick.mp3",
+      "name": "Кик",
+      "gain": 1
+    },
+    {
+      "file": "snare.mp3",
+      "name": "Снейр",
+      "gain": 0.55
+    },
+    {
+      "file": "clap.mp3",
+      "name": "Клэп",
+      "gain": 0.5
+    },
+    {
+      "file": "hat.mp3",
+      "name": "Хэт",
+      "gain": 0.3,
+      "choke": 1
+    },
+    {
+      "file": "open-hat.mp3",
+      "name": "Опен",
+      "gain": 0.28,
+      "choke": 1
+    },
+    {
+      "file": "rim.mp3",
+      "name": "Римшот",
+      "gain": 0.4
+    },
+    {
+      "file": "conga.mp3",
+      "name": "Конга",
+      "gain": 0.4
+    },
+    {
+      "file": "crash.mp3",
+      "name": "Крэш",
+      "gain": 0.35
+    },
+    {
+      "file": "hey.mp3",
+      "name": "Хэй",
+      "gain": 0.5
+    },
+    {
+      "file": "808.mp3",
+      "name": "808",
+      "gain": 0.75,
+      "midi": 24,
+      "root": 33
+    },
+    {
+      "file": "cowbell.mp3",
+      "name": "Ковбелл",
+      "gain": 0.36,
+      "midi": 56.98,
+      "root": 57,
+      "length": 3
+    },
+    {
+      "file": "piano.mp3",
+      "name": "Рояль",
+      "gain": 0.4,
+      "midi": 72.15,
+      "root": 69
+    },
+    {
+      "file": "choir.mp3",
+      "name": "Хор",
+      "gain": 0.34,
+      "midi": 57.99,
+      "root": 57,
+      "length": 8
+    },
+    {
+      "file": "flute.mp3",
+      "name": "Флейта",
+      "gain": 0.3,
+      "midi": 75.99,
+      "root": 69,
+      "length": 4
+    },
+    {
+      "file": "flame.mp3",
+      "name": "Огнемёт",
+      "gain": 0.5
+    }
+  ]
+}

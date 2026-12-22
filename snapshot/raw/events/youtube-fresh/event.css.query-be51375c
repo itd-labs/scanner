@@ -1,0 +1,23 @@
+[data-ne-fresh-gone] {
+  display: none !important;
+}
+
+[data-ne-fresh-more="fits"] truncated-text-content {
+  mask-image: none !important;
+}
+
+[data-ne-fresh-more="fits"] .ytTruncatedTextAbsoluteButton {
+  right: unset !important;
+  left: var(--ne-more-left) !important;
+}
+
+[data-ne-fresh-more="cut"] truncated-text-content {
+  mask-image:
+    linear-gradient(to top, transparent 1lh, #000 1lh),
+    linear-gradient(to right, #000 calc(100% - var(--ne-more-width) - 70px), transparent calc(100% - var(--ne-more-width))) !important;
+}
+
+[data-ne-fresh-more="cut"] .ytTruncatedTextAbsoluteButton {
+  right: 0 !important;
+  left: auto !important;
+}
