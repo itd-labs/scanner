@@ -1,0 +1,60 @@
+# Страницы с отдельными метками
+
+- https://www.netwitch.tv/5opka · own, pyaterka-vote
+- https://www.netwitch.tv/bratishkinoff · own
+- https://www.netwitch.tv/buster · slay-parody
+- https://www.netwitch.tv/deepins02 · deepins-screamer
+- https://www.netwitch.tv/dkincc · kashin-tomatoes
+- https://www.netwitch.tv/drakeoffc · drake-maid
+- https://www.netwitch.tv/kaicenat · own
+- https://www.netwitch.tv/mazellovvv · dance-floor
+- https://www.netwitch.tv/stintik · own
+- https://www.netwitch.tv/stopb4n · dance-floor
+- https://www.netwitch.tv/twitchdev · own
+
+## Все проверенные страницы
+
+- https://www.netwitch.tv/5opka
+- https://www.netwitch.tv/apasnayaryka
+- https://www.netwitch.tv/aslanshukasha
+- https://www.netwitch.tv/aspberry
+- https://www.netwitch.tv/avice
+- https://www.netwitch.tv/betboom_dota_ru
+- https://www.netwitch.tv/blackufa
+- https://www.netwitch.tv/bratishkinoff
+- https://www.netwitch.tv/buster
+- https://www.netwitch.tv/bysl4m
+- https://www.netwitch.tv/chopperinho
+- https://www.netwitch.tv/cs2_paragon_ru
+- https://www.netwitch.tv/deadp47_
+- https://www.netwitch.tv/deepins02
+- https://www.netwitch.tv/dirtyhvh
+- https://www.netwitch.tv/dkincc
+- https://www.netwitch.tv/dmitry_lixxx
+- https://www.netwitch.tv/drakeoffc
+- https://www.netwitch.tv/guacamolemolly
+- https://www.netwitch.tv/iceicell
+- https://www.netwitch.tv/kaicenat
+- https://www.netwitch.tv/kipariss22
+- https://www.netwitch.tv/kopsteep
+- https://www.netwitch.tv/kussia88
+- https://www.netwitch.tv/leva2k
+- https://www.netwitch.tv/mazellovvv
+- https://www.netwitch.tv/misolo3
+- https://www.netwitch.tv/n_e_v_o_s
+- https://www.netwitch.tv/nix
+- https://www.netwitch.tv/pgl
+- https://www.netwitch.tv/rejiboi
+- https://www.netwitch.tv/risazatvorchestvo
+- https://www.netwitch.tv/sasavot
+- https://www.netwitch.tv/solo
+- https://www.netwitch.tv/stariy_bog
+- https://www.netwitch.tv/steel
+- https://www.netwitch.tv/stintik
+- https://www.netwitch.tv/stopb4n
+- https://www.netwitch.tv/strogo
+- https://www.netwitch.tv/taksebeyarik
+- https://www.netwitch.tv/tsar_65
+- https://www.netwitch.tv/twitchdev
+- https://www.netwitch.tv/velyalive
+- https://www.netwitch.tv/zelyaass

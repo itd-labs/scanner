@@ -1,0 +1,110 @@
+{
+  "name": "Sley",
+  "sponsor": "PunchLine",
+  "year": "2026",
+  "date": "01.12.26",
+  "ceremony": "2026-12-01T19:00:00+03:00",
+  "nominations": [
+    {
+      "id": "dipins",
+      "title": "Дипинс года",
+      "nominees": [
+        { "id": "5opka", "name": "5opka", "avatar": "avatars/5opka.jpg" },
+        { "id": "deepins02", "name": "Dipins", "avatar": "avatars/deepins02.jpg" },
+        { "id": "anarabdullaev", "name": "anarabdullaev", "avatar": "avatars/anarabdullaev.jpg" },
+        { "id": "gensyxa", "name": "Генсуха", "avatar": "avatars/gensyxa.jpg" }
+      ]
+    },
+    {
+      "id": "shorts",
+      "title": "Шортсер года",
+      "nominees": [
+        { "id": "romancev768", "name": "Романцев", "avatar": "avatars/romancev768.jpg" },
+        { "id": "glent", "name": "Глент", "avatar": "avatars/glent.jpg" },
+        { "id": "connor", "name": "Коннор", "avatar": "avatars/connor.jpg" },
+        { "id": "skibidi", "name": "skibidi", "avatar": "avatars/skibidi.jpg" }
+      ]
+    },
+    {
+      "id": "project",
+      "title": "Проект года",
+      "nominees": [
+        { "id": "pixel-battle", "name": "Пиксель батл Nowkie", "avatar": "avatars/pixel-battle.jpg" }
+      ]
+    },
+    {
+      "id": "number",
+      "title": "Число года",
+      "nominees": [
+        { "id": "67", "name": "67" },
+        { "id": "41", "name": "41" },
+        { "id": "52", "name": "52" },
+        { "id": "322", "name": "322" }
+      ]
+    },
+    {
+      "id": "irl",
+      "title": "IRLный пацан года",
+      "nominees": [
+        { "id": "leva2k", "name": "Leva2k", "avatar": "avatars/leva2k.jpg" },
+        { "id": "naumov", "name": "Николай Наумов", "avatar": "avatars/naumov.jpg" },
+        { "id": "paradeev1ch", "name": "Paradeev1ch", "avatar": "avatars/paradeev1ch.jpg" },
+        { "id": "anarabdullaev", "name": "anarabdullaev", "avatar": "avatars/anarabdullaev.jpg" }
+      ]
+    },
+    {
+      "id": "roblox",
+      "title": "Лучший Роблокс Стример",
+      "nominees": [
+        { "id": "aslanshukasha", "name": "Аслан Шукаша", "avatar": "avatars/aslanshukasha.jpg" },
+        { "id": "deepins02", "name": "Deepins02", "avatar": "avatars/deepins02.jpg" },
+        { "id": "t2x2", "name": "T2x2", "avatar": "avatars/t2x2.jpg" },
+        { "id": "svarka", "name": "SVARKA", "avatar": "avatars/svarka.jpg" }
+      ]
+    },
+    {
+      "id": "king",
+      "title": "Sley King",
+      "nominees": [
+        { "id": "5opka", "name": "5opka", "avatar": "avatars/5opka.jpg" },
+        { "id": "deepins02", "name": "Deepins02", "avatar": "avatars/deepins02.jpg" }
+      ]
+    },
+    {
+      "id": "queen",
+      "title": "Sley Queen",
+      "nominees": [
+        { "id": "lucia", "name": "Люсия GTA 6", "avatar": "avatars/lucia.jpg" },
+        { "id": "vicki", "name": "Вики GTA 6", "avatar": "avatars/vicki.jpg" },
+        { "id": "mandy", "name": "Мэнди GTA 6", "avatar": "avatars/mandy.jpg" }
+      ]
+    },
+    {
+      "id": "courier",
+      "title": "Никогданакурьеров\u00adнепиздящий года",
+      "nominees": [
+        { "id": "evelone2004", "name": "Evelone2004", "avatar": "avatars/evelone2004.jpg" }
+      ]
+    },
+    {
+      "id": "banword",
+      "title": "Банворд года",
+      "nominees": [
+        { "id": "banword-1", "name": "*******" },
+        { "id": "banword-2", "name": "***" },
+        { "id": "banword-3", "name": "*****" },
+        { "id": "banword-4", "name": "*****" }
+      ]
+    },
+    {
+      "id": "letter",
+      "title": "Буква года",
+      "nominees": [
+        { "id": "f", "name": "F" },
+        { "id": "w", "name": "W" },
+        { "id": "gg", "name": "GG" },
+        { "id": "l", "name": "L" }
+      ]
+    }
+  ]
+}
