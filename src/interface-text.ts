@@ -24,6 +24,11 @@ const shader =
   /(?:^#version\s+\d+|\bvoid\s+main\s*\(|\bgl_(?:Position|FragCoord|FragColor)\b)/;
 // Keep interpolations apart while parsing the surrounding HTML as one fragment.
 const hole = "\uFFFC";
+const diagnostics = [
+  /\b\w+\(\)|\b(?:argument (?:must be|is required|not passed|was passed|passed)|invalid (?:second )?argument|non-iterable|derived constructors|super expression)\b/iu,
+  /\boperator (?:must be preceded|can only be used inside|in an)|unknown operator:|\b(?:group context|instruction tree|match result|pattern parse|for parsing must be a string)\b/iu,
+  /\b(?:maskPattern|typeNumber|code length overflow|dup key|illegal char at)\b|illegal char\s*:|(?:set|in a) pattern:/iu,
+];
 
 function key(node: t.Node) {
   return t.isIdentifier(node)
@@ -33,8 +38,31 @@ function key(node: t.Node) {
       : "";
 }
 
-function technicalContext(path: NodePath<t.StringLiteral | t.TemplateLiteral>) {
-  const parent = path.parent;
+function technicalContext(
+  path: NodePath<t.StringLiteral | t.TemplateLiteral>,
+  text: string,
+) {
+  let expression: NodePath = path;
+  while (expression.parentPath?.isBinaryExpression({ operator: "+" }))
+    expression = expression.parentPath;
+  if (
+    expression.parentPath?.isMemberExpression() &&
+    key(expression.parentPath.node.property) === "concat" &&
+    expression.parentPath.parentPath?.isCallExpression()
+  )
+    expression = expression.parentPath.parentPath;
+  const parent = expression.parent;
+  const callee =
+    (t.isNewExpression(parent) || t.isCallExpression(parent)) &&
+    t.isIdentifier(parent.callee)
+      ? parent.callee.name
+      : "";
+  if (callee === "RegExp") return true;
+  if (
+    t.isThrowStatement(parent) ||
+    /^(?:Type|Range|Reference|Syntax)?Error$/.test(callee)
+  )
+    return diagnostics.some((pattern) => pattern.test(text));
   if (t.isCallExpression(parent) && t.isMemberExpression(parent.callee)) {
     const method = key(parent.callee.property);
     if (
@@ -55,8 +83,13 @@ function technicalContext(path: NodePath<t.StringLiteral | t.TemplateLiteral>) {
 }
 
 function addText(value: string, result: Set<string>) {
-  const text = value.trim();
+  const text = value.trim().replaceAll(hole, "{…}");
+  if (text.length > 500 && value.includes(hole)) {
+    for (const part of value.split(hole)) addText(part, result);
+    return;
+  }
   if (text.length < 3 || text.length > 500 || !words.test(text)) return;
+  if (text === "[native code]" || /^\^?\(\?:.*\|.*\)\$?$/su.test(text)) return;
   // Keyboard layout maps contain the entire alphabet in a single string.
   if (/^[а-яё]{33}$/iu.test(text) && new Set(text.toLowerCase()).size === 33)
     return;
@@ -67,7 +100,7 @@ function addText(value: string, result: Set<string>) {
     )
   )
     return;
-  if (/^[.#][\w-]+\s+[\w.#\[]/u.test(text)) return;
+  if (/^(?:\{…\}\s+)?[.#][\w-]+\s+[\w.#\[]/u.test(text)) return;
   if (/^(?:,\s*)?[a-z][\w-]*-[\w-]+\s+(?:[#.]|[\w-]+[-\[:.])/u.test(text))
     return;
   if (/^(?:bold\s+|\d{3}\s+)?\d+px\s+[A-Za-z]/u.test(text)) return;
@@ -77,12 +110,11 @@ function addText(value: string, result: Set<string>) {
 function collectHtml(html: string, result: Set<string>) {
   function visit(node: DefaultTreeAdapterMap["childNode"]) {
     if ("value" in node) {
-      for (const part of node.value.split(hole)) addText(part, result);
+      addText(node.value, result);
     } else if ("tagName" in node) {
       if (["style", "script", "svg", "template"].includes(node.tagName)) return;
       for (const attr of node.attrs)
-        if (textAttributes.has(attr.name) && !attr.value.includes(hole))
-          addText(attr.value, result);
+        if (textAttributes.has(attr.name)) addText(attr.value, result);
       node.childNodes.forEach(visit);
     }
   }
@@ -103,10 +135,10 @@ export function collectInterfaceText(
   if (
     shader.test(text) ||
     (!html && !words.test(text)) ||
-    technicalContext(path) ||
+    technicalContext(path, text) ||
     (isContent && path.findParent(isContent))
   )
     return;
   if (html) collectHtml(text, result);
-  else for (const part of parts) addText(part, result);
+  else addText(text, result);
 }

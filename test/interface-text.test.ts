@@ -6,7 +6,7 @@ it("extracts text and accessible labels from HTML templates without including co
   const report = analyzeJavaScript([
     `
     const html = \`<div class="page header"><span>Топ</span><button aria-label="Поиск">Открыть \${item}</button>
-      <input placeholder="Имя пользователя" title="Введите имя">
+      <input placeholder="Имя пользователя" title="Введите имя для \${item}">
       <svg><title>Служебное название</title></svg><style>body { font: bold 14px Arial }</style></div>\`;
     const selector = '#guide ytd-guide-entry-renderer a#endpoint[title="';
     const extra = ", ytd-watch-metadata #title yt-formatted-string";
@@ -24,12 +24,49 @@ it("extracts text and accessible labels from HTML templates without including co
     [
       "Топ",
       "Поиск",
-      "Открыть",
+      "Открыть {…}",
       "Имя пользователя",
-      "Введите имя",
+      "Введите имя для {…}",
       "Показать ещё",
     ].sort((a, b) => a.localeCompare(b, "ru")),
   );
+});
+
+it("keeps readable errors and nomination prompts while excluding library diagnostics", () => {
+  const report = analyzeJavaScript([
+    `
+    const prompt = \`Номинация «\${name}». Найдите канал по названию, @нику или ссылке.\`;
+    const extension = "(?:ext|доб|anexo)";
+    const native = "[native code]";
+    const regex = new RegExp("native code");
+    throw new Error('")" operator must be preceded by "(?:" operator');
+    throw Error('"|" operator can only be used inside "or" groups');
+    throw new Error('"branches" not found in an "or" group context');
+    throw new TypeError('"formatRFC3966()" expects "number" to be in E.164 format.');
+    throw new Error("[libphonenumber-js] \`metadata\` argument not passed");
+    throw new TypeError("\`nationalNumber\` argument must be a string");
+    throw new Error("Не удалось отправить код");
+    throw new Error("Your operator can help");
+    throw new Error("Audio metadata failed");
+    const label = "Введите номер в формате E.164";
+    `,
+  ]);
+  expect(report.userVisibleStrings).toEqual(
+    [
+      "Номинация «{…}». Найдите канал по названию, @нику или ссылке.",
+      "Не удалось отправить код",
+      "Your operator can help",
+      "Audio metadata failed",
+      "Введите номер в формате E.164",
+    ].sort((a, b) => a.localeCompare(b, "ru")),
+  );
+});
+
+it("preserves short labels inside templates longer than the text limit", () => {
+  const report = analyzeJavaScript([
+    "const label = `" + "я".repeat(500) + "${item}Подробнее о голосовании`;",
+  ]);
+  expect(report.userVisibleStrings).toContain("Подробнее о голосовании");
 });
 
 it("only filters embedded video content for the selected project", () => {
