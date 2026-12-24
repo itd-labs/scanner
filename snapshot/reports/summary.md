@@ -1,8 +1,8 @@
 # Netwitch frontend snapshot
 
-- Build fingerprint: `aaf6ff39bbc3a552d7cf87075b830e34692468ee3842974f97c5b1d89435dd73`
+- Build fingerprint: `fce7d1efebb58f0e58075eb060b6832f06a03111349c393771b878974e81ca58`
 - Resources: 398
-- Downloaded bytes: 38166098
+- Downloaded bytes: 38167528
 - Sentry releases: none
 
 ## Routes
