@@ -374,7 +374,7 @@
     ]
   },
   "documentUrl": "https://www.netwitch.tv/5opka",
-  "buildFingerprint": "9abcf0149c054916f583511ea20c33255e256db34025a81c595f5457c4ab0b65",
+  "buildFingerprint": "aaf6ff39bbc3a552d7cf87075b830e34692468ee3842974f97c5b1d89435dd73",
   "entrypoints": [
     "entry.js",
     "entry-2.js",
@@ -16300,9 +16300,9 @@
       "logicalPath": "site/apasnayaryka.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128666,
-      "sha256": "1a7372d4042131159e7e1dfd7feea4c4bed97b9950d2b1e439e4d2fd738d8810",
-      "shapeHash": "fbca1bb56642fa3c428bf3a1edf5d756b27f0ec08b7866e377002314aeac701c",
+      "bytes": 128662,
+      "sha256": "ceb8fe57c775fa8ff042927714699984b08ce0328c5c2ea06bb69ea64e7ce027",
+      "shapeHash": "470a6f9427cb0bd15e63c19687833d7c9d96013e6ae4c68a75d21cb8f7c67e82",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16337,7 +16337,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"1a7372d4042131159e7e1dfd-gzip\""
+      "etag": "\"ceb8fe57c775fa8ff0429277-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/aslanshukasha",
@@ -16345,9 +16345,9 @@
       "logicalPath": "site/aslanshukasha.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 129249,
-      "sha256": "46da56c488c459f45ae3d017967af16fd9c97f342858c94ca29ea5a3b72c372b",
-      "shapeHash": "613a0f63bb01be49c769f2ba722daf6853ff2ede622e5ed1b54d89e4eadf77ff",
+      "bytes": 129247,
+      "sha256": "fdb3c6aa7a04c4c4268bc0c2f3d315c6ffa9cf029a1974864f6f5e465bb88c7d",
+      "shapeHash": "0f264559ce6fa35abae553da6a5226e469b209570d8dfb924ce63863b1736420",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16382,7 +16382,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"46da56c488c459f45ae3d017-gzip\""
+      "etag": "\"fdb3c6aa7a04c4c4268bc0c2-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/aspberry",
@@ -16435,9 +16435,9 @@
       "logicalPath": "site/avice.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128562,
-      "sha256": "d5aecc53cdee5ca6753686703e0251daad34858b45e39fdb49c8c30c0e071d49",
-      "shapeHash": "e021c7364dd26e0acab5190cf1c2d61a549c2cd518dcb536fec09a90ced6da7b",
+      "bytes": 128560,
+      "sha256": "6b01d32f3ba75a806a6012fd89db69840da158dec6f7409d122a6c24c3d8ba49",
+      "shapeHash": "d9279b0a78cc61c713819729e8e3536a12ed9ae8800ef45054c32427fda9ad26",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16472,7 +16472,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"d5aecc53cdee5ca675368670-gzip\""
+      "etag": "\"6b01d32f3ba75a806a6012fd-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/betboom_dota_ru",
@@ -16480,9 +16480,9 @@
       "logicalPath": "site/betboom_dota_ru.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 129485,
-      "sha256": "38e843738bf0f2dcb452d2efc9b34816d9c76ddb7fb48b93d35a99011f36ff4d",
-      "shapeHash": "a42f1cecea6c6ebd76d6316e7530ded11005c41af27dbd03ce0ed0b2e82143b6",
+      "bytes": 129487,
+      "sha256": "ef67226d00ff706b20b8675c5a700c031368a3afc1dbf460c40c127f430e058e",
+      "shapeHash": "6013968722593e7af783c5f3c030e99a8b5c76fbb3d64c31f4088bcc96134444",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16517,7 +16517,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"38e843738bf0f2dcb452d2ef-gzip\""
+      "etag": "\"ef67226d00ff706b20b8675c-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/blackufa",
@@ -16525,9 +16525,9 @@
       "logicalPath": "site/blackufa.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128555,
-      "sha256": "3b8a9648d672a3068a4a640b42369cd2906d7f554ca60333827b7bd25e4d5ba7",
-      "shapeHash": "c0478ae6dabf204719210d0493d4aafa529556bf072681f19d266642aa808aeb",
+      "bytes": 128553,
+      "sha256": "e9fb61ab79cb74639c5d60aa3f686e6e40d189be38de00e99123c4e4f42f9256",
+      "shapeHash": "eaee7986144f09be9bf4a9bf57cbea662d1c1ee8e7ff7fca1e58051c6041c88e",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16562,7 +16562,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"3b8a9648d672a3068a4a640b-gzip\""
+      "etag": "\"e9fb61ab79cb74639c5d60aa-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/bratishkinoff",
@@ -16571,8 +16571,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128820,
-      "sha256": "77edea4fea20b9f815945e9740e2df1bdbb0cc70920d8c30a0f0376bfa625c2c",
-      "shapeHash": "1bc133ae6a31182f2882c2fb7ed1e0e69676aa2448cc808895db898631e2e3e8",
+      "sha256": "1b27a2ef79f3e5bc65c3dd5f4662f0e1b66385e46146d4de32379e3c515cb287",
+      "shapeHash": "934b7941a5268b088dee2fc4f2fc988fa7647246145866fd98f8d7ad56e1fe43",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16607,7 +16607,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"77edea4fea20b9f815945e97-gzip\""
+      "etag": "\"1b27a2ef79f3e5bc65c3dd5f-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/buster",
@@ -16660,9 +16660,9 @@
       "logicalPath": "site/bysl4m.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128297,
-      "sha256": "88e550ac183479d5e1dcd6ed47d57f21266dfab3e04c2c042c07116b154507d5",
-      "shapeHash": "08664150d0082c7b9faaa7e816b47e8353c29a735d2d3674294c390a74a8bdeb",
+      "bytes": 128295,
+      "sha256": "81cea6745e99e6fad8a5ffe291797660d2140958009ebc07816deabbf15f7f9a",
+      "shapeHash": "3d88af1d6809961f3797a45cf6e3a5853efd8102e91fdf9971523ebc052e1688",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16697,7 +16697,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"88e550ac183479d5e1dcd6ed-gzip\""
+      "etag": "\"81cea6745e99e6fad8a5ffe2-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/chopperinho",
@@ -16705,9 +16705,9 @@
       "logicalPath": "site/chopperinho.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128901,
-      "sha256": "13cad48d9737514a1d48974544b847b1b88351c5dd36baa783ed2f5eee75a6ca",
-      "shapeHash": "ad393ae2572a70fe3673ee8cc78a51af75622a11e8dd351a6a3e453849d3ba63",
+      "bytes": 128898,
+      "sha256": "eadd27488b1601ee76854d7c0a9899059e836b153de7bc06bbd54f3916b21c92",
+      "shapeHash": "69f5cc15c7dded8711213714d9189e65a0c374b840ec90bcb4a997462fff2568",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16742,7 +16742,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"13cad48d9737514a1d489745-gzip\""
+      "etag": "\"eadd27488b1601ee76854d7c-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/cs2_paragon_ru",
@@ -16751,7 +16751,7 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 129084,
-      "sha256": "5def239177613b6cef1e19ce4d31dd7e8645a07db3ea37e1992e81529e1448dd",
+      "sha256": "bb07f1799d6a113c7f6300d07b4e6547cd835eb2eafc110e6328ba0c2314e188",
       "shapeHash": "9744fdd717e17ef8f06c987d422678679b010a177677a8646e367952a9f552b5",
       "minhash": [
         "0002169e",
@@ -16787,7 +16787,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"5def239177613b6cef1e19ce-gzip\""
+      "etag": "\"bb07f1799d6a113c7f6300d0-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/deadp47_",
@@ -16795,9 +16795,9 @@
       "logicalPath": "site/deadp47_.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128467,
-      "sha256": "a69ee935b68953831c55cdec2468b548d6de034463326b6f2c4c334336f9f8c8",
-      "shapeHash": "249c697b57eaa05ccf22bb2047e242d364e042a3c299dde9b76abc70eb6615ed",
+      "bytes": 128463,
+      "sha256": "e4d2f226dab741734a1fe7cad945093119abf357f5bcace7ec627755a9b84c2a",
+      "shapeHash": "fb85e61b38debe3bff5a7dca15179b2a83014ed0885a5499591f2199a41dca82",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -16832,7 +16832,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"a69ee935b68953831c55cdec-gzip\""
+      "etag": "\"e4d2f226dab741734a1fe7ca-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/deepins02",
@@ -16886,7 +16886,7 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128783,
-      "sha256": "9bcd6249ddc492eba64cdfc3089dd5ba0ea23bc37d0a20ee02488e079f8fb96a",
+      "sha256": "0c7e2e2510af4758acd666e3a89e744f94693b8eab4e390663f08ef90fb26104",
       "shapeHash": "1decbf9c605c30a4e4a1aa210b770d9122ff0f986e2a894777129c61df344bdb",
       "minhash": [
         "0002169e",
@@ -16922,7 +16922,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"9bcd6249ddc492eba64cdfc3-gzip\""
+      "etag": "\"0c7e2e2510af4758acd666e3-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/dkincc",
@@ -16975,9 +16975,9 @@
       "logicalPath": "site/dmitry_lixxx.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128933,
-      "sha256": "2523eec983cff46ac0472484b57c841cb2d980d35255df7d33131ce7eb0003bf",
-      "shapeHash": "6984e223587fd295d421dc65ad1c8ae5f47219eee63ff36fb97c62d73e970c8c",
+      "bytes": 128931,
+      "sha256": "078b80ecc41b23e3ed874dfcca0e88d950e6f7a86f1c0c8f21c1aa2374f81e55",
+      "shapeHash": "3cd47ca68e845a15881702344fb86188a86ee844e7058e5d0795de8230f67b33",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17012,7 +17012,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"2523eec983cff46ac0472484-gzip\""
+      "etag": "\"078b80ecc41b23e3ed874dfc-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/drakeoffc",
@@ -17065,9 +17065,9 @@
       "logicalPath": "site/guacamolemolly.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 129113,
-      "sha256": "6cda576a4190c3f9a573eb395b1e7421614cd7a4aed51299351b3c801840cc38",
-      "shapeHash": "81520818ba364c3fc8f090a1e12f1bb84fa21057f3d174550db99ab4c5e34ea4",
+      "bytes": 129117,
+      "sha256": "2fc0c7b540fc706d1230d070144eba2a2d24f400bae853ced2f60d927217a02e",
+      "shapeHash": "f6f7636cb714f9252f6288595a243a6335c8879337a2f15473f98d3dd27ff6e9",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17102,7 +17102,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"6cda576a4190c3f9a573eb39-gzip\""
+      "etag": "\"2fc0c7b540fc706d1230d070-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/iceicell",
@@ -17110,9 +17110,9 @@
       "logicalPath": "site/iceicell.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128697,
-      "sha256": "dd75efeba7df33bcf7c955d716226dcc4005d9f682a755cfd54d669b223d421d",
-      "shapeHash": "085fd6a211dcc5816b07c450b07e083ab158ef757ffba133b329a28a8c915765",
+      "bytes": 128695,
+      "sha256": "e6dce1abd712856ab1faa3766c792530e86eeaf7d58e4072ab05ef0b55b3b89c",
+      "shapeHash": "51f1ba93c817210b5378461e7a8d0867e216975fe276638807118c7b01ef801f",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17147,7 +17147,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"dd75efeba7df33bcf7c955d7-gzip\""
+      "etag": "\"e6dce1abd712856ab1faa376-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/kaicenat",
@@ -17156,8 +17156,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128388,
-      "sha256": "57ea42f3db2c043380489260185e57f53726e42d5e1aff3f2d5419cfe7992fbe",
-      "shapeHash": "fbfd0ade2b07556ed83e52f4be050316370ac5e0c204428dc1fe3f2ba2966f3e",
+      "sha256": "a76dd8745a1e4d4f5415157c44c855385b433a427e6979e40e5083f48215b85e",
+      "shapeHash": "da1198ee17e3873852412f6edeeef59ac688e0e24ef3277ff918e533ef3f1e23",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17192,7 +17192,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"57ea42f3db2c043380489260-gzip\""
+      "etag": "\"a76dd8745a1e4d4f5415157c-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/kipariss22",
@@ -17201,7 +17201,7 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 129635,
-      "sha256": "e3311e01817c0a73fe1e6a1736087a9bb8b08b67c5b9fe48eb7fbd90a7654009",
+      "sha256": "e9230538910a859d95658301720659046ed4fbd92e1f791ccbe9dedf38c72d51",
       "shapeHash": "0ba429cf2d1f5c9c7b4dbeeeca19d5ad96a56ebd84771ee53886982ad9d8dd9b",
       "minhash": [
         "0002169e",
@@ -17237,7 +17237,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"e3311e01817c0a73fe1e6a17-gzip\""
+      "etag": "\"e9230538910a859d95658301-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/kopsteep",
@@ -17246,8 +17246,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128925,
-      "sha256": "ab2ab84635926f35b9c51781fd359f56bc9234c2584e2a0521c72cb2d2881f44",
-      "shapeHash": "5cf58a064e4200b084b82e192729740bbc910504f93234947c253bcbec4b50e2",
+      "sha256": "55753c88428c4d42e51afc4324d66e8a55577af83343373b0d039c3fc9eb5336",
+      "shapeHash": "42ddc46c93a91d9b6eef5453c9f961edcc5c98da4e61696f671adbaa3581cbff",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17282,7 +17282,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"ab2ab84635926f35b9c51781-gzip\""
+      "etag": "\"55753c88428c4d42e51afc43-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/kussia88",
@@ -17291,7 +17291,7 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128842,
-      "sha256": "1d5666c91f799fedb0aae3f8b5fc236cca133d778bf4c6b72cd8e4a5a1339e85",
+      "sha256": "eee62b0355e74b7182bedd52858e092e30da8d1c9fb8efa05ec1c7b0a5582660",
       "shapeHash": "d0e7782401fec9720504d042e570c25bd53f07ca68fcdd733cc96885f0b0912d",
       "minhash": [
         "0002169e",
@@ -17327,7 +17327,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"1d5666c91f799fedb0aae3f8-gzip\""
+      "etag": "\"eee62b0355e74b7182bedd52-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/leva2k",
@@ -17336,8 +17336,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128602,
-      "sha256": "5b03fe6b582220819371dbeed2f56655447eee7727477feb00fec42d71c8ee27",
-      "shapeHash": "a93b642f5fe7980b9db75ec2fc35cc4643d917d1de3b8c71c0039c192df8271b",
+      "sha256": "02fadbde62a0fb6e672d270cfa909e81a2d195a53b8eaed2a2bfc35d0a4f6713",
+      "shapeHash": "d926e39af28e1b92fd1c1aa7a1f2e4c770a81eb3142a73e89ffcbf14bf2c9f98",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17372,7 +17372,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"5b03fe6b582220819371dbee-gzip\""
+      "etag": "\"02fadbde62a0fb6e672d270c-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/mazellovvv",
@@ -17425,9 +17425,9 @@
       "logicalPath": "site/misolo3.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 127149,
-      "sha256": "16389f43e67d34f7505adccdcf4bd4b81df4ce8d55d01b13661007e47fab1b58",
-      "shapeHash": "58d29a7b4ce63269210ffeeaf86bd29af7b9e70c689c99681a07a1c11b3c4df1",
+      "bytes": 127147,
+      "sha256": "98ca07bfa1da87e9a378e9711016ebcc7362dcab653f66fe1aadbd62e192a8cb",
+      "shapeHash": "585084643a4359d1c4c7d79c268dcb7e9a694ec57ec551d782d101182ad43220",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17462,7 +17462,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"16389f43e67d34f7505adccd-gzip\""
+      "etag": "\"98ca07bfa1da87e9a378e971-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/n_e_v_o_s",
@@ -17471,8 +17471,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128881,
-      "sha256": "986a9b347897584674fbc9a69ae5d766a86c134c912d1c92f3bc79856949cb88",
-      "shapeHash": "befa9ec8c1ec3a5666a8597c10f8769d5532c02f6d4dbba2086cc09f07aa8405",
+      "sha256": "8608e53cb75a98163a7d7d22a2275db538fcea728bbb7c3174dc6eed391f9fb7",
+      "shapeHash": "032873b7dfe46837cff9fd59e55cb598721b2b553d41f03b342d4f5804b5de15",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17507,7 +17507,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"986a9b347897584674fbc9a6-gzip\""
+      "etag": "\"8608e53cb75a98163a7d7d22-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/nix",
@@ -17516,8 +17516,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128512,
-      "sha256": "3027cadef50824defb126915218b00cbfbefb98e2ae999d077b5d3a9a5794a87",
-      "shapeHash": "3572810a57449f0b39731e20f5eaac13afdcdd67c1e3230fe05e2ea0fe7e8abe",
+      "sha256": "5871b5e273f1b3901b0acb30ac427acd8603a558b83e603b435b099d4a4a2836",
+      "shapeHash": "996a6901099a9c5a4950bca8f693c08e374074a6bb22a598da2fad2d18d6afbe",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17552,7 +17552,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"3027cadef50824defb126915-gzip\""
+      "etag": "\"5871b5e273f1b3901b0acb30-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/pgl",
@@ -17561,7 +17561,7 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128209,
-      "sha256": "9dbd99c3cf0fe82c3bd42086b227410f60d32840fd12947fb00def4391c4891c",
+      "sha256": "c8724f6734c87952446e994e65997ba90439b2c18474dad9b562ce2cc3adc33a",
       "shapeHash": "9f7965ab4c851e052b04bb7b90d8d3444ff99d95508f11b809c46a57d6a7199c",
       "minhash": [
         "0000e4e2",
@@ -17597,7 +17597,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"9dbd99c3cf0fe82c3bd42086-gzip\""
+      "etag": "\"c8724f6734c87952446e994e-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/rejiboi",
@@ -17606,8 +17606,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128506,
-      "sha256": "3f66d4f710dc0993ec82ef33bcf98514832350b8acfa3ffab8568805de231ee9",
-      "shapeHash": "f63ebfe99687fd530fef150c85f2b711c27484e979cfd5e07e7b1f885309fea9",
+      "sha256": "81e83c37cccf4e06bb37320d54cbcec31c92d24125a79da0abfccb6feb321b15",
+      "shapeHash": "b02a30a0eaa5306c550cf1f466cbea65901e22df989b41044353f5bfd96a8520",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17642,7 +17642,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"3f66d4f710dc0993ec82ef33-gzip\""
+      "etag": "\"81e83c37cccf4e06bb37320d-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/risazatvorchestvo",
@@ -17650,9 +17650,9 @@
       "logicalPath": "site/risazatvorchestvo.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 129033,
-      "sha256": "ad5d4bfbb4f5fda3388b359c7fff960734150740a026472eff8b7a6eece3d3ba",
-      "shapeHash": "634965d2ebd4fcaacbdd5aaab70d84a7e139c2354e50bdf0f8262fd2abab562e",
+      "bytes": 129037,
+      "sha256": "f11b6c40bf0c49c9b5c05a26a07eaefc11cdedb6e94a654a1cebed633a6c1c9f",
+      "shapeHash": "5913b8200da98c5d8bbdc6eb7ddc20897cee47dd7815a3d911c3b364046bac88",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17687,7 +17687,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"ad5d4bfbb4f5fda3388b359c-gzip\""
+      "etag": "\"f11b6c40bf0c49c9b5c05a26-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/sasavot",
@@ -17695,9 +17695,9 @@
       "logicalPath": "site/sasavot.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 129331,
-      "sha256": "ee0ae3952bd40615fec1ab6b73813bc68594d73174f660cae0238091b5a0b094",
-      "shapeHash": "52d324760915c55513f407d70305fb63d159a376608134ed3b5bc92f2f3fde39",
+      "bytes": 129330,
+      "sha256": "b57ba4ea1f3b825fdbcffa07935350aadf1c5ab58ca53e2dc920c9bdfa39d0ce",
+      "shapeHash": "493920ed9b7cde92d6083b28a5d04f3a856fdbc1f7d33b719156e8bc3310c1fd",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17732,7 +17732,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"ee0ae3952bd40615fec1ab6b-gzip\""
+      "etag": "\"b57ba4ea1f3b825fdbcffa07-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/solo",
@@ -17740,9 +17740,9 @@
       "logicalPath": "site/solo.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128531,
-      "sha256": "021c1b89c8ce35310fe2051b18fc802e7a421b8605bd0f0749e7b1ee0a2f845a",
-      "shapeHash": "91cb5a668a7b72cc44a85bc6bf11965b1cac1acb0c99ef7971318c217aadbf52",
+      "bytes": 128532,
+      "sha256": "175da180ac0aa326e470fd64876cc2ec516d925aa31e45142c118814bffe8b0f",
+      "shapeHash": "9ea2de3f4dec7497e072c6c16684f932100f8b24764da75bb4c8d2c4ff52f3c9",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17777,7 +17777,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"021c1b89c8ce35310fe2051b-gzip\""
+      "etag": "\"175da180ac0aa326e470fd64-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/stariy_bog",
@@ -17786,8 +17786,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128530,
-      "sha256": "a7a286d042bed49d92626e097ad85e671422ffc6dc13c0493d4863ae8d9459d1",
-      "shapeHash": "4a6687bd4149244760743ead6287e3e6868826379103ce99993724644ebbfbb4",
+      "sha256": "28edcf20fe9532ab36852798ee8255139f7f2e0be0c223662816c41d60e82934",
+      "shapeHash": "a5bb04ee950c3dc704ac53f4d075f0687672331a354d5821244be70aa659d0fd",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17822,7 +17822,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"a7a286d042bed49d92626e09-gzip\""
+      "etag": "\"28edcf20fe9532ab36852798-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/steel",
@@ -17830,9 +17830,9 @@
       "logicalPath": "site/steel.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128389,
-      "sha256": "bff3b4874681b2f7515313d4d8e546a65b151ef63ebd8438204e35349e0ab7f3",
-      "shapeHash": "a9ec6d80c4b3eeca8459f80d4ac27e82a17421545804fe05bec784a3972348db",
+      "bytes": 128392,
+      "sha256": "7675897ffebd5cbd137944f59781478937270a9b578693a4947fc98514a9f4a9",
+      "shapeHash": "9e2c1150ceafb231defef75fbb17c406febf83436df92d046d7779d194a1d25e",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17867,7 +17867,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"bff3b4874681b2f7515313d4-gzip\""
+      "etag": "\"7675897ffebd5cbd137944f5-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/stintik",
@@ -17876,8 +17876,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128571,
-      "sha256": "1a610862cd45b7b25d7309a62e5bb942aa4000f698d87846929b1bb0da11d822",
-      "shapeHash": "b294c2a7b2459e223cfc5dd8950ed7add73a87f2e61afaa6cb6748ad0d086945",
+      "sha256": "680bdf2fb73de19eb46ceddc18dd27c2e997875f5e558cbbf3c0111f48226f9b",
+      "shapeHash": "b936ee371ccb96a82438c18c5c92f446bffb6542d3c27faa2196f888d49234df",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -17912,7 +17912,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"1a610862cd45b7b25d7309a6-gzip\""
+      "etag": "\"680bdf2fb73de19eb46ceddc-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/stopb4n",
@@ -17966,8 +17966,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128301,
-      "sha256": "ad1846bb997ef57613ab92d1bbb38bd8167fff6b62ad93a44328f359987867f6",
-      "shapeHash": "3e7f3875905e59ced55ed3925342946500db4e012cb4df60140022d7c6bcbbb9",
+      "sha256": "ac529580d01459708715e80286463959c3d0038ca0ba1900a78302c901edb2e0",
+      "shapeHash": "7e592c623ca60fbe31d5a5ff4b617c04846bc359ab9124542d90f99de15f0fb4",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -18002,7 +18002,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"ad1846bb997ef57613ab92d1-gzip\""
+      "etag": "\"ac529580d01459708715e802-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/taksebeyarik",
@@ -18010,9 +18010,9 @@
       "logicalPath": "site/taksebeyarik.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 129438,
-      "sha256": "9ee4a5c655c4fa000d76fd21c7c37b263ef9bb0f137d0d901ef7d39632ccb21a",
-      "shapeHash": "74d659173791d1aea59a1b7b418b9129864f9da2b155561bbaaa6a80c4385cc2",
+      "bytes": 129437,
+      "sha256": "ea30566ba5a04d12336bba7aefc926aae62b9f16e3fb06b784ac5c20e4174c46",
+      "shapeHash": "210320b946a557c3e8c7e92d120ee2cb754c3e0f3ae5bbf3219c474a02def532",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -18047,7 +18047,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"9ee4a5c655c4fa000d76fd21-gzip\""
+      "etag": "\"ea30566ba5a04d12336bba7a-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/tsar_65",
@@ -18055,9 +18055,9 @@
       "logicalPath": "site/tsar_65.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128560,
-      "sha256": "2436925d214bd18fcda0161ed87eb4a2841f6a1211fdd818f8b137b01d1dee96",
-      "shapeHash": "a9bb6160e7b8f3419da4f6359a7c20296a95bc160ec26c28269d1485491e8d52",
+      "bytes": 128558,
+      "sha256": "cba6f9d3f5621f28827391d33b0436c7f1b8568b91c6bff32123bf14c48d718e",
+      "shapeHash": "999808ff714d003dcc8a101502dcb80457048f1f8f129119220a59f64b4ba977",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -18092,7 +18092,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"2436925d214bd18fcda0161e-gzip\""
+      "etag": "\"cba6f9d3f5621f28827391d3-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/twitchdev",
@@ -18101,7 +18101,7 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 128722,
-      "sha256": "dec86b45f77ae6d894de17ae6da3b1ef37f0c4f5f20efa00054eb8bc3e075545",
+      "sha256": "c36038f5abc75b43ad5592f32982523407e3b5fec7036de0639fd797ea808c3b",
       "shapeHash": "fb0a345010d4a99943030d3f60cc48de05d4beb619f02fd4eafa1698a7b6f8b7",
       "minhash": [
         "0002169e",
@@ -18137,7 +18137,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"dec86b45f77ae6d894de17ae-gzip\""
+      "etag": "\"c36038f5abc75b43ad5592f3-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/velyalive",
@@ -18145,9 +18145,9 @@
       "logicalPath": "site/velyalive.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128603,
-      "sha256": "a44645a11ee25add9af646b8815c7fabe1742b30cca335ef1a2e4c5b723fd9d6",
-      "shapeHash": "00eb0cb322f31a09d1b96054936c4bd91ea543bf496e3b2168275fb4375bc10c",
+      "bytes": 127176,
+      "sha256": "d09f9566c1213e8d12118ff7f5e355144048b8815a58ae4b65b188eeae2f2310",
+      "shapeHash": "8a581d79c1c27ea1d8d042dcd70c02edb9aa55eac4289174797260fc628a514c",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -18182,7 +18182,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"a44645a11ee25add9af646b8-gzip\""
+      "etag": "\"d09f9566c1213e8d12118ff7-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/zelyaass",
@@ -18190,9 +18190,9 @@
       "logicalPath": "site/zelyaass.html",
       "kind": "html",
       "mediaType": "text/html",
-      "bytes": 128667,
-      "sha256": "e4260fcf910f7976773135043836ba92efe162290b3e1dcac570a75e025409cd",
-      "shapeHash": "8503dc0566bc6e10fcc46da7de3e230295a846112f4cbbc54be3c1e077090c28",
+      "bytes": 128670,
+      "sha256": "78beb3470963fa92994abae4dfab80bd34385e89c2977ef7e5727c6021a04384",
+      "shapeHash": "6a219b87a37faf02c685ee98969dc426b20c2f07c02d04879a2ab5ad05a1ea96",
       "minhash": [
         "0002169e",
         "0015299c",
@@ -18227,7 +18227,7 @@
         "000447af",
         "0001c776"
       ],
-      "etag": "\"e4260fcf910f797677313504-gzip\""
+      "etag": "\"78beb3470963fa92994abae4-gzip\""
     },
     {
       "sourceUrl": "https://www.netwitch.tv/events/was-here/event.css",
