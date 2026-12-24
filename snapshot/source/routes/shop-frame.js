@@ -1,11 +1,11 @@
 import {
   symbol_002 as imported,
-  symbol_222 as imported_2,
-  symbol_282 as imported_3,
+  symbol_220 as imported_2,
+  symbol_280 as imported_3,
   symbol_075 as imported_4,
   symbol_076 as imported_5,
-  symbol_295 as imported_6,
-} from "../entry-3.js";
+  symbol_293 as imported_6,
+} from "../entry-2.js";
 const local_e2a47d41 = "c_frame";
 const local_30e69e8f = "c_raised";
 const local_4ae1eafe = {

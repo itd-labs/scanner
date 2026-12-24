@@ -1,11 +1,11 @@
 import {
-  symbol_222 as imported,
-  symbol_282 as imported_2,
+  symbol_220 as imported,
+  symbol_280 as imported_2,
   symbol_049 as imported_3,
   symbol_041 as imported_4,
-  symbol_295 as imported_5,
+  symbol_293 as imported_5,
   symbol_083 as imported_6,
-} from "../entry-3.js";
+} from "../entry-2.js";
 const local_49250f21 = "c_modal";
 const local_dc758942 = "c_changelog";
 const local_c8e0e11a = "c_entry";

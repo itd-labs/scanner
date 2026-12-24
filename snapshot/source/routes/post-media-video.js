@@ -1,15 +1,15 @@
 import {
   symbol_002 as imported,
-  symbol_291 as imported_2,
-  symbol_295 as imported_3,
-  symbol_282 as imported_4,
-  symbol_146 as imported_5,
-  symbol_222 as imported_6,
-  symbol_147 as imported_7,
-  symbol_148 as imported_8,
-  symbol_132 as imported_9,
-  symbol_102 as imported_10,
-} from "../entry-3.js";
+  symbol_289 as imported_2,
+  symbol_293 as imported_3,
+  symbol_280 as imported_4,
+  symbol_144 as imported_5,
+  symbol_220 as imported_6,
+  symbol_145 as imported_7,
+  symbol_146 as imported_8,
+  symbol_130 as imported_9,
+  b7 as imported_10,
+} from "../entry-2.js";
 const local_82353520 = "c_wrapper";
 const local_2d2dc45b = "c_track";
 const local_966f2da5 = "c_fill";

@@ -1,143 +1,106 @@
-import {
-  symbol_012 as imported,
-  symbol_022 as imported_2,
-  symbol_031 as imported_3,
-} from "./entry-3.js";
-let local_657db3b7;
-let local_657db3b7_2;
-let local_9b12006c = false;
-let local_657db3b7_3;
-let local_657db3b7_4;
-let local_9b12006c_2 = false;
-function fn_2f30a32b() {
-  local_657db3b7_2?.();
-  local_657db3b7_2 = null;
-  if (local_657db3b7) {
-    local_657db3b7.remove();
-  }
-  local_657db3b7 = null;
-  local_657db3b7_4 = null;
-}
-function fn_bbed39d1() {
-  if (!local_657db3b7_3) {
-    const local = document.createElement("link");
-    local.rel = "stylesheet";
-    local.href = "./styles/anniversary-app.css";
-    const local_2 = new Promise((arg, arg_2) => {
-      local.onload = arg;
-      local.onerror = arg_2;
-    });
-    document.head.appendChild(local);
-    local_657db3b7_3 = Promise.all([import("./shared/entry.js"), local_2]).then(
-      ([arg]) => arg,
-    );
-  }
-  return local_657db3b7_3;
-}
-function fn_39a64300() {
-  local_9b12006c = false;
-  const local = imported.getState();
-  const local_2 = document.querySelector(".zNcF > .V4Mk");
+(() => {
+  const local = document.currentScript?.dataset;
   if (
-    local_657db3b7 &&
-    (!local_657db3b7.isConnected ||
-      !local_2 ||
-      local_657db3b7_4 !== local.profile?.id ||
-      local.status !== "authenticated")
-  ) {
-    fn_2f30a32b();
-  }
-  if (
-    !local_2 ||
-    !local.profile?.id ||
-    local.status !== "authenticated" ||
-    local_657db3b7 ||
-    local_9b12006c_2
+    local?.qaOnly === "true" &&
+    new URLSearchParams(location.search).get("antifraud_qa") !== "1"
   ) {
     return;
   }
-  const local_3 = (local_657db3b7 = document.createElement("div"));
-  local_657db3b7_4 = local.profile.id;
-  local_3.style.display = "contents";
-  local_2.before(local_3);
-  fn_bbed39d1()
-    .then((arg) => {
-      if (
-        local_657db3b7 === local_3 &&
-        local_3.isConnected &&
-        imported.getState().profile?.id === local_657db3b7_4
-      ) {
-        local_657db3b7_2 = arg.mount(local_3, imported, imported_2, imported_3);
-      }
-    })
-    .catch(() => {
-      if (local_657db3b7 === local_3) {
-        local_9b12006c_2 = true;
-        fn_2f30a32b();
-      }
-    });
-}
-function fn_796281fe() {
-  if (
-    local_9b12006c ||
-    (local_657db3b7?.isConnected &&
-      local_657db3b7_4 === imported.getState().profile?.id &&
-      imported.getState().status === "authenticated")
-  ) {
+  if (window.top !== window.self || !("MutationObserver" in window)) {
     return;
   }
-  local_9b12006c = true;
-  queueMicrotask(fn_39a64300);
-}
-const local_8ee815eb = new MutationObserver((arg) => {
-  if (local_657db3b7?.isConnected || local_9b12006c) {
-    return;
-  }
-  if (
-    local_657db3b7 ||
-    arg.some((arg) =>
-      [...arg.addedNodes].some(
-        (arg) =>
-          arg.nodeType === 1 &&
-          (arg.classList.contains("c_page") ||
-            arg.classList.contains("c_createPostWrapper") ||
-            arg.querySelector(".V4Mk")),
+  const local_2 = new Set(
+    (local?.captchaPaths ?? "/captcha/widget.html,/captcha-swipe/widget.html")
+      .split(",")
+      .filter(
+        (arg) => arg.startsWith("./site/index.html") && !arg.startsWith("//"),
       ),
-    )
-  ) {
-    fn_796281fe();
-  }
-});
-local_8ee815eb.observe(document.body, {
-  childList: true,
-  subtree: true,
-});
-imported.subscribe(fn_796281fe);
-addEventListener("pagehide", fn_2f30a32b);
-addEventListener("pageshow", fn_39a64300);
-addEventListener(
-  "click",
-  (arg) => {
-    const local = arg.target.closest?.("nav a[data-recap-portal-link]");
+  );
+  let local_3 = false;
+  const local_4 = new MutationObserver((arg) => {
+    for (const local of arg) {
+      if (local.type === "attributes") {
+        fn(local.target);
+      } else {
+        for (const local of local.addedNodes) {
+          if (local.nodeType !== Node.ELEMENT_NODE) {
+            continue;
+          }
+          fn(local);
+          for (const local of local.querySelectorAll("iframe[src]")) {
+            fn(local);
+          }
+        }
+      }
+      if (local_3) {
+        return;
+      }
+    }
+  });
+  function fn(arg) {
     if (
-      !local ||
-      !local_657db3b7 ||
-      !local_657db3b7.isConnected ||
-      !local_657db3b7.querySelector(
-        "[data-year-recap-banner] button:enabled",
-      ) ||
-      arg.ctrlKey ||
-      arg.metaKey ||
-      arg.shiftKey
+      local_3 ||
+      !(arg instanceof HTMLIFrameElement) ||
+      !arg.hasAttribute("src")
     ) {
       return;
     }
-    arg.preventDefault();
-    arg.stopImmediatePropagation();
-    local_657db3b7
-      .querySelector("[data-year-recap-banner] button:enabled")
-      .click();
-  },
-  true,
-);
-fn_39a64300();
+    let local;
+    try {
+      local = new URL(arg.src, location.href);
+    } catch {
+      return;
+    }
+    const local_2 =
+      local.origin === "https://challenges.cloudflare.com" &&
+      local.pathname.startsWith("/cdn-cgi/challenge-platform/");
+    const local_3 =
+      local.origin === "https://captcha.xn--d1ah4a.com" &&
+      local.pathname === "/cf.html";
+    const local_4 =
+      local.origin === location.origin && local_2.has(local.pathname);
+    if (!local_2 && !local_3 && !local_4) {
+      return;
+    }
+    local_3 = true;
+    local_4.disconnect();
+    const local_5 = () => {
+      const local = document.createElement("iframe");
+      local.title = "Фоновая проверка безопасности";
+      local.tabIndex = -1;
+      local.setAttribute("aria-hidden", "true");
+      local.setAttribute("sandbox", "allow-scripts allow-same-origin");
+      local.referrerPolicy = "no-referrer";
+      Object.assign(local.style, {
+        position: "fixed",
+        width: "1px",
+        height: "1px",
+        border: "0",
+        top: "0",
+        left: "0",
+        opacity: "0",
+        pointerEvents: "none",
+      });
+      local.src =
+        "/static/antifraud/widget.html?action=auth&silent=1&network=1";
+      document.body.append(local);
+      setTimeout(() => local.remove(), 30000);
+    };
+    if (typeof requestIdleCallback === "function") {
+      requestIdleCallback(local_5, {
+        timeout: 1200,
+      });
+    } else {
+      setTimeout(local_5, 300);
+    }
+  }
+  local_4.observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["src"],
+  });
+  for (const local of document.querySelectorAll("iframe[src]")) {
+    fn(local);
+  }
+})();

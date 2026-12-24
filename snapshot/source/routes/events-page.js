@@ -1,10 +1,10 @@
 import {
   symbol_077 as imported,
-  symbol_282 as imported_2,
+  symbol_280 as imported_2,
   symbol_001 as imported_3,
   symbol_078 as imported_4,
-  symbol_295 as imported_5,
-} from "../entry-3.js";
+  symbol_293 as imported_5,
+} from "../entry-2.js";
 const local_ef251bc6 = "c_page";
 const local_f1c23efb = "c_header";
 const local_08951a22 = "c_status";

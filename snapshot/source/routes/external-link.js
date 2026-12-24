@@ -1,10 +1,10 @@
 import {
-  symbol_295 as imported,
+  symbol_293 as imported,
   symbol_036 as imported_2,
   symbol_001 as imported_3,
-} from "../entry-3.js";
-import { I as imported_4 } from "../components/icon-chevron-left-f692da74c6fc.js";
-import { I as imported_5 } from "../components/icon-info-43ecf0438905.js";
+} from "../entry-2.js";
+import { I as imported_4 } from "../components/icon-chevron-left-c024fe218653.js";
+import { I as imported_5 } from "../components/icon-info-23ed9e675140.js";
 const local_c32857d0 = ({ size: arg = 48 }) =>
   imported("svg", {
     width: arg,

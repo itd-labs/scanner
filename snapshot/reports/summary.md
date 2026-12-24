@@ -1,8 +1,8 @@
 # ИТД frontend snapshot
 
-- Build fingerprint: `9e891bd2dd69a9d5933847dbfbdf74a67573c1978e423b8346a92910ed2250e0`
+- Build fingerprint: `c42d93710985b52ef84e126fc1d48516145e0d888cf1c0a2d0dd912133086197`
 - Resources: 433
-- Downloaded bytes: 32201278
+- Downloaded bytes: 32204905
 - Sentry releases: none
 
 ## Routes
@@ -25,34 +25,204 @@ No changes.
 
 ## User-visible strings
 
-- Removed: `[data-message-menu], [role="dialog"], aside[aria-label="Информация о чате"][aria-hidden="false"]`
-- Removed: `/g-arm-l.webp" alt=""><img class="hw-arm hw-r" src="`
-- Removed: `/g-arm-r.webp" alt=""><img class="hw-face" src="`
-- Removed: `/g-body.webp" alt=""><img class="hw-arm hw-l" src="`
-- Removed: `<span class="`
-- Removed: `<span class="hw-shadow"></span><div class="hw-rig"><img class="hw-body" data-image="g-body.webp" alt=""><img class="hw-arm hw-l" data-image="g-arm-l.webp" alt=""><img class="hw-arm hw-r" data-image="g-arm-r.webp" alt=""><img class="hw-face" data-image="g-face-smirk.webp" alt=""></div>`
-- Removed: `<span class="hw-shadow"></span><div class="hw-rig"><img class="hw-body" src="`
-- Removed: `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="28" viewBox="0 0 120 28" preserveAspectRatio="none"><path d="`
-- Removed: `3px solid var(--bg-primary)`
-- Removed: `600 14px EventCaveat`
-- Removed: `600 22px EventCaveat`
-- Removed: `700 44px Arial`
-- Removed: `allow-scripts allow-same-origin`
-- Removed: `allow-scripts allow-same-origin allow-forms allow-popups`
-- Removed: `allow-scripts allow-same-origin allow-forms allow-popups allow-downloads`
-- Removed: `allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation`
-- Removed: `attribute vec2 p;void main(){gl_Position=vec4(p,0,1);}`
-- Removed: `bold 40px Arial`
-- Removed: `precision highp float;
-uniform vec2 size;
-uniform vec3 glowA, tintA, glowB, tintB;
-uniform float time, progress, energy, plain, weightA[`
-- Removed: `px Arial`
-- Removed: `px EventCaveat`
-- Removed: `px sans-serif`
-- Removed: `return light;
-}
-vec3 after(vec2 p, float t) {
-  glow = glowB;
-  tint = tintB;
-  vec3 light = vec3(0.);`
+- Added: `, следующее списание {…}`
+- Added: `, спасибо: {…}`
+- Added: `· {…} из {…}`
+- Added: `"{…}", {…}-я минута`
+- Added: `({…}) ИТД`
+- Added: `[send] {…} провалилась`
+- Added: `[zustand persist middleware] Unable to update item '{…}', the given storage is currently unavailable.`
+- Added: `{…} — даритель НУКСТА`
+- Added: `{…} {…} назад`
+- Added: `{…} будет отвязан. Это действие нельзя отменить.`
+- Added: `{…} в ИТД`
+- Added: `{…} голоса`
+- Added: `{…} голосов`
+- Added: `{…} дн.`
+- Added: `{…} за год`
+- Added: `{…} зовёт освободить пост`
+- Added: `{…} зовёт прогнать призрака`
+- Added: `{…} и ещё {…} оценили ваш комментарий`
+- Added: `{…} и ещё {…} оценили ваш пост`
+- Added: `{…} и ещё {…} подписались на вас`
+- Added: `{…} и ещё {…} сделали репост`
+- Added: `{…} и ещё {…} спасли твой пост`
+- Added: `{…} из {…}{…}`
+- Added: `{…} км`
+- Added: `{…} мин`
+- Added: `{…} мин первого фильма`
+- Added: `{…} мин первой серии`
+- Added: `{…} мин.`
+- Added: `{…} на {…}`
+- Added: `{…} написал(а) на вашей стене`
+- Added: `{…} нед.`
+- Added: `{…} ответил(а) на ваш комментарий`
+- Added: `{…} оценил(а) ваш комментарий`
+- Added: `{…} оценил(а) ваш пост`
+- Added: `{…} подарил НУКСТА {…} {…}`
+- Added: `{…} подарил(а) тебе {…}`
+- Added: `{…} подарков НУКСТЫ`
+- Added: `{…} подписался(-ась) на вас`
+- Added: `{…} подряд ты что-то публиковал, комментировал или ставил лайки`
+- Added: `{…} принял(а) вашу заявку`
+- Added: `{…} прокомментировал(а) ваш пост`
+- Added: `{…} сделал(а) репост`
+- Added: `{…} сменится {…}. До этого заявку можно отменить в разделе «Безопасность»; на всех ваших устройствах придёт уведомление.`
+- Added: `{…} спас(ла) твой пост от призрака`
+- Added: `{…} спасибо`
+- Added: `{…} твоих постов`
+- Added: `{…} упомянул(а) вас в комментарии`
+- Added: `{…} упомянул(а) вас в посте`
+- Added: `{…} хочет подписаться на вас`
+- Added: `{…} цифр после {…}.`
+- Added: `{…} через {…} с`
+- Added: `{…} in application`
+- Added: `{…} must return \`null\` or a valid event.`
+- Added: `{…} rejected with {…}`
+- Added: `{…} returned \`null\`, will not send event.`
+- Added: `{…}, больше {…}`
+- Added: `{…}, за спасённый пост`
+- Added: `{…}, зови {…}`
+- Added: `{…}: новое сообщение`
+- Added: `{…}. Не закрывайте вкладку: {…} на устройстве`
+- Added: `{…}. Новую смену можно будет начать через сутки.`
+- Added: `{…}[Скрытый текст]`
+- Added: `{…}/{…}: отдача {…} из {…}MiB; локально {…}/{…} чанков ({…}%){…}`
+- Added: `{…}/{…}: чанк {…}/{…} → диск; локально {…}/{…} ({…}%)`
+- Added: `{…}/{…}: чанка {…} нет локально — сеть Range {…}-{…}`
+- Added: `{…}x{…} doesn't fit in 100x100`
+- Added: `\`dom.maxStringLength\` cannot exceed {…}, but a value of {…} was configured. Sentry will use {…} instead.`
+- Added: `🎃 До полуночи {…}. Изгоняй призраков в ленте и собирай конфеты`
+- Added: `📎 Вложения ({…})`
+- Added: `Автопродление подключено: {…} каждый месяц{…}. Напомним за 3 дня.`
+- Added: `Адрес ссылки`
+- Added: `Аудио ({…})`
+- Added: `Аура аккаунта: {…} из 100, {…}`
+- Added: `Без постов и комментариев, зато от тебя {…}`
+- Added: `Больше всего постов в {…} ({…})`
+- Added: `В {…} раза больше, чем в среднем на пост`
+- Added: `В банке {…}`
+- Added: `В ИТД с {…}`
+- Added: `В этой оплате выбрано автопродление: {…} каждый месяц.`
+- Added: `Вариант {…}`
+- Added: `Введите последние {…} цифры номера входящего звонка.`
+- Added: `Видео ({…})`
+- Added: `Вложение из поста @{…}`
+- Added: `Вложения ({…})`
+- Added: `Возьмите трубку — робот продиктует код из {…} цифр.`
+- Added: `все {…}`
+- Added: `Вы действительно хотите завершить {…} {…}? Устройства будут разлогинены.`
+- Added: `Вы действительно хотите завершить сессию «{…}»? Устройство будет разлогинено.`
+- Added: `Вы начали много новых диалогов. Следующий можно начать через {…}. В уже открытых чатах писать можно.`
+- Added: `Вы уже исправили {…} слов`
+- Added: `Выбрано {…}, максимум {…}`
+- Added: `Двойной улов: {…} и {…}`
+- Added: `Для @{…}`
+- Added: `до {…}`
+- Added: `до {…} ({…} {…})`
+- Added: `До {…} символов`
+- Added: `До захвата {…}`
+- Added: `До Луны {…}`
+- Added: `До тебя итоги открыли {…} {…}`
+- Added: `За год в ИТД {…} свайпов. Сложим их в стопку, каждый по 14 см`
+- Removed: `-я минута`
+- Removed: `— даритель НУКСТА`
+- Removed: `, больше`
+- Removed: `, за спасённый пост`
+- Removed: `, зови`
+- Removed: `, максимум`
+- Removed: `, следующее списание`
+- Removed: `, спасибо:`
+- Removed: `, but a value of`
+- Removed: `: новое сообщение`
+- Removed: `: отдача`
+- Removed: `: чанк`
+- Removed: `: чанка`
+- Removed: `? Устройства будут разлогинены.`
+- Removed: `. В уже открытых чатах писать можно.`
+- Removed: `. До этого заявку можно отменить в разделе «Безопасность»; на всех ваших устройствах придёт уведомление.`
+- Removed: `. Изгоняй призраков в ленте и собирай конфеты`
+- Removed: `. Напомним за 3 дня.`
+- Removed: `. Не закрывайте вкладку:`
+- Removed: `. Новую смену можно будет начать через сутки.`
+- Removed: `. Уберите одну, чтобы выбрать другую.`
+- Removed: `. Это больше половины всех лайков на твоих постах`
+- Removed: `· найдено:`
+- Removed: `', the given storage is currently unavailable.`
+- Removed: `" dropped event`
+- Removed: `" in object`
+- Removed: `" to object`
+- Removed: `»? Устройство будет разлогинено.`
+- Removed: `) ИТД`
+- Removed: `) captured as`
+- Removed: `[Скрытый текст]`
+- Removed: `[native code]`
+- Removed: `[zustand persist middleware] Unable to update item '`
+- Removed: `\`dom.maxStringLength\` cannot exceed`
+- Removed: `→ диск; локально`
+- Removed: `🎃 До полуночи`
+- Removed: `📎 Вложения (`
+- Removed: `Автопродление подключено:`
+- Removed: `Аудио (`
+- Removed: `Аура аккаунта:`
+- Removed: `Без постов и комментариев, зато от тебя`
+- Removed: `Больше всего постов в`
+- Removed: `будет отвязан. Это действие нельзя отменить.`
+- Removed: `были с тегом #мем или #мемы`
+- Removed: `В банке`
+- Removed: `В ИТД с`
+- Removed: `В этой оплате выбрано автопродление:`
+- Removed: `Вариант`
+- Removed: `Введите последние`
+- Removed: `Видео (`
+- Removed: `Вложение из поста @`
+- Removed: `Вложения (`
+- Removed: `Возьмите трубку — робот продиктует код из`
+- Removed: `Вы действительно хотите завершить`
+- Removed: `Вы действительно хотите завершить сессию «`
+- Removed: `Вы начали много новых диалогов. Следующий можно начать через`
+- Removed: `Вы уже исправили`
+- Removed: `Выбрано`
+- Removed: `голоса`
+- Removed: `голосов`
+- Removed: `Двойной улов:`
+- Removed: `Для @`
+- Removed: `дн.`
+- Removed: `До захвата`
+- Removed: `До Луны`
+- Removed: `До тебя итоги открыли`
+- Removed: `За год в ИТД`
+- Removed: `За год от тебя`
+- Removed: `За год твои публикации собрали`
+- Removed: `За год ты выпустил`
+- Removed: `За год ты написал`
+- Removed: `За год ты поставил`
+- Removed: `Завершено сессий:`
+- Removed: `Завершить все (`
+- Removed: `закрыт шторами`
+- Removed: `Записка на двери магазина "`
+- Removed: `Запустить салют из`
+- Removed: `зовёт освободить пост`
+- Removed: `зовёт прогнать призрака`
+- Removed: `и ни одного поста`
+- Removed: `Ивент «`
+- Removed: `из 100,`
+- Removed: `имена спасителей видны ещё`
+- Removed: `Имя: от`
+- Removed: `Исправлено:`
+- Removed: `ИТД уже год,`
+- Removed: `Итоговая картинка за год для @`
+- Removed: `каждый месяц`
+- Removed: `каждый месяц.`
+- Removed: `Код страны:`
+- Removed: `Конфета уже летит в банку.`
+- Removed: `Конфета:`
+- Removed: `Куча конфет, всего`
+- Removed: `Максимум`
+- Removed: `Максимум реакций на одно сообщение:`
+- Removed: `мелков — не хватает`
+- Removed: `мин первого фильма`
+- Removed: `мин первой серии`
+- Removed: `мин.`
+- Removed: `Мы отправили код на`
+- Additional changes omitted from this summary.
