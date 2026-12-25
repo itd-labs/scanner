@@ -1,4 +1,4 @@
-import { symbol_293 as imported } from "../entry.js";
+import { symbol_293 as imported } from "./acd6c615252e26f5ceb.js";
 export const local_64d67179 = ({ size: arg = 24 }) =>
   imported("svg", {
     width: arg,

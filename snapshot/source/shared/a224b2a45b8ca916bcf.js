@@ -28,7 +28,7 @@ import {
   symbol_105 as useFollowStatus,
   symbol_106 as useFollowStatusStore,
   symbol_107 as useFollowUser,
-} from "../entry.js";
+} from "./acd6c615252e26f5ceb.js";
 import { I as imported_24 } from "./aa18469a7ad27fdbc86.js";
 import { I as imported_25 } from "./a75571c636e6ae7ce02.js";
 const local_3aecdb4a = ({ size: arg = 48 }) =>

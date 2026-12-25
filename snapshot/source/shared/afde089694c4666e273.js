@@ -1,7 +1,8 @@
-const local_731194b6 = (
+const local_13aaa011 = (
   arg,
-  arg_2 = local_731194b6,
-  arg_3 = arg_2.f || (arg_2.f = ["../entry.js", "../entry-3.css"]),
+  arg_2 = local_13aaa011,
+  arg_3 = arg_2.f ||
+    (arg_2.f = ["./acd6c615252e26f5ceb.js", "./acd6c615252e26f5ceb.css"]),
 ) => arg.map((arg) => arg_3[arg]);
 import {
   symbol_140 as imported,
@@ -9,7 +10,7 @@ import {
   symbol_026 as imported_3,
   symbol_141 as imported_4,
   symbol_142 as imported_5,
-} from "../entry.js";
+} from "./acd6c615252e26f5ceb.js";
 class clazz_42182037 {
   active = 0;
   pending = [];
@@ -203,7 +204,7 @@ async function fn_5e5096dc(arg, arg_2, arg_3, arg_4) {
     throw local_3;
   }
 }
-export async function fn_e3a6bef0(arg, arg_2) {
+export async function fn_2d088338(arg, arg_2) {
   const local = imported_3();
   const local_2 = arg_2.mime || "application/octet-stream";
   if (arg.size > local_f105ae8a) {
@@ -344,8 +345,8 @@ export async function fn_e3a6bef0(arg, arg_2) {
     elapsedMs: Date.now() - local_4,
   });
   imported_2(
-    () => import("../entry.js").then((arg) => arg.dV),
-    local_731194b6([0, 1]),
+    () => import("./acd6c615252e26f5ceb.js").then((arg) => arg.dV),
+    local_13aaa011([0, 1]),
   )
     .then(async ({ seedFileBox: arg }) => {
       if (await fn_e445020f(arg, local_2, local_12.sizeCipher)) {

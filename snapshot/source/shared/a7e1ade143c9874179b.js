@@ -142,7 +142,7 @@ import {
   symbol_250 as imported_141,
   symbol_251 as imported_142,
   symbol_194 as imported_143,
-} from "../entry.js";
+} from "./acd6c615252e26f5ceb.js";
 const local_631681fc = ((arg) => {
   var local = (() => {
     var local = Object.defineProperty;
@@ -2013,20 +2013,20 @@ const local_631681fc = ((arg) => {
   })();
   return local;
 })(imported());
-const local_982a36c4 = (
+const local_a5e7a5af = (
   arg,
-  arg_2 = local_982a36c4,
+  arg_2 = local_a5e7a5af,
   arg_3 = arg_2.f ||
     (arg_2.f = [
       "./a34aa7243444c6f349b.js",
-      "../entry.js",
-      "../entry-3.css",
+      "./acd6c615252e26f5ceb.js",
+      "./acd6c615252e26f5ceb.css",
       "./a34aa7243444c6f349b.css",
       "./adc79afafc13dac21fc.js",
       "./adc79afafc13dac21fc.css",
-      "../routes/report-modal.js",
+      "./a80e192bc1d4f534241.js",
       "./a75571c636e6ae7ce02.js",
-      "../routes/report-modal.css",
+      "./a80e192bc1d4f534241.css",
     ]),
 ) => arg.map((arg) => arg_3[arg]);
 import {
@@ -7551,7 +7551,7 @@ const local_c2837da0_2 = {
 const local_ebbc91ae = imported_84(() =>
   imported_86(
     () => import("./a34aa7243444c6f349b.js"),
-    local_982a36c4([0, 1, 2, 3]),
+    local_a5e7a5af([0, 1, 2, 3]),
   ).then((arg) => ({
     default: arg.MessengerPost,
   })),
@@ -16353,15 +16353,15 @@ function fn_7de513f6({ items: arg, onShowInChat: arg_2, scrollRoot: arg_3 }) {
 const local_5f914d9c = imported_84(() =>
   imported_86(
     () => import("./adc79afafc13dac21fc.js"),
-    local_982a36c4([4, 1, 2, 5]),
+    local_a5e7a5af([4, 1, 2, 5]),
   ).then((arg) => ({
     default: arg.ConfirmModal,
   })),
 );
-const local_54a150da = imported_84(() =>
+const local_b3028dd7 = imported_84(() =>
   imported_86(
-    () => import("../routes/report-modal.js"),
-    local_982a36c4([6, 1, 2, 7, 8]),
+    () => import("./a80e192bc1d4f534241.js"),
+    local_a5e7a5af([6, 1, 2, 7, 8]),
   ).then((arg) => ({
     default: arg.ReportModal,
   })),
@@ -16645,7 +16645,7 @@ function fn_00bdb2d2({ chat: arg, profile: arg_2 }) {
           fallback: null,
           children:
             local_2 === "report" && local_20
-              ? imported_2(local_54a150da, {
+              ? imported_2(local_b3028dd7, {
                   targetType: "user",
                   targetId: local_20,
                   onClose: () => local_3(null),

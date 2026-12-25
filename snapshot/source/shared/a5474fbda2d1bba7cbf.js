@@ -46,7 +46,7 @@ import {
   symbol_014 as imported_45,
   symbol_015 as imported_46,
   symbol_016 as imported_47,
-} from "../entry.js";
+} from "./acd6c615252e26f5ceb.js";
 import { C as imported_48 } from "./af734c33bba695dc876.js";
 function symbol_001(arg) {
   const { intent: local } = arg;

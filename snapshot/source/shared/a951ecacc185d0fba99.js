@@ -15,7 +15,7 @@ import {
   symbol_152 as imported_14,
   symbol_153 as imported_15,
   symbol_154 as imported_16,
-} from "../entry.js";
+} from "./acd6c615252e26f5ceb.js";
 const local_49250f21 = "c_modal";
 const local_24243f59 = "c_sub";
 const local_11f064fe = "c_top";
