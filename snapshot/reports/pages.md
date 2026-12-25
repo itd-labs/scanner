@@ -25,7 +25,6 @@
 - https://www.netwitch.tv/buster
 - https://www.netwitch.tv/bysl4m
 - https://www.netwitch.tv/chopperinho
-- https://www.netwitch.tv/cs2_paragon_ru
 - https://www.netwitch.tv/deadp47_
 - https://www.netwitch.tv/deepins02
 - https://www.netwitch.tv/dirtyhvh
