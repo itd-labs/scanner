@@ -7,8 +7,8 @@ import {
   symbol_083 as imported_6,
   symbol_279 as imported_7,
   symbol_080 as imported_8,
-} from "../entry-2.js";
-import { I as imported_9 } from "../components/icon-check-circle-a5eb4b87d205.js";
+} from "../entry.js";
+import { I as imported_9 } from "../shared/a75571c636e6ae7ce02.js";
 const local_d1ae2605 = {
   TARGET_NOT_FOUND: "REPORT_TARGET_NOT_FOUND",
   CANNOT_REPORT_OWN_CONTENT: "REPORT_CANNOT_REPORT_OWN_CONTENT",

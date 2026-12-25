@@ -14,8 +14,8 @@ import {
   symbol_130 as imported_13,
   symbol_131 as imported_14,
   symbol_132 as imported_15,
-} from "../entry-2.js";
-import { I as imported_16 } from "../components/icon-download-268cf02b9867.js";
+} from "../entry.js";
+import { I as imported_16 } from "../shared/a8db40fada1b1f3de12.js";
 const local_82353520 = "c_wrapper";
 const local_2d2dc45b = "c_track";
 const local_966f2da5 = "c_fill";

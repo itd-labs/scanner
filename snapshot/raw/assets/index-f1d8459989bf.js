@@ -1,1 +1,0 @@
-import{u as r}from"./index-f5983a925ec5.js";import{P as t}from"./index-91e81e81ce3a.js";import"./index-7969fbca1f48.js";function p(o){return r(t,{intent:"sign-up"})}export{p as Register,p as default};

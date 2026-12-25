@@ -2,7 +2,7 @@ import {
   symbol_012 as imported,
   symbol_280 as imported_2,
   symbol_018 as imported_3,
-} from "../entry-2.js";
+} from "../entry.js";
 export function fn_59f80974(arg) {
   const local = imported((arg) => arg.profile?.isPhoneVerified);
   imported_2(() => {

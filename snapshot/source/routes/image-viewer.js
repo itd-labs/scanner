@@ -12,10 +12,10 @@ import {
   symbol_099 as imported_11,
   symbol_041 as imported_12,
   symbol_101 as imported_13,
-} from "../entry-2.js";
-import { I as imported_14 } from "../components/icon-download-268cf02b9867.js";
-import { I as imported_15 } from "../components/icon-chevron-left-c024fe218653.js";
-import { I as imported_16 } from "../components/icon-chevron-right-5eca056aab1c.js";
+} from "../entry.js";
+import { I as imported_14 } from "../shared/a8db40fada1b1f3de12.js";
+import { I as imported_15 } from "../shared/a8862de16b7cb72d51b.js";
+import { I as imported_16 } from "../shared/a57dc2094d407277f2f.js";
 const local_f06debfc = 100;
 function fn_bb641065(arg, arg_2) {
   const local = imported(() => {

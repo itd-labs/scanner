@@ -1,11 +1,11 @@
-const local_d868611b = (
+const local_0f027329 = (
   arg,
-  arg_2 = local_d868611b,
+  arg_2 = local_0f027329,
   arg_3 = arg_2.f ||
     (arg_2.f = [
       "./emoji-picker.js",
-      "../entry-2.js",
-      "../entry-2-2.css",
+      "../entry.js",
+      "../entry-3.css",
       "./emoji-picker.css",
     ]),
 ) => arg.map((arg) => arg_3[arg]);
@@ -25,7 +25,7 @@ import {
   symbol_135 as imported_13,
   symbol_081 as imported_14,
   symbol_136 as imported_15,
-} from "../entry-2.js";
+} from "../entry.js";
 const local_fb418fb7 = "c_stepper";
 const local_2d2dc45b = "c_track";
 const local_c6284533 = "c_progress";
@@ -126,7 +126,7 @@ const local_1edc2ace = {
 const local_968eaf70 = imported_9(() =>
   imported_15(
     () => import("./emoji-picker.js"),
-    local_d868611b([0, 1, 2, 3]),
+    local_0f027329([0, 1, 2, 3]),
   ).then((arg) => ({
     default: arg.EmojiPicker,
   })),

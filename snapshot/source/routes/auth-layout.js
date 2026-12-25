@@ -3,7 +3,7 @@ import {
   symbol_280 as imported_2,
   symbol_293 as imported_3,
   symbol_035 as imported_4,
-} from "../entry-2.js";
+} from "../entry.js";
 const local_3eb06192 = (arg) => ({
   id: arg.id,
   username: arg.username,

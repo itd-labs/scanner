@@ -7,11 +7,11 @@ import {
   symbol_289 as imported_6,
   symbol_293 as imported_7,
   symbol_048 as imported_8,
-} from "../entry-2.js";
+} from "../entry.js";
 import {
   I as imported_9,
   a as imported_10,
-} from "../components/icon-play-df54ddd83720.js";
+} from "../shared/a41a5905d01e8fbb169.js";
 const local_0ee2786e = "c_voiceMessage";
 const local_66fefc28 = "c_playButton";
 const local_4d84dbb6 = "c_content";

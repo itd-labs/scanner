@@ -6,12 +6,12 @@ import {
   symbol_293 as imported_5,
   symbol_074 as imported_6,
   symbol_139 as imported_7,
-} from "../entry-2.js";
+} from "../entry.js";
 import {
   I as imported_8,
   a as imported_9,
-} from "../components/icon-play-df54ddd83720.js";
-import { I as imported_10 } from "../components/icon-stop-ba95fb46e513.js";
+} from "../shared/a41a5905d01e8fbb169.js";
+import { I as imported_10 } from "../shared/a1a8df741606982c1c7.js";
 function fn_3506a85a() {
   const [local, local_2] = imported(false);
   const [local_3, local_4] = imported(false);
