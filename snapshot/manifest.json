@@ -8,7 +8,7 @@
   },
   "target": "https://xn--d1ah4a.com/",
   "documentUrl": "https://xn--d1ah4a.com/",
-  "buildFingerprint": "f11149da27b2faaf8d5959f64d63149958c2f134f68f30e292386747add6b281",
+  "buildFingerprint": "fc2e31c8af6c2dc4ea7c4f8734ddeda516c002cd2f3716154fcdb5a5de4bb598",
   "entrypoints": [
     "entry.js",
     "entry-2.js",
@@ -25323,8 +25323,8 @@
       "kind": "html",
       "mediaType": "text/html",
       "bytes": 2371,
-      "sha256": "4dbb5a51a2dd746ae0bd117f6072553090e083b354152915fd77238ba135255c",
-      "shapeHash": "8e313767d153c5d8471d5115beef8e431d32b1cc10dbced76544fed74fb25024",
+      "sha256": "c74135224eb6fa78e37f87893bcc013af87819ba047355933a3a64eb10393906",
+      "shapeHash": "ab4c9ceb9ec8265fc5ceacd5ed5153c8d745652e8aab696036fd9755a27caf25",
       "minhash": [
         "00454266",
         "01710802",
@@ -25332,7 +25332,7 @@
         "0110bc1c",
         "0072b7db",
         "00db2174",
-        "009a0902",
+        "00818245",
         "007dbfef",
         "024d3955",
         "006d3848",
@@ -25346,7 +25346,7 @@
         "00dcc240",
         "00c7f732",
         "03c869f6",
-        "032aaf91",
+        "03e9df32",
         "002c3024",
         "0032e84a",
         "00666a83",
@@ -25359,8 +25359,8 @@
         "0052b709",
         "0024e2d0"
       ],
-      "etag": "W/\"6b2eab8e-943\"",
-      "lastModified": "Fri, 25 Dec 2026 17:44:46 GMT"
+      "etag": "W/\"6b2f7937-943\"",
+      "lastModified": "Sat, 26 Dec 2026 08:22:15 GMT"
     },
     {
       "sourceUrl": "https://xn--d1ah4a.com/anniversary26/r08/assets/anniversary-app-D6Ou4yOQ.css",

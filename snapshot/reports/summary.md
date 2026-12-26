@@ -1,6 +1,6 @@
 # ИТД frontend snapshot
 
-- Build fingerprint: `f11149da27b2faaf8d5959f64d63149958c2f134f68f30e292386747add6b281`
+- Build fingerprint: `fc2e31c8af6c2dc4ea7c4f8734ddeda516c002cd2f3716154fcdb5a5de4bb598`
 - Resources: 555
 - Downloaded bytes: 42368643
 - Sentry releases: none
