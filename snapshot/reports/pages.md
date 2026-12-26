@@ -70,5 +70,3 @@
 - https://www.netwitch.tv/stintik
 - https://www.netwitch.tv/stopb4n
 - https://www.netwitch.tv/strogo
-- https://www.netwitch.tv/strongestet
-- https://www.netwitch.tv/strugich
