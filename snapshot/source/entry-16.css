@@ -113,6 +113,16 @@
   width: min(960px, calc(100vw - 32px));
 }
 
+.ne-dialog[data-size="full"] {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  padding: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
 .ne-dialog[data-size="plain"] {
   width: auto;
   max-width: calc(100vw - 32px);
@@ -175,7 +185,7 @@
 }
 
 @media (max-width: 600px) {
-  .ne-dialog:not([data-size="plain"]) {
+  .ne-dialog:not([data-size="plain"], [data-size="full"]) {
     width: 100vw;
     max-width: 100vw;
     max-height: 90dvh;
@@ -185,7 +195,7 @@
     transform: translateY(24px);
   }
 
-  .ne-dialog:not([data-size="plain"])[data-open] {
+  .ne-dialog:not([data-size="plain"], [data-size="full"])[data-open] {
     transform: none;
   }
 }
@@ -198,137 +208,499 @@
   }
 }
 
-/* Full-screen frame with the award site copy */
+.ne-car-bar {
+  --ne-car-field-bg: #f1f1f1;
+  --ne-car-field-text: #0f0f0f;
+  --ne-car-field-hint: #606060;
+  --ne-car-button-bg: #0f0f0f;
+  --ne-car-button-hover: #333;
+  --ne-car-list-bg: #212121;
+  --ne-car-option-active: rgb(255 255 255 / 0.1);
+}
 
-.ne-spay {
+/* Popovers come with the UA dialog look; every layer of the event starts from a blank box. */
+.ne-car,
+.ne-car-menu,
+.ne-car-air,
+.ne-car-lens,
+.ne-car-veil,
+.ne-car-bar {
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: visible;
+}
+
+/* Pinned to the document (top, height and clip come from the script), so it scrolls with the page it wrecked. */
+.ne-car {
+  position: absolute;
+  inset: auto;
+  left: 0;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.ne-car-world {
+  position: absolute;
+  left: 0;
+}
+
+/* Damage to the side menu, fixed to the screen like the menu itself. */
+.ne-car-menu {
+  position: fixed;
+  inset: 0 auto auto 0;
+  pointer-events: none;
+}
+
+/* Fragments and dust, fixed to the screen so that no edge of the layer scrolls into sight. */
+.ne-car-air {
+  position: fixed;
+  inset: 0 auto auto 0;
+  pointer-events: none;
+}
+
+/* Debris flying at the viewer, over everything else. */
+.ne-car-lens {
   position: fixed;
   inset: 0;
-  z-index: 1600;
-  background: #000;
+  width: 100vw;
+  height: 100dvh;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.ne-car-lens canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.ne-car-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ne-car-flash {
+  background: #fff;
   opacity: 0;
-  transform: scale(0.98);
-  transition:
-    opacity 150ms cubic-bezier(0.23, 1, 0.32, 1),
-    transform 150ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 
-.ne-spay[data-open] {
-  opacity: 1;
-  transform: none;
-  transition-duration: 220ms;
+.ne-car-debris {
+  position: absolute;
+  transform-origin: center;
+  will-change: transform;
 }
 
-.ne-spay-frame {
+.ne-car-vehicle {
+  --ne-car-width: min(660px, 88vw, calc(58dvh * var(--ne-car-aspect)));
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: var(--ne-car-width);
+  aspect-ratio: var(--ne-car-aspect);
+  translate: -50% -50%;
+  visibility: hidden;
+
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ne-car-vehicle[data-view="side"] {
+  --ne-car-width: min(940px, 94vw, calc(40dvh * var(--ne-car-aspect)));
+  left: 54%;
+  top: 56%;
+}
+
+.ne-car[data-state] .ne-car-vehicle {
+  visibility: visible;
+}
+
+.ne-car:not([data-state="leaving"]) .ne-car-vehicle[data-pressable] {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.ne-car-body {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+
+.ne-car-sprite {
+  position: relative;
   display: block;
   width: 100%;
   height: 100%;
-  border: 0;
 }
 
-/* Sits under the site header, clear of its socials and the mobile menu button. */
-.ne-spay-close {
+/* Where the tyres meet the page. */
+.ne-car-shadow {
   position: absolute;
-  top: 76px;
-  right: 16px;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid #ff6a1366;
-  border-radius: 50%;
-  background: #000000b3;
-  color: #fff;
-  cursor: pointer;
-  backdrop-filter: blur(6px);
-  transition:
-    border-color 150ms ease,
-    transform 150ms cubic-bezier(0.23, 1, 0.32, 1);
+  background: radial-gradient(
+    closest-side,
+    rgb(0 0 0 / 0.85),
+    rgb(0 0 0 / 0.5) 55%,
+    transparent
+  );
+  filter: blur(10px);
 }
 
-@media (hover: hover) {
-  .ne-spay-close:hover {
-    border-color: #ff6a13;
+.ne-car-wheel {
+  position: absolute;
+  border-radius: 50%;
+  background-repeat: no-repeat;
+}
+
+.ne-car-wheel[data-fast] {
+  filter: blur(1.4px);
+}
+
+.ne-car-headlight,
+.ne-car-hazard {
+  position: absolute;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.ne-car-headlight {
+  background: radial-gradient(
+    closest-side,
+    rgb(255 250 230 / 0.95),
+    rgb(255 236 190 / 0.4) 45%,
+    transparent
+  );
+  scale: 1.6;
+  opacity: 0.35;
+}
+
+/* Light thrown on the page ahead of the car. */
+.ne-car-beam {
+  position: absolute;
+  width: 760px;
+  height: 260px;
+  background: linear-gradient(
+    to right,
+    rgb(255 244 214 / 0.32),
+    rgb(255 244 214 / 0.08) 60%,
+    transparent
+  );
+  clip-path: polygon(0 44%, 100% 0, 100% 100%, 0 56%);
+  filter: blur(6px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.ne-car-hazard {
+  background: radial-gradient(
+    closest-side,
+    rgb(255 190 80),
+    rgb(255 140 20 / 0.55) 40%,
+    transparent
+  );
+  scale: 2.4;
+  opacity: 0;
+}
+
+.ne-car[data-state="hit"] [data-parked] .ne-car-hazard {
+  animation: keyframe_1 1.1s steps(1) infinite;
+}
+
+@keyframes keyframe_1 {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
   }
 }
 
-.ne-spay-close:active {
+/* Darkness and smear between two channels; it also takes the clicks while the next page loads. */
+.ne-car-veil {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  background: #000;
+  backdrop-filter: blur(16px);
+}
+
+.ne-car-bar {
+  position: fixed;
+  inset: auto;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  width: min(720px, calc(100vw - 32px));
+  translate: -50% 0;
+  color: var(--ne-text);
+  font: 400 16px/22px var(--ne-font);
+  visibility: hidden;
+  pointer-events: auto;
+}
+
+.ne-car-bar[data-shown] {
+  visibility: visible;
+}
+
+/* The field follows the car: in from the left in profile, out of the hole head-on. */
+.ne-car-bar[data-shown][data-view="side"] .ne-car-field {
+  animation: keyframe_2 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.ne-car-bar[data-shown][data-view="front"] .ne-car-field {
+  animation: keyframe_3 520ms cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+
+@keyframes keyframe_2 {
+  from {
+    transform: translateX(calc(-50vw - 50%));
+  }
+}
+
+@keyframes keyframe_3 {
+  from {
+    opacity: 0;
+    transform: translateY(-30dvh) scale(0.4);
+  }
+}
+
+.ne-car-field {
+  display: flex;
+  box-sizing: border-box;
+  height: 68px;
+  padding: 8px;
+  border-radius: 34px;
+  background: var(--ne-car-field-bg);
+}
+
+.ne-car-input-box {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-width: 0;
+  padding: 0 12px 0 20px;
+  cursor: text;
+}
+
+.ne-car-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--ne-car-field-text);
+  font: 500 20px/28px var(--ne-font);
+}
+
+.ne-car-input::placeholder {
+  color: var(--ne-car-field-hint);
+  opacity: 1;
+}
+
+.ne-car-go {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 76px;
+  padding: 0;
+  border: 0;
+  border-radius: 26px;
+  background: var(--ne-car-button-bg);
+  color: var(--ne-text);
+  cursor: pointer;
+  transition: background-color 150ms var(--ne-ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ne-car-go:hover {
+  background: var(--ne-car-button-hover);
+}
+
+.ne-car-go:active {
   transform: scale(0.97);
 }
 
-.ne-spay-close:focus-visible {
-  outline: 2px solid #ff6a13;
-  outline-offset: 2px;
-}
-
-/* Reopen chip on the channel page */
-
-.ne-spay-reopen {
-  position: fixed;
-  left: 16px;
-  bottom: calc(16px + env(safe-area-inset-bottom));
-  z-index: 1550;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  height: 48px;
-  padding: 0 18px 0 14px;
-  border: 1px solid transparent;
-  border-radius: 4px;
-  background:
-    linear-gradient(#000, #000) padding-box,
-    linear-gradient(135deg, #ff6a13 0%, #ff6a1300 40% 60%, #ff6a13 100%)
-      border-box;
-  color: #fff;
-  font: 500 14px/1 var(--ne-font);
-  cursor: pointer;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.5);
+.ne-car-suggest {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 8px);
+  max-height: min(344px, 46dvh);
+  padding: 8px 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 12px;
+  background: var(--ne-car-list-bg);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.55);
   opacity: 0;
-  transform: translateY(8px);
+  transform: translateY(4px);
+  visibility: hidden;
   transition:
-    opacity 200ms cubic-bezier(0.23, 1, 0.32, 1),
-    transform 200ms cubic-bezier(0.23, 1, 0.32, 1);
+    opacity 150ms var(--ne-ease-out),
+    transform 150ms var(--ne-ease-out),
+    visibility 0s 150ms;
 }
 
-.ne-spay-reopen[hidden] {
-  display: none;
-}
-
-.ne-spay-reopen[data-open] {
+.ne-car-bar[data-open] .ne-car-suggest {
   opacity: 1;
   transform: none;
+  visibility: visible;
+  transition:
+    opacity 150ms var(--ne-ease-out),
+    transform 150ms var(--ne-ease-out);
 }
 
-.ne-spay-reopen:active {
-  transform: scale(0.97);
+.ne-car-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+  cursor: pointer;
 }
 
-.ne-spay-reopen-logo {
-  width: auto;
-  height: 15px;
+.ne-car-option:hover,
+.ne-car-option[data-active] {
+  background: var(--ne-car-option-active);
+}
+
+.ne-car-avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #3f3f3f;
+  color: var(--ne-text);
+  font-weight: 500;
+}
+
+.ne-car-option-text {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.ne-car-option-name,
+.ne-car-option-handle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ne-car-option-name {
+  font-weight: 500;
+}
+
+.ne-car-option-name svg {
+  margin-left: 4px;
+  vertical-align: -2px;
+  color: var(--ne-text-secondary);
+}
+
+.ne-car-wait {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+}
+
+.ne-car-wait i {
+  display: block;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.1);
+  animation: keyframe_4 1.2s ease-in-out infinite alternate;
+}
+
+.ne-car-wait > i {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.ne-car-wait span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ne-car-wait span i {
+  width: 160px;
+  height: 12px;
+}
+
+.ne-car-wait span i + i {
+  width: 110px;
+  height: 10px;
+}
+
+@keyframes keyframe_4 {
+  to {
+    opacity: 0.4;
+  }
+}
+
+.ne-car-option-handle {
+  color: var(--ne-text-secondary);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.ne-car-nothing {
+  display: block;
+  padding: 8px 16px;
+  color: var(--ne-text-secondary);
 }
 
 @media (max-width: 600px) {
-  /* The site's ticket widget takes the top right corner on phones. */
-  .ne-spay-close {
-    top: 72px;
-    right: auto;
-    left: 12px;
+  .ne-car-bar {
+    bottom: calc(16px + env(safe-area-inset-bottom));
   }
 
-  .ne-spay-reopen {
-    top: 64px;
-    bottom: auto;
-    left: 12px;
+  .ne-car-field {
+    height: 60px;
+    padding: 6px;
+    border-radius: 30px;
+  }
+
+  .ne-car-input-box {
+    padding: 0 8px 0 16px;
+  }
+
+  .ne-car-input {
+    font-size: 18px;
+  }
+
+  .ne-car-go {
+    width: 60px;
+    border-radius: 24px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ne-spay,
-  .ne-spay-reopen {
-    transition-duration: 0ms;
+  .ne-car-suggest {
+    transition: none;
   }
-}
 
-.ne-spay[data-dialog] .ne-spay-close {
-  visibility: hidden;
+  .ne-car-wait i {
+    animation: none;
+  }
+
+  .ne-car-bar[data-shown][data-view] .ne-car-field {
+    animation: none;
+  }
 }

@@ -112,6 +112,16 @@
   width: min(960px, calc(100vw - 32px));
 }
 
+.ne-dialog[data-size="full"] {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  padding: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
 .ne-dialog[data-size="plain"] {
   width: auto;
   max-width: calc(100vw - 32px);
@@ -174,7 +184,7 @@
 }
 
 @media (max-width: 600px) {
-  .ne-dialog:not([data-size="plain"]) {
+  .ne-dialog:not([data-size="plain"], [data-size="full"]) {
     width: 100vw;
     max-width: 100vw;
     max-height: 90dvh;
@@ -184,7 +194,7 @@
     transform: translateY(24px);
   }
 
-  .ne-dialog:not([data-size="plain"])[data-open] {
+  .ne-dialog:not([data-size="plain"], [data-size="full"])[data-open] {
     transform: none;
   }
 }

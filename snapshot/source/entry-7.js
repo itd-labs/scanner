@@ -1,580 +1,671 @@
-const local_62faa018 =
-  location.hostname.includes("twitch") || location.hostname === "localhost"
-    ? "twitch"
-    : "youtube";
-document.documentElement.dataset.neSite = local_62faa018;
-const local_a1e12a9e = new Map();
-const local_0f018a95 = [];
-const local_0f018a95_2 = [];
-function fn_4b0fba6f(arg, arg_2) {
-  let local = local_a1e12a9e.get(arg);
-  if (!local) {
-    local_a1e12a9e.set(arg, (local = new Map()));
-  }
-  if (!local.has(arg_2)) {
-    local.set(arg_2, arg.getAttribute(arg_2));
-  }
-}
-function fn_deb95e2d(arg, arg_2, arg_3) {
-  if (!arg || arg.getAttribute(arg_2) === arg_3) {
-    return;
-  }
-  fn_4b0fba6f(arg, arg_2);
-  if (arg_3 === null) {
-    arg.removeAttribute(arg_2);
-  } else {
-    arg.setAttribute(arg_2, arg_3);
-  }
-}
-function fn_7e6c0b5d(arg, arg_2, arg_3) {
-  fn_deb95e2d(arg, arg_2, arg_3 ? "" : null);
-}
-function fn_459b0383(arg, arg_2, arg_3) {
-  if (arg) {
-    fn_deb95e2d(
-      arg,
-      "class",
-      arg.className
-        .replace(arg_2, arg_3)
-        .replace(/\s+/g, "./entry-7.js")
-        .trim(),
+async function fn_5817bb11(arg) {
+  try {
+    let local = await fetch(arg);
+    if (!local.ok) {
+      return;
+    }
+    return await new OfflineAudioContext(2, 1, 44100).decodeAudioData(
+      await local.arrayBuffer(),
     );
-  }
-}
-function fn_edc6d4e7(arg, arg_2) {
-  if (!arg) {
+  } catch {
     return;
   }
-  fn_4b0fba6f(arg, "style");
-  Object.assign(arg.style, arg_2);
 }
-function fn_8886e6cf(arg, arg_2) {
-  if (!arg || !arg_2 || arg.parentNode === arg_2) {
-    return;
+function fn_7713826c() {
+  let local = navigator.audioSession;
+  if (local) {
+    local.type = "playback";
   }
-  local_0f018a95.push({
-    node: arg,
-    parent: arg.parentNode,
-    next: arg.nextSibling,
-  });
-  arg_2.appendChild(arg);
+  return new AudioContext();
 }
-function fn_d2555347(arg, arg_2) {
-  let local = document.createElement(arg);
-  local.className = arg_2;
-  local_0f018a95_2.push(local);
+const local_f06debfc = 3;
+const local_f06debfc_2 = 0.7;
+const local_f06debfc_3 = 0.82;
+function fn_567ff739() {
+  return Float32Array.from(
+    {
+      length: 4097,
+    },
+    (arg, arg_2) => {
+      let local = ((arg_2 / 4096) * 2 - 1) * local_f06debfc;
+      let local_2 = Math.max(0, Math.abs(local) - local_f06debfc_2);
+      if (local_2) {
+        return (
+          Math.sign(local) *
+          (local_f06debfc_2 +
+            (local_f06debfc_3 - local_f06debfc_2) *
+              Math.tanh(local_2 / (local_f06debfc_3 - local_f06debfc_2)))
+        );
+      }
+      return local;
+    },
+  );
+}
+function fn_418a3bd4() {
+  let local = fn_7713826c();
+  let local_2 = local.createGain();
+  let local_3 = local.createWaveShaper();
+  local_3.curve = fn_567ff739();
+  local_3.oversample = "4x";
+  local_2.gain.value = 1 / local_f06debfc;
+  local_2.connect(local_3).connect(local.destination);
+  return {
+    ctx: local,
+    master: local_2,
+  };
+}
+const local_497375be = (arg) =>
+  Math.min(1, Math.max(-1, (arg / innerWidth) * 2 - 1)) * 0.7;
+const local_f06debfc_4 = 0.032;
+const local_f06debfc_5 = 0.1;
+function fn_026216de(arg) {
+  let local = arg.getChannelData(0);
+  let local_2 = local.reduce((arg, arg_2) => Math.max(arg, Math.abs(arg_2)), 0);
+  return Math.max(
+    0,
+    local.findIndex((arg) => Math.abs(arg) > local_2 * local_f06debfc_5) /
+      arg.sampleRate -
+      0.002,
+  );
+}
+const local_22de8a7f = (arg) => (Math.random() * 2 - 1) * arg;
+function fn_2cb14dec(arg) {
+  let local = ["pointerdown", "pointerup", "keydown"];
+  let local_2 = () => {
+    if (navigator.userActivation && !navigator.userActivation.isActive) {
+      return;
+    }
+    for (let local of local) {
+      removeEventListener(local, local_2, true);
+    }
+    arg();
+  };
+  for (let local of local) {
+    addEventListener(local, local_2, true);
+  }
+}
+function fn_cef85ead(arg) {
+  arg.load();
+  fn_2cb14dec(() => void arg.open());
+  return () => {
+    if (!navigator.userActivation?.hasBeenActive) {
+      return true;
+    }
+    arg.open();
+    return false;
+  };
+}
+function fn_d43f9d11(arg) {
+  let local = new Map();
+  let local_2 = new Map();
+  let local_3 = new Map();
+  let local_4;
+  let local_5 = (arg) => {
+    let local = arg.join();
+    let local_2 = arg.filter((arg) => local_2.has(arg));
+    let local_3 =
+      local_2.length > 1
+        ? local_2.filter((arg) => arg !== local_3.get(local))
+        : local_2;
+    let local_4 = local_3[Math.floor(Math.random() * local_3.length)];
+    if (local_4) {
+      local_3.set(local, local_4);
+    }
+    return local_4;
+  };
+  return {
+    async load(arg = Object.keys(arg)) {
+      for (let local of arg) {
+        if (local.has(local)) {
+          continue;
+        }
+        local.set(
+          local,
+          fn_5817bb11(arg[local]).then((arg) => {
+            if (arg) {
+              local_2.set(local, {
+                buffer: arg,
+                attack: fn_026216de(arg),
+              });
+            }
+          }),
+        );
+      }
+      await Promise.all(arg.map((arg) => local.get(arg)));
+    },
+    async open() {
+      local_4 ??= fn_418a3bd4();
+      if (local_4.ctx.state === "suspended") {
+        await local_4.ctx.resume();
+      }
+    },
+    hit(
+      arg,
+      {
+        signal: arg_2,
+        gain: arg_3 = 1,
+        pan: arg_4 = 0,
+        panTo: arg_5,
+        rate: arg_6 = 1,
+        isExact: arg_7 = false,
+        delay: arg_8 = 0,
+        length: arg_9,
+        fade: arg_10 = 0.08,
+      } = {},
+    ) {
+      let local = local_2.get(local_5(arg));
+      if (arg_2?.aborted || !local_4 || !local) {
+        return 0;
+      }
+      let { ctx: local_2, master: local_3 } = local_4;
+      let local_4 = local_2.outputLatency
+        ? Math.max(0, local_f06debfc_4 - local_2.outputLatency)
+        : 0;
+      let local_5 = local_2.currentTime + arg_8 + local_4;
+      let local_6 = local_2.createBufferSource();
+      local_6.buffer = local.buffer;
+      local_6.playbackRate.value =
+        arg_6 * (arg_7 ? 1 : 1 + local_22de8a7f(0.04));
+      let local_7 = local_2.createGain();
+      let local_8 = arg_3 * 10 ** (local_22de8a7f(1.5) / 20);
+      local_7.gain.value = local_8;
+      let local_9 = local_2.createStereoPanner();
+      local_9.pan.setValueAtTime(arg_4, local_5);
+      let local_10 = Math.min(
+        arg_9 ?? Infinity,
+        (local.buffer.duration - local.attack) / local_6.playbackRate.value,
+      );
+      if (arg_5 !== undefined) {
+        local_9.pan.linearRampToValueAtTime(arg_5, local_5 + local_10);
+      }
+      if (arg_9 !== undefined) {
+        local_7.gain.setValueAtTime(
+          local_8,
+          Math.max(local_5, local_5 + local_10 - arg_10),
+        );
+        local_7.gain.linearRampToValueAtTime(0, local_5 + local_10);
+      }
+      local_6.connect(local_7).connect(local_9).connect(local_3);
+      local_6.start(local_5, local.attack);
+      local_6.stop(local_5 + local_10);
+      if (arg_2) {
+        let local = () => local_6.stop();
+        arg_2.addEventListener("abort", local, {
+          once: true,
+        });
+        local_6.onended = () => arg_2.removeEventListener("abort", local);
+      }
+      return local_10;
+    },
+  };
+}
+const local_58ab0f9a = document.documentElement.hasAttribute("data-ne-mobile");
+const local_ff72809e = local_58ab0f9a
+  ? 'main > :has(img[class*="croppedBanner"])'
+  : ".channel-root__player";
+const local_f78dbe06 = ".ne-tl-ui";
+const local_f06debfc_6 = 500;
+const local_f06debfc_7 = 1400;
+const local_70e2cb1e = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const local_0bf0d85a = (arg, arg_2) => arg + Math.random() * (arg_2 - arg);
+function fn_aafbb7fc(arg) {
+  let local = new Image();
+  local.src = arg;
+  local.decode().catch(() => {});
   return local;
 }
-function fn_b477ed4a(arg) {
-  local_0f018a95_2.push(arg);
-}
-function fn_84bbead0() {
-  for (let {
-    node: local,
-    parent: local_2,
-    next: local_3,
-  } of local_0f018a95.reverse()) {
-    local_2.insertBefore(local, local_3);
-  }
-  local_0f018a95.length = 0;
-  for (let local of local_0f018a95_2) {
-    local.remove();
-  }
-  local_0f018a95_2.length = 0;
-  for (let [local, local_2] of local_a1e12a9e) {
-    for (let [local, local_2] of local_2) {
-      if (local_2 === null) {
-        local.removeAttribute(local);
-      } else {
-        local.setAttribute(local, local_2);
-      }
+function fn_2ee2ec59(arg, arg_2, arg_3) {
+  return (arg, arg_2, arg_3) => {
+    if (arg_3()) {
+      return;
     }
-  }
-  local_a1e12a9e.clear();
+    arg.hit(arg_2, {
+      delay: Math.max(0, arg - 0.4),
+      length: 0.4,
+      fade: 0.1,
+      pan: local_497375be(arg_2),
+      panTo: local_497375be(arg_3),
+    });
+  };
 }
-const local_2293605f = (arg) => document.querySelector(arg);
-const local_2293605f_2 = (arg) => document.querySelectorAll(arg);
-const local_f06debfc = 3;
-const local_4f61be47 = ["Главная", "Shorts", "Вы"];
-const local_fcbddb60 =
-  '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M18.4 7.6 12 14 5.6 7.6 4.2 9l7.8 7.8L19.8 9z"/></svg>';
-function fn_0ee49629() {
-  let local = local_2293605f("ytd-masthead ytd-topbar-logo-renderer a#logo");
-  let local_2 = local_2293605f(
-    "yt-page-header-view-model .ytPageHeaderViewModelTitle",
-  )?.textContent?.trim();
-  if (!local || !local_2) {
-    return;
-  }
-  let local_3 = fn_d2555347("span", "ne-m-topbar-title");
-  local_3.textContent = local_2;
-  local.append(local_3);
+function fn_182bc9e4(arg) {
+  let local = () => (document.fullscreenElement ?? document.body).append(arg);
+  local();
+  document.addEventListener("fullscreenchange", local);
 }
-function fn_15bd4ae2() {
-  let local = fn_d2555347("nav", "ne-m-pivot");
-  for (let local of local_4f61be47) {
-    let local = local_2293605f(
-      `#guide ytd-guide-entry-renderer a#endpoint[title="${local}"]`,
-    );
-    let local_2 = document.createElement("a");
-    local_2.className = "ne-m-pivot-tab";
-    local_2.href = local?.getAttribute("href") ?? "/";
-    let local_3 = local?.querySelector("yt-icon")?.cloneNode(true);
-    if (local_3) {
-      local_2.append(local_3);
-    }
-    local_2.append(local);
-    local.append(local_2);
-  }
-  document.body.append(local);
-}
-function fn_faf3de2e() {
-  for (let local of local_2293605f_2("ytd-shelf-renderer")) {
-    let local = local.querySelector("yt-horizontal-list-renderer #items");
-    if (
-      !local ||
-      local.childElementCount <= local_f06debfc ||
-      local.querySelector("ytd-post-renderer, ytm-shorts-lockup-view-model-v2")
-    ) {
-      continue;
-    }
-    let local_2 = fn_d2555347("button", "ne-m-expand");
-    local_2.innerHTML = local_fcbddb60;
-    local_2.addEventListener("click", () =>
-      local.toggleAttribute("data-ne-expanded"),
-    );
-    local.querySelector("#contents")?.after(local_2);
-  }
-}
-function fn_f87d1776() {
-  for (let local of local_2293605f_2(
-    "ytd-grid-channel-renderer #channel-info #title",
-  )) {
-    let local = local
-      .closest("a")
-      ?.getAttribute("href")
-      ?.match(/@[^/?]+/)?.[0];
-    if (!local) {
-      continue;
-    }
-    let local_2 = fn_d2555347("span", "ne-m-handle");
-    local_2.textContent = local;
-    local.after(local_2);
-  }
-  let local = local_2293605f(
-    "yt-page-header-view-model .ytPageHeaderViewModelTitle",
-  )?.textContent?.trim();
-  if (!local) {
-    return;
-  }
-  for (let local of local_2293605f_2(
-    ".ytLockupViewModelHost:has(yt-collections-stack) yt-content-metadata-view-model",
-  )) {
-    let local = fn_d2555347("span", "ne-m-owner");
-    local.textContent = `${local} · Плейлист`;
-    local.prepend(local);
-  }
-}
-function fn_0dd19bc1() {
-  fn_7e6c0b5d(document.documentElement, "data-ne-mobile", true);
-  fn_0ee49629();
-  fn_15bd4ae2();
-  fn_faf3de2e();
-  fn_f87d1776();
-}
-const local_f06debfc_2 = 1440;
-const local_f06debfc_3 = 600;
-const local_f06debfc_4 = 1313;
-const local_f06debfc_5 = 792;
-const local_eeb70029 = [0, 458, 670, 886, 1098, 1313];
-const local_21def58e = [
-  "items",
-  "posts",
-  "slim-items",
-  "game-cards",
-  "mini-game-cards",
-  "channel-items",
-];
-const local_9458ff3a = {
-  1: [1, 1, 1, 1, 1, 1],
-  2: [1, 1, 2, 2, 2, 2],
-  3: [2, 2, 2, 3, 3, 3],
-  4: [2, 2, 4, 4, 4, 4],
-  5: [3, 3, 5, 6, 6, 6],
-  6: [3, 3, 6, 7, 7, 7],
-};
-const local_b23c21c1 = [...local_2293605f_2("[guide-persistent-and-visible]")];
-const local_23608dd8 =
-  '<span class="yt-icon-shape style-scope yt-icon ytSpecIconShapeHost"><div style="width: 100%; height: 100%; display: block; fill: currentcolor;"><svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; width: 100%; height: 100%;"><path d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z"></path></svg></div></span>';
-function fn_2559fc55() {
-  let local = local_2293605f("ytd-mini-guide-renderer #items");
-  if (!local) {
-    return;
-  }
-  for (let local of [
-    ...local_2293605f_2("#guide ytd-guide-entry-renderer a#endpoint[title]"),
-  ].slice(0, 4)) {
-    let local = fn_d2555347(
-      "ytd-mini-guide-entry-renderer",
-      "style-scope ytd-mini-guide-renderer",
-    );
-    let local_2 = document.createElement("a");
-    local_2.id = "endpoint";
-    local_2.className =
-      "yt-simple-endpoint style-scope ytd-mini-guide-entry-renderer";
-    local_2.href = local.getAttribute("href") ?? "/";
-    local_2.title = local.title;
-    local_2.setAttribute("aria-label", local.title);
-    let local_3 = local.querySelector("yt-icon")?.cloneNode(true);
-    if (local_3) {
-      local_3.id = "icon";
-      local_3.className =
-        "guide-icon style-scope ytd-mini-guide-entry-renderer";
-      local_2.append(local_3);
-    }
-    let local_4 = document.createElement("span");
-    local_4.className = "title style-scope ytd-mini-guide-entry-renderer";
-    local_4.textContent = local.title;
-    local_2.append(local_4);
-    local.append(local_2);
-    local.append(local);
-  }
-}
-function fn_f8e215f0(arg) {
-  if (arg === 240) {
-    return;
-  }
-  for (let local of [
-    local_2293605f("tp-yt-app-drawer#guide"),
-    local_2293605f("tp-yt-app-drawer#guide > #contentContainer"),
-  ]) {
-    fn_7e6c0b5d(local, "opened", false);
-    fn_7e6c0b5d(local, "persistent", false);
-  }
-  fn_7e6c0b5d(local_2293605f("div#header.ytd-app"), "hidden", false);
-  for (let local of local_b23c21c1) {
-    fn_7e6c0b5d(local, "guide-persistent-and-visible", false);
-    fn_7e6c0b5d(local, "mini-guide-visible", arg === 72);
-  }
-  let local = local_2293605f("ytd-mini-guide-renderer");
-  fn_7e6c0b5d(local, "hidden", arg !== 72);
-  fn_7e6c0b5d(local, "disable-upgrade", arg !== 72);
-  if (arg === 72) {
-    fn_2559fc55();
-  }
-}
-function fn_af481af3() {
-  let local = local_2293605f("#search-button-narrow yt-icon");
-  if (!local || local.childElementCount) {
-    return;
-  }
-  local.insertAdjacentHTML("beforeend", local_23608dd8);
-  fn_b477ed4a(local.lastElementChild);
-}
-function fn_d0d447fd(arg, arg_2) {
-  let local = local_eeb70029.findLastIndex((arg) => arg - arg_2 >= arg) + 1;
-  for (let local of local_2293605f_2(
-    "ytd-two-column-browse-results-renderer.grid, ytd-tabbed-page-header.grid",
-  )) {
-    fn_459b0383(local, /\bgrid-\d+-columns\b/, `grid-${local}-columns`);
-  }
-  if (arg_2 !== 240 || local !== 5) {
-    for (let local of local_2293605f_2("ytd-rich-grid-renderer[style]")) {
-      fn_4b0fba6f(local, "style");
-      local_21def58e.forEach((arg, arg_2) =>
-        local.style.setProperty(
-          `--ytd-rich-grid-${arg}-per-row`,
-          String(local_9458ff3a[local][arg_2]),
-        ),
-      );
-    }
-  }
-  for (let local of local_2293605f_2(
-    "ytd-item-section-renderer.ytd-section-list-renderer",
-  )) {
-    fn_7e6c0b5d(local, "is-grid-view-enabled", arg < 1000);
-  }
-}
-function fn_904a56a9(arg, arg_2) {
-  if (arg_2 < 1024) {
-    for (let local of arg.querySelectorAll(
-      ".ytContentMetadataViewModelMediumText, .ytAttributionViewModelMediumText, .ytTruncatedTextMediumText",
-    )) {
-      fn_459b0383(
-        local,
-        /\byt(ContentMetadata|Attribution|TruncatedText)(ViewModel)?MediumText\b/g,
-        "",
-      );
-    }
-    for (let local of arg.querySelectorAll(
-      "truncated-text [style*='2rem'], truncated-text[style*='2rem']",
-    )) {
-      let local =
-        arg_2 < 600 && local.matches("truncated-text-content")
-          ? "3.6rem"
-          : "1.8rem";
-      fn_deb95e2d(
-        local,
-        "style",
-        local.getAttribute("style").replace(/(?<![\d.])2rem/g, local),
-      );
-    }
-  }
-  let local =
-    arg_2 < 600 ? "ExtraLarge" : arg_2 < 840 ? "ExtraExtraLarge" : "Giant";
-  for (let local of arg.querySelectorAll(
-    ".ytSpecAvatarShapeButtonGiant, .ytSpecAvatarShapeAvatarSizeGiant",
-  )) {
-    fn_459b0383(
-      local,
-      /\b(ytSpecAvatarShapeButton|ytSpecAvatarShapeAvatarSize)Giant\b/,
-      `$1${local}`,
-    );
-  }
-  let local_2 = arg.querySelector(
-    ".ytPageHeaderViewModelHeadline ~ .ytPageHeaderViewModelHeadlineInfo:empty",
+const local_e5e0c35f = () =>
+  document.querySelector(
+    document.documentElement.dataset.neTl === "watch"
+      ? local_f78dbe06
+      : local_ff72809e,
   );
-  if (arg_2 < 840 && local_2) {
-    if (arg_2 < 600) {
-      fn_8886e6cf(
-        arg.querySelector(
-          ".ytPageHeaderViewModelHeadline .ytPageHeaderViewModelDescription",
-        ),
-        local_2,
-      );
+function fn_b20032e2({
+  pick: arg,
+  onAim: arg_2,
+  onThrow: arg_3,
+  step: arg_4,
+  onRetarget: arg_5,
+}) {
+  let local = document.createElement("div");
+  local.className = "ne-throw-field";
+  let local_2 = document.createElement("canvas");
+  local_2.className = "ne-throw-air";
+  fn_182bc9e4(local_2);
+  let local_3 = local_2.getContext("2d");
+  let local_4 = () => {
+    let local = Math.min(devicePixelRatio, 2);
+    local_2.width = Math.round(innerWidth * local);
+    local_2.height = Math.round(innerHeight * local);
+    local_3.setTransform(local, 0, 0, local, 0, 0);
+  };
+  local_4();
+  addEventListener("resize", local_4);
+  let local_5 = () => local.getBoundingClientRect();
+  let local_6 = ({ u: arg, v: arg_2 }) => {
+    let {
+      left: local,
+      top: local_2,
+      width: local_3,
+      height: local_4,
+    } = local_5();
+    return {
+      x: local + arg * local_3,
+      y: local_2 + arg_2 * local_4,
+    };
+  };
+  let local_7 = (arg, arg_2) => {
+    let {
+      left: local,
+      top: local_2,
+      width: local_3,
+      height: local_4,
+    } = local_5();
+    return {
+      u: (arg - local) / local_3,
+      v: (arg_2 - local_2) / local_4,
+    };
+  };
+  let local_8 = () => Math.min(56, innerWidth * 0.12);
+  let local_9 = () => {
+    let local = local_e5e0c35f();
+    if (!local || local === local.parentElement) {
+      return;
     }
-    fn_8886e6cf(
-      arg.querySelector(
-        ".ytPageHeaderViewModelHeadline .ytPageHeaderViewModelAttribution",
-      ),
-      local_2,
-    );
-    let local = arg.querySelector(
-      ".ytPageHeaderViewModelHeadline yt-flexible-actions-view-model",
-    );
-    if (local) {
-      let local = fn_d2555347("div", "ytFlexibleActionsViewModelActionRow");
-      for (let local of [
-        ...local.querySelectorAll(":scope > .ytFlexibleActionsViewModelAction"),
-      ]) {
-        fn_459b0383(local, /$/, " ytFlexibleActionsViewModelActionRowAction");
-        fn_8886e6cf(local, local);
+    if (getComputedStyle(local).position === "static") {
+      local.style.position = "relative";
+    }
+    let local_2 = local.isConnected;
+    local.prepend(local);
+    if (local_2) {
+      arg_5?.();
+    }
+  };
+  local_9();
+  setInterval(local_9, local_f06debfc_6);
+  let local_10 = [];
+  let local_11 = 0;
+  let local_12 = 0;
+  let local_13 = (arg) => {
+    let local = Math.min(0.05, (arg - local_12) / 1000);
+    local_12 = arg;
+    local_3.clearRect(0, 0, innerWidth, innerHeight);
+    for (let local = local_10.length - 1; local >= 0; local--) {
+      let local = local_10[local];
+      let local_2 = Math.min(1, (arg - local.start) / local.duration);
+      if (local_2 >= 1) {
+        local_10.splice(local, 1);
+        local.projectile.land(local.at, local.spin);
+        continue;
       }
-      local.append(local);
-      fn_459b0383(
-        local,
-        /\b(ytPageHeaderViewModelFlexibleActionsMarginBottom|ytFlexibleActionsViewModelInline)\b/g,
-        "",
-      );
-      fn_8886e6cf(local, local_2);
-    }
-  }
-  if (arg_2 < 600) {
-    fn_459b0383(
-      arg.querySelector(".ytPageHeaderViewModelTitleLarge"),
-      /\bytPageHeaderViewModelTitleLarge\b/,
-      "ytPageHeaderViewModelTitleMedium",
-    );
-    fn_459b0383(
-      arg.querySelector(".ytPageHeaderViewModelContentMetadata"),
-      /\bytContentMetadataViewModelInline\b/,
-      "",
-    );
-    for (let local of arg.querySelectorAll(
-      ".ytContentMetadataViewModelMetadataRowInline",
-    )) {
-      fn_459b0383(local, /\bytContentMetadataViewModelMetadataRowInline\b/, "");
-    }
-    for (let local of arg.querySelectorAll(
-      ".ytContentMetadataViewModelDelimiterStandalone",
-    )) {
-      fn_edc6d4e7(local, {
-        display: "none",
-      });
-    }
-    let local = arg.querySelector("yt-image-banner-view-model");
-    if (
-      local &&
-      !local.classList.contains("ytImageBannerViewModelSmallInset")
-    ) {
-      fn_deb95e2d(
-        local,
-        "class",
-        `${local.className} ytImageBannerViewModelSmallInset`,
+      let { x: local_3, y: local_4 } = local_6(local.at);
+      let local_5 = local.sx + (local_3 - local.sx) * local_2;
+      let local_6 =
+        local.sy +
+        (local_4 - local.sy) * local_2 -
+        local.arc * 4 * local_2 * (1 - local_2);
+      local.projectile.draw(
+        local_3,
+        local_5,
+        local_6,
+        local.size + (local.startSize - local.size) * (1 - local_2) ** 1.6,
+        local.spin * local_2,
       );
     }
-  }
-  fn_55086fbf(arg);
-}
-function fn_55086fbf(arg) {
-  for (let local of arg.querySelectorAll("truncated-text")) {
-    let local = local.querySelector(".ytTruncatedTextInlineButton");
-    let local_2 = local.querySelector(".ytTruncatedTextAbsoluteButton");
-    if (local && local_2?.style.left) {
-      fn_edc6d4e7(local_2, {
-        left: `${local.getBoundingClientRect().left - local.getBoundingClientRect().left}px`,
+    let local_2 = arg_4?.(local) ?? false;
+    local_11 = local_10.length || local_2 ? requestAnimationFrame(local_13) : 0;
+  };
+  let local_14 = () => {
+    if (local_11) {
+      return;
+    }
+    local_12 = performance.now();
+    local_11 = requestAnimationFrame(local_13);
+  };
+  let local_15 = (arg, arg_2) => {
+    let local = Math.random() < 0.5;
+    let { x: local_2 } = local_6(arg);
+    let local_3 =
+      local_2 + (local ? -1 : 1) * local_0bf0d85a(0.15, 0.45) * innerWidth;
+    let local_4 = local_70e2cb1e ? 260 : local_0bf0d85a(520, 660);
+    local_10.push({
+      projectile: arg_2,
+      sx: local_3,
+      sy: innerHeight + 90,
+      at: arg,
+      arc: local_0bf0d85a(0.22, 0.34) * innerHeight,
+      start: performance.now(),
+      duration: local_4,
+      spin: (local ? 1 : -1) * local_0bf0d85a(4, 9),
+      size: local_8(),
+      startSize: local_8() * 3.2,
+    });
+    arg_3?.(local_4 / 1000, local_3, local_2);
+    local_14();
+  };
+  let local_16 = arg_2 ?? ((arg) => arg && local_15(arg, arg()));
+  local.addEventListener("pointerdown", (arg) => {
+    arg.preventDefault();
+    local_16(local_7(arg.clientX, arg.clientY));
+  });
+  let local_17 = new IntersectionObserver(
+    ([arg]) => {
+      if (!arg?.isIntersecting || !local.offsetWidth) {
+        return;
+      }
+      local_17.disconnect();
+      local_16({
+        u: local_0bf0d85a(0.55, 0.75),
+        v: local_0bf0d85a(0.3, 0.6),
       });
-    }
-  }
+    },
+    {
+      threshold: 0.5,
+    },
+  );
+  local_17.observe(local);
+  return {
+    field: local,
+    air: local_3,
+    box: local_5,
+    toScreen: local_6,
+    toSpot: local_7,
+    size: local_8,
+    wake: local_14,
+  };
 }
-function fn_fecc54ac() {
-  let local = local_2293605f("tp-yt-paper-tabs#tabs #tabsContainer");
-  let local_2 = local_2293605f("tp-yt-paper-tabs#tabs #right");
-  if (local && local_2 && local.scrollWidth > local.clientWidth + 1) {
-    fn_459b0383(local_2, /\bhidden\b/, "");
-    fn_edc6d4e7(local_2, {
-      pointerEvents: "",
-    });
-  }
-}
-function fn_4c2251bd(arg) {
-  if (arg - 240 >= local_eeb70029[5]) {
-    fn_d0d447fd(arg, 240);
-  }
-  let local = local_2293605f("tp-yt-app-header#header");
-  if (local && arg > local_f06debfc_2) {
-    fn_edc6d4e7(local_2293605f("#contentContainer.tp-yt-app-header-layout"), {
-      paddingTop: `${local.getBoundingClientRect().height}px`,
-    });
-  }
-  let local_2 = document.querySelector("yt-page-header-view-model");
-  if (local_2) {
-    fn_55086fbf(local_2);
-  }
-}
-function fn_2bf5be41(arg) {
-  let local = arg >= local_f06debfc_4 ? 240 : arg >= local_f06debfc_5 ? 72 : 0;
-  fn_f8e215f0(local);
-  fn_af481af3();
-  fn_d0d447fd(arg, local);
-  let local_2 = local_2293605f("tp-yt-app-header#header");
-  fn_edc6d4e7(local_2, {
-    left: `${local}px`,
-  });
-  let local_3 = document.querySelector("yt-page-header-view-model");
-  if (local_3) {
-    fn_904a56a9(local_3, arg);
-  }
-  fn_fecc54ac();
-  if (arg < local_f06debfc_3) {
-    fn_0dd19bc1();
-  }
-  if (local_2) {
-    fn_edc6d4e7(local_2293605f("#contentContainer.tp-yt-app-header-layout"), {
-      paddingTop: `${local_2.getBoundingClientRect().height}px`,
-    });
-  }
-}
-function fn_2bd53e7e(arg) {
-  let local = local_2293605f(".persistent-player");
-  let local_2 = local_2293605f(".channel-root__player");
-  let local_3 = local?.offsetParent;
-  if (!local || !local_2 || !local_3) {
-    return;
-  }
-  if (!local_2293605f(".channel-root__player--offline")) {
-    let local = Math.max(
-      local_3.clientWidth / local.offsetWidth,
-      local_2.offsetHeight / local.offsetHeight,
-    );
-    fn_edc6d4e7(local, {
-      transformOrigin: "center top",
-      transform: `translateX(${(local_3.clientWidth - local.offsetWidth) / 2}px) scale(${local})`,
-    });
-    return;
-  }
-  let local_4 = local_2293605f("[data-target='persistent-player-content']");
-  if (local_4) {
-    let local = local_4.getBoundingClientRect();
-    let local_2 = local_3.getBoundingClientRect();
-    fn_edc6d4e7(local, {
-      left: `${local.left - local_2.left + local_3.scrollLeft}px`,
-      top: `${local.top - local_2.top + local_3.scrollTop}px`,
-      width: `${local.width}px`,
-      height: `${local.height}px`,
-    });
-  }
-  let local_5 = local_2293605f(".channel-root__info");
-  if (local_5?.style.marginTop) {
-    fn_edc6d4e7(local_5, {
-      marginTop: `${local_2.getBoundingClientRect().height - (arg >= 768 ? 16 : 0)}px`,
-    });
-  }
-}
-function fn_849ed46a() {
-  let local = local_2293605f("tp-yt-app-header#header");
-  let local_2 = local?.querySelector("#tabs-container");
-  let local_3 = local_2293605f("#masthead-container");
-  let local_4 = local?.closest("ytd-browse");
-  let local_5 = local_4?.querySelector(":scope > #header");
-  if (!local || !local_2 || !local_3 || !local_4 || !local_5?.contains(local)) {
-    return;
-  }
-  let local_6 = getComputedStyle(local).zIndex;
-  fn_edc6d4e7(local, {
-    position: "relative",
-    left: "",
-    marginTop: "0px",
-    animation: "none",
-    transform: "none",
-  });
-  fn_edc6d4e7(local_2293605f("#contentContainer.tp-yt-app-header-layout"), {
-    paddingTop: "0px",
-  });
-  fn_edc6d4e7(local.querySelector("tp-yt-app-toolbar"), {
-    animation: "none",
-    backgroundColor: "var(--yt-spec-base-background, #0f0f0f)",
-  });
-  fn_edc6d4e7(local_4, {
-    overflow: "clip",
-    minWidth: "0",
-  });
-  let local_7 =
-    local_2.getBoundingClientRect().top - local_5.getBoundingClientRect().top;
-  fn_edc6d4e7(local_5, {
-    position: "sticky",
-    top: `${local_3.getBoundingClientRect().bottom - local_7}px`,
-    zIndex: local_6 === "auto" ? "1" : local_6,
-  });
-}
-let local_f06debfc_6 = 0;
-function fn_82049d3a() {
-  fn_84bbead0();
-  let local = window.innerWidth;
-  local_f06debfc_6 = local;
-  if (local >= local_f06debfc_2) {
-    if (local_62faa018 === "youtube") {
-      fn_4c2251bd(local);
-    }
-  } else if (local_62faa018 === "youtube") {
-    fn_2bf5be41(local);
+function fn_4fd19f2d(arg) {
+  let local = () => setTimeout(arg, local_f06debfc_7);
+  if (document.readyState === "complete") {
+    local();
   } else {
-    fn_2bd53e7e(local);
-  }
-  if (local_62faa018 === "youtube") {
-    fn_849ed46a();
+    addEventListener("load", local, {
+      once: true,
+    });
   }
 }
-let local_9b12006c = false;
-function fn_e9862290() {
-  if (local_9b12006c) {
+function fn_31ee8fe6() {
+  window.dispatchEvent(new CustomEvent("ne:yatz"));
+}
+const local_22d871d0 = "./assets/drop.webp";
+const local_45944ca2 = "./assets/splat1.webp";
+const local_f0205dc2 = "./assets/splat2.webp";
+const local_2296795f = "./assets/splat3.webp";
+const local_4e95b404 = "./assets/tomato.webp";
+const local_0bf0d85a_2 = (arg, arg_2) => arg + Math.random() * (arg_2 - arg);
+const local_d95e5548 = fn_aafbb7fc(local_4e95b404);
+const local_d95e5548_2 = fn_aafbb7fc(local_22d871d0);
+const local_18e610ec = [local_45944ca2, local_f0205dc2, local_2296795f].map(
+  fn_aafbb7fc,
+);
+const local_f06debfc_8 = 5;
+function fn_b9d41d64(arg, arg_2, arg_3, arg_4, arg_5, arg_6 = 0) {
+  if (!arg_2.naturalWidth) {
     return;
   }
-  local_9b12006c = true;
-  requestAnimationFrame(() => {
-    local_9b12006c = false;
-    fn_82049d3a();
+  arg.save();
+  arg.translate(arg_3, arg_4);
+  arg.rotate(arg_6);
+  arg.drawImage(arg_2, -arg_5 / 2, -arg_5 / 2, arg_5, arg_5);
+  arg.restore();
+}
+function fn_d7ba049b(arg, arg_2, arg_3, arg_4, arg_5) {
+  fn_b9d41d64(arg, local_d95e5548, arg_2, arg_3, arg_4, arg_5);
+}
+function fn_60d502bc(arg, arg_2, arg_3, arg_4) {
+  fn_b9d41d64(arg, local_d95e5548_2, arg_2, arg_3, arg_4 * 2);
+}
+function fn_f5336f8d(arg, arg_2, arg_3, arg_4) {
+  fn_b9d41d64(
+    arg,
+    local_18e610ec[Math.floor(Math.random() * local_18e610ec.length)],
+    arg_2,
+    arg_3,
+    arg_4 * local_f06debfc_8,
+    local_0bf0d85a_2(0, Math.PI * 2),
+  );
+  return Array.from(
+    {
+      length: Math.round(local_0bf0d85a_2(1, 4)),
+    },
+    () => ({
+      x: arg_2 + local_0bf0d85a_2(-0.6, 0.6) * arg_4,
+      y: arg_3 + arg_4 * local_0bf0d85a_2(0.3, 0.6),
+      r: arg_4 * local_0bf0d85a_2(0.07, 0.13),
+      speed: local_0bf0d85a_2(6, 15),
+      left: local_0bf0d85a_2(3, 7),
+    }),
+  );
+}
+function fn_4a194579(arg, arg_2, arg_3) {
+  arg_2.left -= arg_3;
+  if (arg_2.left <= 0 || arg_2.r < 0.6) {
+    return false;
+  }
+  let local = Math.max(1, Math.ceil(arg_2.speed * arg_3));
+  for (let local = 0; local < local; local++) {
+    arg_2.y += (arg_2.speed * arg_3) / local;
+    arg_2.x += local_0bf0d85a_2(-0.15, 0.15);
+    fn_60d502bc(arg, arg_2.x, arg_2.y, arg_2.r);
+  }
+  arg_2.speed *= 1 - 0.12 * arg_3;
+  arg_2.r *= 1 - 0.05 * arg_3;
+  return true;
+}
+function fn_9cf3a181(arg, arg_2, arg_3) {
+  return Array.from(
+    {
+      length: Math.round(local_0bf0d85a_2(16, 26)),
+    },
+    () => {
+      let local = local_0bf0d85a_2(0, Math.PI * 2);
+      let local_2 = local_0bf0d85a_2(180, 620) * arg_3;
+      return {
+        x: arg,
+        y: arg_2,
+        vx: Math.cos(local) * local_2,
+        vy: Math.sin(local) * local_2 - local_0bf0d85a_2(80, 260) * arg_3,
+        r: local_0bf0d85a_2(2, 6.5) * arg_3,
+        life: local_0bf0d85a_2(0.35, 0.8),
+      };
+    },
+  );
+}
+const local_58261441 = "./assets/anthem.mp3";
+const local_90bf3530 = "./assets/flight-1.mp3";
+const local_3761d407 = "./assets/flight-2.mp3";
+const local_e0d92361 = "./assets/flight-3.mp3";
+const local_3d806e2c = "./assets/juice-1.mp3";
+const local_526e3e03 = "./assets/juice-2.mp3";
+const local_8c30698e = "./assets/juice-3.mp3";
+const local_8be94b38 = "./assets/splat-1.mp3";
+const local_6506abf7 = "./assets/splat-2.mp3";
+const local_62572e77 = "./assets/splat-3.mp3";
+const local_140fa3ea = "./assets/splat-4.mp3";
+const local_2ad403dc = "./assets/splat-5.mp3";
+const local_965eb012 = fn_d43f9d11({
+  flight1: local_90bf3530,
+  flight2: local_3761d407,
+  flight3: local_e0d92361,
+  juice1: local_3d806e2c,
+  juice2: local_526e3e03,
+  juice3: local_8c30698e,
+  splat1: local_8be94b38,
+  splat2: local_6506abf7,
+  splat3: local_62572e77,
+  splat4: local_140fa3ea,
+  splat5: local_2ad403dc,
+});
+const local_d95e5548_3 = fn_cef85ead(local_965eb012);
+const local_b26af9ee = Object.assign(new Audio(local_58261441), {
+  volume: 0.5,
+});
+fn_2cb14dec(() => void local_b26af9ee.play().catch(() => {}));
+document.addEventListener(
+  "volumechange",
+  (arg) => {
+    let local = arg.target;
+    if (
+      local instanceof HTMLMediaElement &&
+      local !== local_b26af9ee &&
+      !local.muted &&
+      local.volume > 0
+    ) {
+      local_b26af9ee.pause();
+    }
+  },
+  true,
+);
+const local_e9fc7e6d = fn_2ee2ec59(
+  local_965eb012,
+  ["flight1", "flight2", "flight3"],
+  local_d95e5548_3,
+);
+function fn_3c1edce3(arg) {
+  if (local_d95e5548_3()) {
+    return;
+  }
+  let local = local_497375be(arg);
+  local_965eb012.hit(["splat1", "splat2", "splat3", "splat4", "splat5"], {
+    pan: local,
+    gain: 0.8,
+  });
+  local_965eb012.hit(["juice1", "juice2", "juice3"], {
+    pan: local,
+    delay: 0.1 + Math.random() * 0.06,
+    gain: 0.65,
   });
 }
-addEventListener("resize", () => {
-  if (
-    local_62faa018 === "youtube" &&
-    window.innerWidth === local_f06debfc_6 &&
-    window.innerWidth < local_f06debfc_3
-  ) {
-    return;
-  }
-  fn_e9862290();
-});
-document.fonts.ready.then(fn_e9862290);
-fn_82049d3a();
+function fn_2a64b282() {
+  let local = document.createElement("canvas");
+  local.className = "ne-kt-stains";
+  let local_2 = local.getContext("2d");
+  let local_3 = [];
+  let local_4 = [];
+  let local_5 = false;
+  let local_6 = (arg) => {
+    let local = local_16(arg);
+    let local_2 = local_14(arg);
+    local_4.push(
+      ...fn_f5336f8d(local_2, local.x, local.y, local_17() * local.scale),
+    );
+    local_3.push(
+      ...fn_9cf3a181(
+        local_2.x,
+        local_2.y,
+        Math.max(0.6, local_13().width / 1200),
+      ),
+    );
+    fn_3c1edce3(local_2.x);
+  };
+  let local_7 = (arg) => {
+    for (let local = local_3.length - 1; local >= 0; local--) {
+      let local = local_3[local];
+      local.life -= arg;
+      local.vy += 1500 * arg;
+      local.x += local.vx * arg;
+      local.y += local.vy * arg;
+      if (local.life > 0) {
+        fn_60d502bc(local_12, local.x, local.y, local.r);
+        continue;
+      }
+      local_3.splice(local, 1);
+      let local_2 = local_15(local.x, local.y);
+      if (
+        local_2.u >= 0 &&
+        local_2.u <= 1 &&
+        local_2.v >= 0 &&
+        local_2.v <= 1
+      ) {
+        let local = local_16(local_2);
+        fn_60d502bc(local_2, local.x, local.y, (local.r * local.scale) / 1.6);
+      }
+    }
+    local_4 = local_4.filter((arg) => fn_4a194579(local_2, arg, arg));
+    return local_3.length > 0 || local_4.length > 0;
+  };
+  let local_8 = () => {
+    let local = Math.min(devicePixelRatio, 2);
+    let local_2 = Math.round(local_11.offsetWidth * local);
+    let local_3 = Math.round(local_11.offsetHeight * local);
+    if (
+      !local_2 ||
+      !local_3 ||
+      (local_2 === local.width && local_3 === local.height)
+    ) {
+      return;
+    }
+    let local_4 = document.createElement("canvas");
+    local_4.width = local.width;
+    local_4.height = local.height;
+    local_4.getContext("2d").drawImage(local, 0, 0);
+    let local_5 = !local_5;
+    local.width = local_2;
+    local.height = local_3;
+    let local_6 = Math.min(local_2 / local_4.width, local_3 / local_4.height);
+    if (!local_5) {
+      local_2.drawImage(
+        local_4,
+        (local_2 - local_4.width * local_6) / 2,
+        (local_3 - local_4.height * local_6) / 2,
+        local_4.width * local_6,
+        local_4.height * local_6,
+      );
+    }
+    local_5 = true;
+  };
+  let local_9 = () => {
+    local_2.clearRect(0, 0, local.width, local.height);
+    local_4 = [];
+    local_5 = false;
+    local_8();
+  };
+  let local_10 = {
+    draw: fn_d7ba049b,
+    land: local_6,
+  };
+  let {
+    field: local_11,
+    air: local_12,
+    box: local_13,
+    toScreen: local_14,
+    toSpot: local_15,
+  } = fn_b20032e2({
+    pick: () => local_10,
+    onThrow: local_e9fc7e6d,
+    step: local_7,
+    onRetarget: local_9,
+  });
+  let local_16 = ({ u: arg, v: arg_2 }) => ({
+    x: arg * local.width,
+    y: arg_2 * local.height,
+    scale: local.width / local_13().width,
+  });
+  let local_17 = () =>
+    local_0bf0d85a(32, 48) *
+    Math.max(0.45, Math.min(1.2, local_13().width / 1000));
+  local_11.append(local);
+  local_8();
+  new ResizeObserver(local_8).observe(local_11);
+  local_11.addEventListener("pointerdown", fn_31ee8fe6);
+}
+fn_4fd19f2d(fn_2a64b282);

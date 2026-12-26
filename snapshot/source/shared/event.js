@@ -1,4 +1,4 @@
-const local_8269e8ad = {
+const local_f532a0af = {
   origins: {
     youtube: "https://www.youtube.com",
     twitch: "https://www.twitch.tv",
@@ -8,6 +8,7 @@ const local_8269e8ad = {
   visits: ["ideas"],
   polls: {
     pyaterka: ["anar", "anar+5opka"],
+    "speed-goat": ["ronaldo", "ronaldo+messi"],
     "slay-dipins": ["5opka", "deepins02", "anarabdullaev", "gensyxa"],
     "slay-shorts": ["romancev768", "glent", "connor", "skibidi"],
     "slay-project": ["pixel-battle"],
@@ -30,7 +31,7 @@ const local_8269e8ad = {
     {
       site: "youtube",
       handle: "ExileShow",
-      events: ["youtube-fresh", "yatz-guide", "exile-remix"],
+      events: ["youtube-fresh", "yatz-guide", "exile-remix", "novki-phone"],
     },
     {
       site: "youtube",
@@ -77,27 +78,97 @@ const local_8269e8ad = {
     {
       site: "youtube",
       handle: "Rikani",
-      events: ["youtube-fresh", "yatz-guide", "ideas"],
+      events: ["youtube-fresh", "yatz-guide", "animation-studio"],
     },
     {
       site: "youtube",
       handle: "AnimationPhoenix",
-      events: ["youtube-fresh", "yatz-guide", "ideas"],
+      events: ["youtube-fresh", "yatz-guide", "animation-studio"],
     },
     {
       site: "youtube",
       handle: "shurikisharik",
-      events: ["youtube-fresh", "yatz-guide", "ideas"],
+      events: ["youtube-fresh", "yatz-guide", "animation-studio"],
     },
     {
       site: "youtube",
       handle: "DTV_Animation",
-      events: ["youtube-fresh", "yatz-guide", "ideas"],
+      events: ["youtube-fresh", "yatz-guide", "animation-studio"],
+    },
+    {
+      site: "youtube",
+      handle: "UtopiaShow",
+      events: ["youtube-fresh", "yatz-guide", "utopia-flask"],
+    },
+    {
+      site: "youtube",
+      handle: "misterkokoshka1",
+      events: [
+        "youtube-fresh",
+        "yatz-guide",
+        "kokoshka-folders",
+        "novki-phone",
+      ],
+    },
+    {
+      site: "youtube",
+      handle: "paradeevich",
+      events: ["youtube-fresh", "yatz-guide", "paradeevich-burgers"],
+    },
+    {
+      site: "youtube",
+      handle: "VPISKA",
+      events: ["youtube-fresh", "yatz-guide", "vpiska-interview"],
+    },
+    {
+      site: "youtube",
+      handle: "A4a4a4a4",
+      events: ["youtube-fresh", "yatz-guide", "a4-newcomer", "novki-phone"],
+    },
+    {
+      site: "youtube",
+      handle: "TheBadComedian",
+      events: ["youtube-fresh", "yatz-guide", "badcomedian-banner"],
+    },
+    {
+      site: "youtube",
+      handle: "IShowSpeed",
+      events: ["youtube-fresh", "yatz-guide", "speed-goat"],
+    },
+    {
+      site: "youtube",
+      handle: "MrMarmok",
+      events: ["youtube-fresh", "yatz-guide", "marmok-intro"],
+    },
+    {
+      site: "youtube",
+      handle: "nowkie",
+      events: ["youtube-fresh", "yatz-guide", "novki-phone"],
     },
     {
       site: "youtube",
       handle: "home",
       events: ["youtube-fresh", "yatz-guide", "arena"],
+    },
+    {
+      site: "twitch",
+      handle: "bratishkinoff",
+      events: ["twitch-viewers", "twitch-live", "bratishkin-iq"],
+    },
+    {
+      site: "twitch",
+      handle: "evelone2004",
+      events: ["twitch-viewers", "twitch-live", "evelone-shashlik"],
+    },
+    {
+      site: "twitch",
+      handle: "stintik",
+      events: ["twitch-viewers", "twitch-live"],
+    },
+    {
+      site: "twitch",
+      handle: "strogo",
+      events: ["twitch-viewers", "twitch-live", "strogo-nades"],
     },
     {
       site: "twitch",
@@ -133,6 +204,11 @@ const local_8269e8ad = {
       site: "twitch",
       handle: "mazellovvv",
       events: ["twitch-viewers", "twitch-live", "dance-floor"],
+    },
+    {
+      site: "twitch",
+      handle: "home",
+      events: ["alchemy"],
     },
   ],
   videos: [
@@ -346,7 +422,7 @@ const local_c85d4730 = new URLSearchParams(location.search).get("v");
 const local_6e0b1c1b =
   location.pathname === "/feed/trending" ||
   (location.pathname === "/watch" &&
-    !local_8269e8ad.videos.some((arg) => arg.video === local_c85d4730));
+    !local_f532a0af.videos.some((arg) => arg.video === local_c85d4730));
 const local_15361975 = "a.ytLockupViewModelContentImage";
 const local_f06debfc = 120;
 const local_f06debfc_2 = 1.663888888888889;
@@ -728,7 +804,7 @@ function fn_2cb14dec(arg) {
     addEventListener(local, local_2, true);
   }
 }
-function fn_d84cad71(arg) {
+function fn_d43f9d11(arg) {
   let local = new Map();
   let local_2 = new Map();
   let local_3 = new Map();
@@ -775,51 +851,59 @@ function fn_d84cad71(arg) {
     hit(
       arg,
       {
-        gain: arg_2 = 1,
-        pan: arg_3 = 0,
-        panTo: arg_4,
-        rate: arg_5 = 1,
-        isExact: arg_6 = false,
-        delay: arg_7 = 0,
-        length: arg_8,
-        fade: arg_9 = 0.08,
+        signal: arg_2,
+        gain: arg_3 = 1,
+        pan: arg_4 = 0,
+        panTo: arg_5,
+        rate: arg_6 = 1,
+        isExact: arg_7 = false,
+        delay: arg_8 = 0,
+        length: arg_9,
+        fade: arg_10 = 0.08,
       } = {},
     ) {
       let local = local_2.get(local_5(arg));
-      if (!local_4 || !local) {
+      if (arg_2?.aborted || !local_4 || !local) {
         return 0;
       }
       let { ctx: local_2, master: local_3 } = local_4;
       let local_4 = local_2.outputLatency
         ? Math.max(0, local_f06debfc_6 - local_2.outputLatency)
         : 0;
-      let local_5 = local_2.currentTime + arg_7 + local_4;
+      let local_5 = local_2.currentTime + arg_8 + local_4;
       let local_6 = local_2.createBufferSource();
       local_6.buffer = local.buffer;
       local_6.playbackRate.value =
-        arg_5 * (arg_6 ? 1 : 1 + local_22de8a7f(0.04));
+        arg_6 * (arg_7 ? 1 : 1 + local_22de8a7f(0.04));
       let local_7 = local_2.createGain();
-      let local_8 = arg_2 * 10 ** (local_22de8a7f(1.5) / 20);
+      let local_8 = arg_3 * 10 ** (local_22de8a7f(1.5) / 20);
       local_7.gain.value = local_8;
       let local_9 = local_2.createStereoPanner();
-      local_9.pan.setValueAtTime(arg_3, local_5);
+      local_9.pan.setValueAtTime(arg_4, local_5);
       let local_10 = Math.min(
-        arg_8 ?? Infinity,
+        arg_9 ?? Infinity,
         (local.buffer.duration - local.attack) / local_6.playbackRate.value,
       );
-      if (arg_4 !== undefined) {
-        local_9.pan.linearRampToValueAtTime(arg_4, local_5 + local_10);
+      if (arg_5 !== undefined) {
+        local_9.pan.linearRampToValueAtTime(arg_5, local_5 + local_10);
       }
-      if (arg_8 !== undefined) {
+      if (arg_9 !== undefined) {
         local_7.gain.setValueAtTime(
           local_8,
-          Math.max(local_5, local_5 + local_10 - arg_9),
+          Math.max(local_5, local_5 + local_10 - arg_10),
         );
         local_7.gain.linearRampToValueAtTime(0, local_5 + local_10);
       }
       local_6.connect(local_7).connect(local_9).connect(local_3);
       local_6.start(local_5, local.attack);
       local_6.stop(local_5 + local_10);
+      if (arg_2) {
+        let local = () => local_6.stop();
+        arg_2.addEventListener("abort", local, {
+          once: true,
+        });
+        local_6.onended = () => arg_2.removeEventListener("abort", local);
+      }
       return local_10;
     },
   };
@@ -840,7 +924,7 @@ const local_e81427ea = "../assets/scratch-1.mp3";
 const local_81da4c78 = "../assets/scratch-2.mp3";
 const local_d9467f04 = "../assets/scratch-3.mp3";
 const local_c835af9c = "../assets/scratch-4.mp3";
-const local_102611ae = fn_d84cad71({
+const local_102611ae = fn_d43f9d11({
   first: local_e81427ea,
   second: local_81da4c78,
   third: local_d9467f04,
@@ -915,7 +999,7 @@ function fn_5f57e4d5() {
   local.setAttribute("data-ne-was-here", "");
   return false;
 }
-async function fn_d3dceae9(arg) {
+async function fn_1e5f5bd2(arg) {
   await document.fonts.ready;
   for (
     let local = performance.now() + local_f06debfc_10;
@@ -981,7 +1065,7 @@ const local_b2cf6bb5 = decodeURIComponent(location.pathname.split("/")[1] ?? "")
   .toLowerCase();
 const local_55d718af =
   !document.documentElement.hasAttribute("data-spay") &&
-  local_8269e8ad.channels.some(
+  local_f532a0af.channels.some(
     (arg) =>
       arg.site === local_62faa018 &&
       arg.handle.toLowerCase() === local_b2cf6bb5 &&
@@ -991,5 +1075,5 @@ const local_55d718af =
   );
 if (!local_55d718af) {
   local_c8da1b68();
-  fn_d3dceae9(fn_80234a16());
+  fn_1e5f5bd2(fn_80234a16());
 }

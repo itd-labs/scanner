@@ -1,0 +1,83 @@
+.ne-throw-field {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ne-throw-air {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+.ne-tl-ui > .ne-throw-field {
+  z-index: 0;
+}
+
+.ne-sn-nade {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.ne-sn-nade img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: auto;
+  max-width: none;
+  height: var(--ne-sn-tall);
+  translate: -50% -50%;
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.55));
+}
+
+.ne-sn-fire {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--ne-sn-tall);
+  height: var(--ne-sn-tall);
+  translate: -50% -60%;
+  background: url("/events/strogo-nades/boom.webp") 0 0 / 1200% 100% no-repeat;
+  opacity: 0;
+}
+
+/* Not a box of its own, so the wash in it blends with the page itself. */
+.ne-sn-blind {
+  display: contents;
+}
+
+.ne-sn-blind[hidden] {
+  display: none;
+}
+
+.ne-sn-blind > * {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* The page washed out by blending: a backdrop-filter over the whole screen cost Firefox over 100 ms a frame. */
+.ne-sn-wash {
+  background: rgb(75 75 75);
+  mix-blend-mode: screen;
+}
+
+.ne-sn-after canvas {
+  position: absolute;
+  filter: blur(2px) brightness(2.2) contrast(0.55) saturate(0.5);
+}
+
+.ne-sn-white {
+  background: #fff;
+}
